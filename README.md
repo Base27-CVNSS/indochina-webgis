@@ -1,4 +1,4 @@
-# Automated georeferencing of the Indochina 1:100,000 map series and a measurement of its positional error: data and code
+# Precise but not accurate: Automated georeferencing of the 1:100,000 map series of Indochina and its positional error: data and code
 
 Version 1.0.0. Lê Quang Tuệ, Vietnam Map Archive (<https://maparchive.vn>), ORCID 0009-0006-5863-6011.
 
@@ -33,4 +33,4 @@ Python 3.14, `pip install -r requirements.txt`. Unpack `scans-reduced.zip` (on Z
 - `main/work/indochine-100k/dem-glo30/all.vrt` (a GeoTIFF, one small window): Copernicus DEM GLO-30, © DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA; all rights reserved.
 - `basemap/`: Natural Earth, public domain.
 
-Built from commit `4937062459a14ffe599705a186ac372ff54d91b5` of the working repository. An AI assistant (Claude, Anthropic) wrote the code under the author's direction.
+Built from commit `d2fe16feeda2cacdbfc5fcfcc51ee82a02b021d1` of the working repository. An AI assistant (Claude, Anthropic) wrote the code under the author's direction.

@@ -55,7 +55,7 @@ def results(d):
     (d / "summary.json").write_text(json.dumps(M["summary"], indent=1))
 
 def front(head):
-    title = "Automated georeferencing of the Indochina 1:100,000 map series and a measurement of its positional error: data and code"
+    title = "Precise but not accurate: Automated georeferencing of the 1:100,000 map series of Indochina and its positional error: data and code"
     (OUT / "README.md").write_text(f"""# {title}
 
 Version {VERSION}. Lê Quang Tuệ, Vietnam Map Archive (<https://maparchive.vn>), ORCID 0009-0006-5863-6011.

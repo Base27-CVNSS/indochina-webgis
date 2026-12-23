@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: If you use these data or this code, please cite them as below.
-title: "Automated georeferencing of the Indochina 1:100,000 map series and a measurement of its positional error: data and code"
+title: "Precise but not accurate: Automated georeferencing of the 1:100,000 map series of Indochina and its positional error: data and code"
 type: dataset
 version: 1.0.0
 date-released: 2026-12-23
