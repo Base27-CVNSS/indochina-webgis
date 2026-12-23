@@ -1,0 +1,32 @@
+{
+ "sheets": "W/grid-cells-561.json",
+ "modules": {
+  "cut": {"parts": ["window", "margin", "edge"]},
+  "type": {},
+  "net_corners": {},
+  "corners": {},
+  "strips": {},
+  "ticks": {"expected": "REPO/work/placement/inputs/record-boxes-2nd.json"},
+  "grades": {},
+  "strip_text": {},
+  "margin": {},
+  "diagram": {},
+  "corner_km": {},
+  "km_box": {},
+  "box_numbers": {},
+  "own_print": {"cells": "REPO/work/placement/inputs/catalogue-cells-2nd.json"},
+  "scale": {},
+  "place": {},
+  "tick_labels": {"expected": "REPO/work/placement/inputs/record-boxes-2nd.json"},
+  "check": {"letters": "REPO/work/placement/inputs/letters-model-2nd.npz"},
+  "neighbours": {},
+  "decide": {},
+  "judge": {"cells": "REPO/work/placement/inputs/catalogue-cells-2nd.json", "names": "REPO/work/placement/inputs/sheet-names.json", "shape": 0.02,
+   "witnesses": ["catalogue", "title", "grades", "ticks", "km", "neighbours", "diagram", "shape", "scale", "cell_lines", "km_box", "ruler", "whole_scan"]},
+  "edges": {},
+  "verdict": {"cells": "REPO/work/placement/inputs/catalogue-cells-2nd.json", "names": "REPO/work/placement/inputs/sheet-names.json", "shape": 0.02,
+   "witnesses": ["catalogue", "title", "grades", "ticks", "km", "neighbours", "diagram", "shape", "scale", "cell_lines", "km_box", "ruler", "whole_scan"]},
+  "joins": {},
+  "second": {}
+ }
+}

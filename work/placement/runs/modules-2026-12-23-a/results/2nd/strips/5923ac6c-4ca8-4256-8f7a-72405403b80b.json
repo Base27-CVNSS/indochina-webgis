@@ -1,0 +1,51 @@
+{
+ "sheet": "5923ac6c-4ca8-4256-8f7a-72405403b80b",
+ "module": "strips",
+ "answer": {
+  "cuts": {
+   "print_top": {
+    "box": [
+     309,
+     410,
+     4526,
+     257
+    ],
+    "width": 4526,
+    "tiles": "19e2e45eb563485dd8a4ddbf28bb527221433e6340f06a008e050b518013bfae"
+   },
+   "print_left": {
+    "box": [
+     138,
+     587,
+     251,
+     6034
+    ],
+    "width": 251,
+    "tiles": "2cd2d4df8d5e1efc256d3e061755522e691b8948a66339ba6969a5a1e4d8e0cd"
+   }
+  }
+ },
+ "declined": null,
+ "settings": {
+  "out_px": 230,
+  "in_px": 20,
+  "over_px": 60
+ },
+ "needs": {
+  "corners/5923ac6c-4ca8-4256-8f7a-72405403b80b": "49cd69d0ac2a57c7a59d784721103f6462dcc0d1e3377d9bfbf979aecbf4fdfb"
+ },
+ "reads": {},
+ "code": {
+  "REPO/work/core/vma_core/__init__.py": "78d31ed31eeb09ee2413a0083acf8e0192e14529578715a8cb5073a881d8e719",
+  "REPO/work/core/vma_core/iiif.py": "717830c2753f46a80693dad86a992f09caf8929dbe8951bf99b8ab8421c5d3ed",
+  "REPO/work/core/vma_core/paths.py": "aec6d4b4c118e4c738a674d61b5a9194abaf434a357832d8e2eb8f7ef498cb3c",
+  "REPO/work/placement/vma_place/cut.py": "b08bc79ac7f1a7804b3b446e96aa95c3cf8b5d039f8213bf95f1a92c2fc5bdaf",
+  "REPO/work/placement/vma_place/strips.py": "a8438d3fab9707fb999053384e79531a3e7309bc845b4f32be573b5e1c64175f",
+  "REPO/work/placement/vma_place/tiles.py": "efb5514e692589dd09f77357366b7a020370425a4572ff498cfaa26af422b07f"
+ },
+ "python": {
+  "version": "3.14.7",
+  "PIL": "12.0.0"
+ },
+ "seconds": 0.05
+}

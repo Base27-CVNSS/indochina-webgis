@@ -1,0 +1,82 @@
+id	edition	group	how	blind	used for	who	files	what
+325-eye	1st	corners	look	no	tests a tool	Tuệ	offgrid-325/eye*.json rest12/eye.json	y/n/u look at corners found by finder v3 (offgrid 36 + 3 + rest12 4)
+325-look40	1st	corners	click	yes	tests a tool	Tuệ	corner-audit-325/look-test	40 corner windows
+325-look6	1st	corners	click	yes	tests a tool	Tuệ	corner-audit-325/look-v2	6 corner windows
+325-offclk	1st	corners	hand click	no	feeds a placement	Tuệ	offgrid-325/click	corner clicks on 17 off-grid sheets (placing them on the km cell)
+325-rest12	1st	corners	hand click	no	feeds a placement	Tuệ	rest12/click	corner clicks on 5 further sheets
+325-s22	1st	corners	hand click	no	feeds a placement	Tuệ	sheet22/click	corner clicks on 1 sheet (Muong Hun Xieng Hung (W))
+325-v3	1st	corners	click	yes	tests a tool	Tuệ	SNAP/261206-blind-325-clicks/v3-test.points.json	blind test of corner finder v3 on 15 off-grid sheets (4 corners each)
+325-yn	1st	corners	yn+plants	yes	tests a tool	Tuệ	corner-audit-325/yn-union corner-audit-325/yn	yes/no on the corner finder of the 1st edition, with planted wrong corners
+25k-corner	25k	corners	yn+plants	yes	feeds a placement	Tuệ	25K/check-*.json	corner sitting: y/n/click on 64 corners (19 clicked), 6 plants
+25k-yn2	25k	corners	yn+plants	yes	tests a tool	Tuệ	25K/corner-v2/yn	yes/no on corner finder 2 on the 1:25,000, with planted wrong corners (10 Dec)
+561-4c2	2nd	corners	yn	no	checks placements	Tuệ	four-corner-round2	four-corner rebuild, round 2: corner looks (10 Dec)
+561-cc1	2nd	corners	click	yes	tests a tool	Tuệ	corner-clicks-561-answers.json corner-clicks-561-draw.json corner-clicks-561-score.json	edge finder round 1: 90 blind corner clicks (78 scored; finder failed its bar)
+561-cc2	2nd	corners	click	yes	tests a tool	Tuệ	corner-clicks-561-r2*.json	edge finder round 2, refined: 90 blind corner clicks (77 scored; failed on max)
+561-cc3	2nd	corners	click	yes	tests a tool	Tuệ	corner-clicks-561-r3-*.json	blind corner clicks, round 3 (17 Dec)
+561-cc4	2nd	corners	click	yes	tests a tool	Tuệ	corner-clicks-561-r4-*.json	blind corner clicks, round 4 (20 Dec; both editions); the one network passed
+561-cornerhand	2nd	corners	made from clicks	no	feeds a placement	script	corners-hand-561.json corners-hand-check-561.json	finder corners with the hand-fixed ones put in: not raw input
+561-fix1	2nd	corners	hand click	no	feeds a placement	Tuệ	corner-fix-561*.json	hand corners of sheets where the finder cannot be trusted, page 1 (158 items)
+561-fix2	2nd	corners	hand click	no	feeds a placement	Tuệ	corner-fix2-561*.json	hand corners, page 2 (24 items; first item a 829 s pause)
+561-fix3	2nd	corners	hand click	no	feeds a placement	Tuệ	corner-fix3-561*.json	hand corners, page 3 (5 items)
+561-rev15	2nd	corners	click	no	tests a tool	Tuệ	RUN/corner-review	corner review page: one declined corner on 15 sheets (18 Dec)
+561-revall	2nd	corners	click	no	tests a tool	Tuệ	RUN/corner-review-all	corner review page, all declined corners (18 Dec)
+325-first	1st	ground	click	yes	checks placements	Tuệ	first-325	first ground check of the shift: 71 point pairs (incl. repeats)
+325-gridtest	1st	ground	click	yes	checks placements	Tuệ	grid-test-325	blind test of the km-grid placement: 20 sheets, 60 points (71 pairs incl. repeats)
+325-harm	1st	ground	click	yes	checks placements	Tuệ	harm-test-325	harm test of the automatic 1st edition: 89 blind points on 32 sheets (13 Dec)
+snap-325	1st	ground	click	mixed	older copies	Tuệ	SNAP/261206-blind-325-clicks/*points*.json SNAP/261206-blind-325-clicks/eye*.json SNAP/261206-blind-325-clicks/look325.json SNAP/261206-blind-325-clicks/rest12-eye.json SNAP/261207-325-catalogue-fix/*points.json	saved states of the 1st edition pages, before re-clicks
+25k-blind	25k	ground	click	yes	checks placements	Tuệ	25K/points.json 25K/score.json	blind test of the 25k shift: 39 point pairs on 10 sheets
+561-blind	2nd	ground	click	yes	checks placements	Tuệ	blind-561	blind random ground test: 83 point pairs on 27 scored sheets (35 drawn)
+561-hand	2nd	ground	hand click	no	feeds a placement	Tuệ	MAIN/approve-561-points.json	hand ground points for moving 38 sheets (old-sheet pixel + modern point pairs)
+561-osm1	2nd	ground	click	yes	checks placements	Tuệ	osm-check-561-*.json	OSM end-to-end look, round 1: click the river or road junction on the sheet (77 items)
+561-osm2	2nd	ground	click	yes	checks placements	Tuệ	osm-check-561-r2-*.json	OSM end-to-end look, round 2 (46 items)
+561-points	2nd	ground	click	no	feeds a placement	Tuệ	hand-points-561*.json hand-points-score-561.json laos-forward-561-points.json	ground points saved by day (older copies of the approve page points)
+561-rep	2nd	ground	click	yes	checks placements	Tuệ	repeat-561	repeat test: 20 blind points measured again (10 Dec)
+snap-561	2nd	ground	click	yes	older copies	Tuệ	SNAP/261206-blind-561-clicks	part-way state of the blind test
+mix-bend	both	ground	click	yes	checks placements	Tuệ	blind-bend	blind ground test: bent sheets (15 Dec)
+mix-fit	both	ground	yn	yes	checks placements	Tuệ	fit-look	yes/no on the doubtful clicks of the ground tests (15 Dec)
+mix-flags	both	ground	click	yes	checks placements	Tuệ	blind-flags	blind ground test: position flags (15 Dec)
+mix-mixed	both	ground	click	yes	checks placements	Tuệ	blind-mixed	blind ground test: flagged, unflagged, typed and twin sheets (14 Dec)
+mix-neigh	both	ground	click	yes	checks placements	Tuệ	blind-neighbours	blind ground test: neighbours of flagged sheets (15 Dec)
+mix-pick3	both	ground	pick	yes	checks placements	Tuệ	pick-three	pick one of three places for far clicks (15 Dec)
+mix-print	both	ground	click	yes	checks placements	Tuệ	blind-print	blind ground test: print (14 Dec)
+mix-river	both	ground	look	no	checks placements	Tuệ and Claude	river-check/click-audit.json river-check/review-r9*.json	audit of the ground clicks and of the position warnings (14 and 15 Dec)
+mix-target	both	ground	click	yes	checks placements	Tuệ	blind-targeted	blind ground test: chosen by lineage, twin and position (15 Dec)
+mix-windows	both	ground	click	yes	checks placements	Tuệ	blind-windows	blind ground test: relief windows (15 Dec)
+325-edge	1st	looks	look	no	checks placements	Tuệ	edge-test-325	edge check for the 8 left sheets: 60 answers on edge crops
+325-join1	1st	looks	look	no	checks placements	Tuệ	join-325	join look: do the drawings run across the shared edge (y/n/s) [join-325]
+325-join2	1st	looks	look	no	checks placements	Tuệ	join2-325	join look: do the drawings run across the shared edge (y/n/s) [join2-325]
+325-join3	1st	looks	look	no	checks placements	Tuệ	join3-325	join look: do the drawings run across the shared edge (y/n/s) [join3-325]
+325-join4	1st	looks	look	no	checks placements	Tuệ	join4-325	join look: do the drawings run across the shared edge (y/n/s) [join4-325]
+325-join5	1st	looks	look	no	checks placements	Tuệ	join5-325	join look: do the drawings run across the shared edge (y/n/s) [join5-325]
+325-join6	1st	looks	look	no	checks placements	Tuệ	join6-325	join look: do the drawings run across the shared edge (y/n/s) [join6-325]
+325-join7	1st	looks	look	no	checks placements	Tuệ	join7-325	join look: do the drawings run across the shared edge (y/n/s) [join7-325]
+325-names	1st	looks	look	no	feeds a placement	Tuệ	offgrid-325/names	name-hold look at 3 sheets (1st vs 2nd edition)
+561-appr	2nd	looks	look	no	checks placements	Tuệ	MAIN/approve-561-marks.json	approve page: place / ok marks on 30 sheets (4 Dec)
+561-ticklook	2nd	looks	look	no	tests a tool	Claude	LOOKS/combined-labels.json	tick finder looked at: right, wrong, no reference (17 Dec)
+561-trial	2nd	looks	look	no	checks placements	Tuệ	trial-check-561*.json new12-check*.json MAIN/trial-check-561*.json	trial page: ok / flag marks on the trial placement, 12 odd drafts included (5 Dec; union of mark files)
+both-types	both	looks	look	no	tests a tool	Claude	edge-type.json odd-sheets.json provisoire.json DOCS/edge-styles-labels.json	edge type, odd and provisional sheets; edge-type.json is the script, the rest by eye
+325-gA	1st	values	typed	yes	tests a tool	Tuệ	tick-labels-325-blind300*.json	tick gate A: 300 blind typed labels on 198 sheets (stage 1 stopped the scoring; all 300 typed)
+325-gB	1st	values	typed	yes	tests a tool	Tuệ	tick-labels-325b*.json	tick gate B: 300 blind typed labels (coverage failed)
+325-gCt	1st	values	typed	yes	tests a tool	Tuệ	tick-labels-325c-typed.json	tick gate C, second pass: the same 300 crops typed blind (series closed as a coverage limit)
+325-gCy	1st	values	yn+plants	yes	tests a tool	Tuệ	tick-labels-325c-blind300.json tick-labels-325c-checked.json tick-labels-325c-plant-key.json	tick gate C, first pass: y/n on 300 crops, 54 planted wrong values (3 of 54 taken, so set aside)
+325-km	1st	values	typed	yes	checks placements	Tuệ	km-read-blind-325	km-read blind check: type the printed km at 40 sampled corners (+ 4 plants; 44 items)
+325-kmread	1st	values	read by eye	no	feeds a placement	Claude	offgrid-325/odd7/labels.json rest12/labels.json sheet22/labels.json	printed km at the corners of the odd and late sheets, read from pictures (7 Dec)
+325-kr0	1st	values	typed	yes	tests a tool	Tuệ	km-read-blind2-325	corner-value reader: blind typed crops (km-read-blind2-325)
+325-kr1	1st	values	typed	yes	tests a tool	Tuệ	km-read-blind3-325	corner-value reader: blind typed crops (km-read-blind3-325)
+325-kr2	1st	values	typed	yes	tests a tool	Tuệ	km-read-blind4-325	corner-value reader: blind typed crops (km-read-blind4-325)
+325-kr3	1st	values	typed	yes	tests a tool	Tuệ	km-read-blind3-325/third-look	corner-value reader: blind typed crops (km-read-blind3-325/third-look)
+325-kr4	1st	values	typed	yes	tests a tool	Tuệ	km-read-blind4-325/third-look	corner-value reader: blind typed crops (km-read-blind4-325/third-look)
+325-kr5	1st	values	typed	yes	tests a tool	Tuệ	km-cells-325/look-suspects	corner-value reader: blind typed crops (km-cells-325/look-suspects)
+325-kr6	1st	values	typed	yes	tests a tool	Tuệ	km-cells-325/look-v8v10	corner-value reader: blind typed crops (km-cells-325/look-v8v10)
+325-last4	1st	values	hand click	no	feeds a placement	Tuệ	last4	last 4 sheets by printed grade crossings: 19 clicks (+ 1 stray from 6 Dec)
+325-p61	1st	values	hand click	no	feeds a placement	Tuệ	place-61-325	grid-line crossings on 61 unplaced sheets: 237 clicks
+325-ticks-s	1st	values	typed	no	tests a tool	Claude	tick-labels-325-lon-v2*.json tick-labels-325-stage1*.json	tick labels, 1st edition, checks and halves of other sets
+325-ty1	1st	values	typed	no	feeds a placement	Tuệ	km-type-325	typing page: corner values of 27 sheets the reader declined (13 Dec)
+325-ty2	1st	values	typed	no	feeds a placement	Tuệ	km-type-odd-325	typing page: frame values of 23 odd sheets (13 Dec)
+25k-field	25k	values	look	no	checks placements	Tuệ	25K/field-check	one-field page: 7 items
+561-g1	2nd	values	typed	yes	tests a tool	Tuệ	tick-labels-blind300.json tick-labels-blind300-adjudicated.json	tick gate 1: 300 blind typed labels on 179 sheets (v2 failed on false accepts)
+561-g2	2nd	values	typed	yes	tests a tool	Tuệ	tick-labels-blind300-2*.json	tick gate 2: 300 new blind typed labels (v2w failed)
+561-g3	2nd	values	typed	yes	tests a tool	Tuệ	tick-labels-blind300-3*.json	tick gate 3: 300 new blind typed labels (v3 passed: 0 of 299 wrong accepts)
+561-gem	2nd	values	yn	no	tests a tool	Tuệ	MAIN/tick-gemini-train	y/n on 107 Gemini reads of tick crops (training labels for the stack reader)
+561-ticks-s	2nd	values	typed	no	tests a tool	Claude	tick-labels-sample60*.json tick-labels.json	early tick labels, samples of 60 (who typed them: check before use)
+snap-ticks	both	values	typed	yes	tests a tool	Tuệ and Claude	SNAP/261201-tick-label-dataset/labels.csv SNAP/261201-tick-label-dataset/README.md SNAP/261201-tick-label-dataset/whole-bare-*	all five blind tick label sets in one table (1,740 rows), with who and how

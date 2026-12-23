@@ -1,0 +1,338 @@
+sheet,name,label,why,survey,river_m,patch_rule,clicked_miss_m,clicked_in
+00270fcf-9db6-47a3-ab4b-a012a811cbc0,Phnom Tabeng (E),position warning,no ground survey,no ground survey,,,,
+00be6ac3-8fd5-4ac7-be8f-18313ba2dd2a,Mu Gia (E),no problem found,,ground survey,60,,,
+00fecb6f-b40f-4d54-b94b-27fcc0d5921c,Phnom Penh (W),no problem found,,ground survey,30,,,
+01809df2-d722-42d6-aa62-5c9095b33679,Poste du Lac (W),no problem found,,ground survey,90,,,
+01d5110b-9f84-4e80-9d29-d92ec940db38,Russey Chrum (E),position warning,no ground survey,no ground survey,192,,315,blind-561
+0215f697-358e-4649-959a-5e1da59921a0,Kampot (E),no problem found,,ground survey,67,,,
+02e923e5-efbb-4c55-bd67-962f7fae8e33,Dak Sut (W),position warning,no ground survey; river patches say far off,no ground survey,,fires,,
+03973ced-e945-4fa1-923b-b66a526eabf8,Pak Seng (E),position warning,no ground survey,no ground survey,30,,,
+03d7e00d-4057-4585-a0da-dedccbb0a5cc,Attopeu (W),position warning,no ground survey; measured over 600 m; river patches say far off,no ground survey,,fires,1202,blind-neighbours
+03e339a6-e196-41df-a7bc-5f77491634f1,Kompong Chhnang (W),no problem found,,ground survey,234,,,
+0423bba3-e5ee-4e4b-b4a2-7a10079698a1,Pailin (E),no problem found,,ground survey,175,,,
+04f35f4f-b19a-4992-bfc7-d1da75a9ddba,Phan Thiet (W),no problem found,,ground survey,109,,,
+04fb7b4c-13ed-456f-b4cc-63b5f36db22e,Hon Quan (E),no problem found,,ground survey,15,,,
+0549534c-7354-412e-a940-0932e765932f,An Khê (W),no problem found,,ground survey,0,,199,blind-561
+0576d9eb-38d0-4ca0-bae6-fa4a4bfb2fea,Muong May (W),position warning,measured over 600 m,ground survey,,,730,blind-windows
+07d62603-5fe6-4c34-82eb-c7d5161eae4b,Ban Phone (W),position warning,no ground survey; river patches say far off,no ground survey,,fires,,
+09a93bb7-56f4-4e0a-99df-8bcc69a9a64a,Muong Phalane (E),no problem found,,ground survey,124,,,
+0c592559-86c5-4c4e-994a-6c255a614f60,Takeo (E),not checked,,ground survey,,,,
+0c79071c-f21a-42cd-aeb6-f316bbae0779,An Diêm (W),position warning,no ground survey,no ground survey,170,,420,blind-flags
+0d026129-f521-48eb-8cd9-b86a1a256fa3,Muong Hun Xieng Hung (E),position warning,no ground survey,no ground survey,42,,,
+0d2bc33e-f09b-4a3f-8263-075611bd265b,Tam Ky (W),no problem found,,ground survey,67,,,
+0e8e7be8-6d77-43f7-96a4-a53fc1c65368,Qui Chäu (W),position warning,no ground survey,no ground survey,42,,,
+108624bd-4043-44ef-8177-174ae53e06b1,Nong-Het (W),no problem found,,ground survey,42,,,
+10c5ebee-97b0-4dd8-a7f1-482442a60b9f,Ban Sot (E),position warning,no ground survey,no ground survey,0,,,
+10e6a00f-2aea-42d1-8c41-370fc0993099,Muong-Tè (W),no problem found,,ground survey,54,,,
+1369db8c-1c56-420f-8e8b-ba8b43b166f3,Moung (W),not checked,,ground survey,,,109,blind-print
+1422e188-1841-4c32-9061-7a43b835ccb5,Phu Nho Quan (W),no problem found,,ground survey,21,,,
+14279ec8-c75b-449c-ab35-913754fdf5d0,Ko Mayol (W),position warning,no ground survey; river patches say far off,no ground survey,,fires,,
+15645cbe-4ab5-49bd-b349-0e4914828941,Trapeang Kraleng (W),position warning,no ground survey,no ground survey,101,,,
+16ab1934-7b4f-4d4a-8ba3-98b07e679ee9,Kompong-Cham (W),not checked,,ground survey,,,,
+16e9af6c-2c30-450e-8aaf-3dac8be15f62,Qui Chäu (E),position warning,no ground survey,no ground survey,127,,169,blind-windows
+18cf8ecc-5dc4-410f-8507-14c2dd08151e,Huong Khé (W),position warning,no ground survey,no ground survey,0,,,
+190264be-7e68-4c88-97be-e6287e832a3f,Haut-Donnaï (E),no problem found,,ground survey,105,,,
+1a47d0a9-0b84-4dbc-a9b0-4822d70a4ad9,Tchépone (W),no problem found,,ground survey,91,,,
+1ce2d961-4147-44eb-964c-9a7f64ea48d4,Muong-Tè (E),no problem found,,ground survey,90,,,
+1eda9df3-4ee3-4555-92a8-47c50b447fc3,Phnom Leach,not checked,,ground survey,,,,
+1f025a9f-ea9e-4816-ad35-edfba60bf518,Tri Binh (W),no problem found,,ground survey,47,,,
+1f8b34e6-bdc8-4c29-b7fb-bf411f3d0d7f,Van Trinh,not checked,,ground survey,,,,
+2199b9d8-0d32-4852-913a-9872372d94e7,Sré Khtum (E),position warning,no ground survey,no ground survey,,,,
+22209777-98cc-4da9-9f40-68760cdf9870,Mélouprey (E),position warning,no ground survey,no ground survey,,,,
+2293e554-3ee6-456f-a841-fde1d2a9580d,Son Ha (W),position warning,no ground survey,no ground survey,272,,,
+22def28f-cd1b-4f6a-9019-63e703ab22d9,Takeo (W),not checked,,ground survey,,,,
+261c851c-4c2c-4243-8155-9a2dc201dd25,Anlong Veng (E),position warning,no ground survey,no ground survey,,,,
+269eb049-dbfa-4679-b1af-a2fe58bdffa0,Thmar Puok,position warning,measured over 600 m; river patches say far off,not stated,,fires,1110,blind-windows
+2705faf5-537d-4786-90a6-c278779d03ac,Ban Song Kon (W),position warning,no ground survey,no ground survey,,,480,blind-561
+27325a7c-b4b1-46aa-9361-249a7a383ce4,Bô Kheo (W),position warning,no ground survey; rivers flag it; measured over 600 m; river patches say far off,no ground survey,1324,fires,689,blind-flags
+283ae0d8-dca7-4a2d-a86e-1e56dc08527e,Thanh Hoa (E),no problem found,,ground survey,30,,84,blind-561
+287d7a08-d14e-4186-a0e3-e31c1456a4e2,Bac-Kan (W),no problem found,,ground survey,42,,,
+2af5a166-10ab-4aad-88c2-6a173e358be9,Tuyên-Quang (W),no problem found,,ground survey,67,,,
+2b289c7e-b8fb-4f91-8718-7baa688f6db4,Luang Prabang (E),no problem found,,ground survey,67,,83,blind-561
+2b6b8fad-f328-4f42-8fe2-21a8bc09d947,Phnom Penh (W),no problem found,,ground survey,30,,285,blind-print
+2d35666c-53d0-43a2-b34c-3e4135e71587,Bô Kham (W),position warning,measured over 600 m; river patches say far off,rough ground work,,fires,791,blind-neighbours
+302ad01e-78c3-4fd4-98e4-552b85e0b570,Phnom Deck (W),no problem found,,ground survey,67,,,
+329da7e0-8e4e-4b24-8928-ccac16a1e345,Phu Diên Châu (W),no problem found,,ground survey,54,,,
+334fd258-a37e-4a9f-af6b-3b949ca91f7a,Tam Ky (E),no problem found,,ground survey,96,,,
+338188ee-186e-49c7-9857-338c7bd2c9fa,Nong Het (E),position warning,no ground survey,no ground survey,0,,,
+34d187dc-8046-4d01-998c-1276f54697bc,Kas Moul,position warning,no ground survey; river patches say far off,no ground survey,,fires,520,blind-mixed
+3658780c-ef1b-401a-8447-6dd4b9e8aab1,Hon Quan (W),no problem found,,ground survey,120,,,
+38305a6d-b86f-41af-8f5d-b4b8f7f6d9df,Cheom Ksan (W),position warning,no ground survey,no ground survey,,,,
+38518ffe-3e88-4469-a162-abd10c4a4b32,Napé (W),position warning,no ground survey,no ground survey,124,,,
+38d8877f-64e9-42cf-bb98-8ac90c5d3c8f,Khang Khai (W),no problem found,,ground survey,42,,,
+39c8bc64-df4e-4231-b2d0-343f818b5442,Mélouprey (W),position warning,no ground survey,no ground survey,223,,,
+3a5be1b2-b181-47f7-85f2-179b72954f78,Cheom Ksan (E),position warning,no ground survey; rivers flag it; measured over 600 m; river patches say far off,no ground survey,1583,fires,1547,blind-flags
+3a6fb0d4-3f91-4977-acd7-7f9889c840fe,Gia Ray (W),no problem found,,ground survey,134,,68,blind-windows
+3a931ab3-d936-4d8b-9b57-67c80c332141,Pursat (W),no problem found,,ground survey,42,,,
+3b18064c-ed8d-4a6c-9a23-b32d720a3361,Lao-Kay (E),no problem found,,ground survey,85,,,
+3b2b62bb-5557-477e-888f-bed1fa477fe2,Than-Poun (W),not checked,,ground survey,,,,
+3b61a7ea-09dc-41cf-9a0c-a29402dfadeb,Luân Châu (W),position warning,no ground survey,no ground survey,15,,,
+3c0fb979-fbf6-4451-8352-abfd657a0059,Muong Het (W),position warning,no ground survey,no ground survey,108,,,
+3d0a6cca-5ca3-4ceb-9334-5374d4d2afb4,Phan Rang (W),no problem found,,ground survey,95,,123,blind-561
+3d8d139e-7609-4d57-94dc-733e35032ae6,Battambang (W),no problem found,,ground survey,129,,,
+3f10ed47-25e7-47e0-b831-58f284ec6c1f,Sré Khtum (W),position warning,no ground survey; river patches say far off,no ground survey,,fires,,
+3f1b49b5-cf33-4e79-9c75-737c5ddf0e59,Chhuk (W),position warning,no ground survey,no ground survey,162,,202,blind-561
+3f740ce8-2041-4f54-a556-4edebc2a1f45,Ninh Binh (W),not checked,,not stated,30,,,
+3fd3527b-a79b-4556-aba3-6aba93d0cc0d,Tchépone (E),no problem found,,ground survey,67,,,
+4020fa6b-0087-4512-8cae-862d95070785,Ko Mayol (E),position warning,no ground survey; river patches say far off,no ground survey,,fires,,
+40648c8e-4104-499b-ab19-1d03882a316a,Lao-Kay (W),no problem found,,ground survey,0,,,
+40901d43-3ba9-40c5-92e9-e571fae47016,Tourane (E),no problem found,,ground survey,0,,,
+42ac774a-ec13-4f0a-a9dc-0f6f72783d31,Hôi Xuân (W),position warning,no ground survey,no ground survey,45,,,
+435063e2-5b8d-4a42-a8cd-d2b1e176592c,Bi-Nhi (W),no problem found,,ground survey,188,,,
+435e35c6-d44e-446e-8999-a165ed0cbfcb,Xieng Khouang (E),not checked,,not stated,42,,,
+43cc3dd1-6e1a-4419-9602-8271d589b47a,Chong Kal (E),position warning,no ground survey; rivers flag it; measured over 600 m; river patches say far off,no ground survey,778,fires,610,blind-mixed
+44176367-f159-472d-a9bd-6bd334a5737a,Ban Nam Bac (W),position warning,no ground survey,no ground survey,81,,,
+44aae444-8403-49a7-b5b6-e9657f90f7ad,Cam Pha (E),not checked,,not stated,,,,
+452e84c2-e679-4075-b281-bbe4aea41154,Dak To (E),no problem found,,ground survey,121,,,
+45e9e857-f40a-494e-904a-3b2ef0bc0d7d,Pa-Kha (E),no problem found,,ground survey,91,,,
+461cd1aa-41a7-4731-a51d-97bdd11cd2ae,Phsar Oudong (W),not checked,,ground survey,,,,
+46d9171d-1447-4465-a315-89d8671a1462,Siem Réap (W),position warning,river patches say far off,ground survey,,fires,278,blind-windows
+48584dae-d4e3-4821-82a1-bab588ec3dd2,Quang Ngai,no problem found,,ground survey,138,,140,blind-print
+488d9453-88ba-4c6d-ade4-b221e95d735e,Luc-An-Chau (E),no problem found,,ground survey,45,,,
+49004e34-a1fe-4d74-bf82-d14c6ee8311b,Chhuk (E),position warning,no ground survey,no ground survey,76,,,
+4981483e-68b0-485a-a7d5-d319b15b3147,Gia Ray (E),position warning,measured over 600 m,ground survey,90,,1263,blind-print
+4d75074e-7c2e-4bd6-8014-4c3ee5a2f463,Pailin (W),no problem found,,ground survey,60,,,
+4d762955-14f8-4209-9e6e-7bd2e4cdcc1b,Kralanh (E),position warning,river patches say far off,ground survey,,fires,,
+4da1d33d-6b29-4fd7-a846-7e8473a449e4,Pha Bo (E),position warning,no ground survey; measured over 600 m,no ground survey,127,,2113,blind-561
+4e70153f-d765-4966-a794-e5d86c8fa6d8,Muong Soui (W),no problem found,,ground survey,120,,546,blind-print
+4e7b87fc-2f55-4e43-b5a5-9794b664dca3,Vinh (W),no problem found,,ground survey,15,,,
+4f3addb2-6a27-48f6-a30e-bc848eb4b7ec,Bao-Lac (E),no problem found,,ground survey,87,,,
+4f54f188-d50c-4c11-8f4f-11fbe4529ac0,Saravane (W),no problem found,,ground survey,127,,304,blind-561
+50689317-5dbf-46db-ba84-0fa4c0a67213,Dong-Hoi (W),no problem found,,ground survey,30,,,
+511cc2da-8cf7-40de-8fb9-abca8adb8388,Cam Ranh (W),no problem found,,ground survey,75,,,
+51288411-20dc-4e5c-b0a0-db91ed754018,Napé (E),position warning,no ground survey,no ground survey,85,,173,blind-print
+5185e960-ddb1-4f98-9cba-f9198e91840e,Poste Deshayes (W),position warning,no ground survey; rivers flag it; measured over 600 m; river patches say far off,no ground survey,2054,fires,2093,blind-flags
+52c814cf-0256-4369-8be6-30e3ba225468,Dong-Van (E),no problem found,,ground survey,166,,,
+5300b1fc-7b90-4c8d-a800-5f369bea96ca,Lang Son (E),no problem found,,ground survey,42,,,
+543d4a4b-49f2-4648-80a8-1464284136cb,Ban Keng Say (E),position warning,no ground survey; measured over 600 m; river patches say far off,no ground survey,,fires,1230,blind-neighbours
+54f97629-6c09-4168-ae68-9f60b8644948,Bên Giang (W),position warning,no ground survey; river patches say far off,no ground survey,,fires,,
+55394603-825c-4d62-b8ff-15a2d6bb0291,Viêt Trì (E),no problem found,,ground survey,30,,,
+557c1b72-ecbf-4113-8c29-4efb16cea25e,Bô Kham (E),position warning,river patches say far off,ground survey,,fires,110,blind-561
+559ba082-a861-45a8-bbff-e0285f727bd9,Mon-Cay (E),not checked,,ground survey,,,,
+55a96be2-22a2-47e7-88b3-5013cfdb1498,Svay-Rieng (W),no problem found,,ground survey,60,,,
+5621306f-dcbe-4580-a51f-54c9cbcb30f3,Kompong Sralao (E),no problem found,,ground survey,121,,,
+562fd87b-b04a-4d17-a06b-6f5f6b9e68d2,Vang Vieng (E),position warning,river patches say far off,ground survey,,fires,,
+5769c604-08a4-4fe6-8a36-983af5053e5a,Trapéang Chong (W),no problem found,,ground survey,67,,217,blind-561
+57f24746-d879-45ae-9ce0-0b69b5e087a4,Pha Bo (W),position warning,no ground survey,no ground survey,175,,,
+583fa8fd-e5d5-4ca8-aa46-43ef3781fca7,Banteai Srei (W),not checked,,ground survey,,,,
+5923ac6c-4ca8-4256-8f7a-72405403b80b,Khong (W),not checked,,ground survey,,,259,blind-561
+59b5f224-ca82-426e-b0f0-14eb09e9d91f,Stung Treng (W),not checked,,ground survey,,,295,blind-mixed
+59b7ab12-6586-4aec-9e3a-55b5fb6624de,Hai Phong (E),no problem found,,ground survey,42,,215,blind-print
+59ccd22b-c179-467c-8e60-619554a72c13,Ban Song Kon (E),position warning,no ground survey,no ground survey,,,,
+5a859801-db39-4998-969a-d86e3ea5c63e,Thanh Hoa (W),no problem found,,ground survey,95,,,
+5c06d0d8-65c8-453b-8313-c3dc88e0a2d4,Kralanh (W),no problem found,,ground survey,129,,,
+5c36fcb3-3161-40b7-b3e5-d9762d5a485a,Poste Maître (W),not checked,,ground survey,,,,
+5d96a9d6-db2c-4ce7-a759-acc458718712,Ban Taphane (E),no problem found,,ground survey,67,,,
+5dfc24fb-b2c5-43fe-b74a-6d5abb564f62,Muong Son (W),position warning,no ground survey,no ground survey,64,,,
+5e1ca3a9-4e94-4ec4-976a-86c13ad12b27,Kratié (E),position warning,no ground survey; measured over 600 m; river patches say far off,no ground survey,,fires,1380,blind-561
+5e57bfba-6492-454e-ba58-54cb26dbd3e7,Söng Cau (W),no problem found,,ground survey,67,,,
+5f5e9dde-4267-4b10-bd05-b8a55ab4c470,Hà Giang (W),no problem found,,ground survey,75,,,
+5f804e82-2ad6-4924-bf00-fee91291cc60,Dong-Hoi (E),not checked,,ground survey,,,,
+60a3de16-8bb6-4827-9b1b-d51a50320689,Lôc Ninh (E),no problem found,,ground survey,124,,,
+60b8180d-71de-4402-b994-d44b6e4a2c85,Poste du Lac,no problem found,,ground survey,134,,,
+611af307-111a-4198-b954-ed364ea4df57,Tri Binh (E),not checked,,ground survey,,,,
+61272041-c511-4384-91af-f4694954f79c,Ron (E),no problem found,,ground survey,30,,,
+62fac952-29ea-4514-8a70-c75053234429,An Diêm (E),no problem found,,ground survey,30,,,
+634d132b-6b8e-47b2-87e2-37a3e3495c63,Ban Sot (W),position warning,no ground survey,no ground survey,85,,,
+639ea798-7042-4b9a-8594-a8f9a6887b15,Bô Kheo (E),position warning,no ground survey; rivers flag it; river patches say far off,no ground survey,708,fires,579,blind-flags
+65366fa5-092a-4225-a576-69e83bf4c647,Phu Diên Châu (E),no problem found,,ground survey,54,,,
+65559440-3d12-4cfe-9d52-9e872564f3bd,Muong Ou Tay (W),no problem found,,ground survey,90,,,
+661ad123-b536-4d20-bd9d-ed80508a6670,Phu Gia,no problem found,,ground survey,34,,,
+6783fbf2-9ea1-45a1-9d5d-70316c9249ff,Són La (W),no problem found,,ground survey,30,,,
+69914af7-ac7d-41d4-b1ed-517f3a33fee9,Ban Mé Thuot (E),position warning,no ground survey,no ground survey,60,,264,blind-flags
+69c78109-7163-4434-bd24-1662e7b15a49,Tây Ninh (E),no problem found,,ground survey,108,,138,blind-print
+6a4b42da-c26d-4370-9d62-45e766777ca9,Mahaxay (W),position warning,no ground survey,no ground survey,95,,,
+6b089c23-934a-46c1-b78e-c327543fa11d,Kompong-Cham (E),position warning,river patches say far off,ground survey,,fires,67,blind-windows
+6b40af90-88e3-444c-b8c8-1757809bbdc7,Khê Kiên (E),position warning,no ground survey,no ground survey,42,,258,blind-flags
+6bd7a6dd-5863-44d0-9cf1-21940df72f24,Bên Giang (E),no problem found,,ground survey,95,,,
+6bdd9ab8-22dd-460d-b511-0a29d5dd843f,Bun-Tai (E),not checked,,ground survey,,,,
+6c42c7e0-bfb6-45ea-a4a7-dbf507f2e229,Lao-Bao (W),no problem found,,ground survey,60,,,
+6c598535-81ad-4fe9-8da6-61aa0ba7fe70,Ban Don (W),no problem found,,ground survey,67,,,
+6d7a282f-d568-4466-b6e2-e00b5b7d531b,Kompong Thom (E),no problem found,,ground survey,60,,,
+6daf5d5b-f23f-4b55-8e35-5296a07cf9a9,Ban Phone (E),position warning,no ground survey; river patches say far off,no ground survey,,fires,,
+6e6c2e02-8b2c-49f2-beaa-e3aa09a67dcf,Cua Rao W (W),not checked,,not stated,42,,,
+6eca3a2a-3c32-4a95-8fc6-21934716ac48,M?ong Sai (E),position warning,no ground survey,no ground survey,108,,,
+6ef896bf-d4cf-4202-b402-7693d70154bc,Beng Lovéa (W),no problem found,,ground survey,95,,,
+70951e24-876e-4b5f-8a7b-1a440ec2fd37,Sop Cop (E),position warning,no ground survey,no ground survey,90,,,
+730b9c0f-734f-471c-93d3-319768a89930,Sam Neua (W),position warning,no ground survey,no ground survey,42,,,
+7525950b-3475-4a08-a33e-db09654e4e25,Prek Preas (E),position warning,no ground survey; measured over 600 m; river patches say far off,no ground survey,,fires,1253,blind-windows
+7530d40e-cbb0-4521-b12a-c99acffec27d,Nam Dinh (W),no problem found,,ground survey,30,,,
+753b93ac-e569-4a49-8018-e089354e2be2,Phong-Saly (W),no problem found,,ground survey,47,,,
+756df82a-ee3b-40c9-9e33-7973830c8f85,Srépok (W),position warning,no ground survey; measured over 600 m; river patches say far off,no ground survey,,fires,1760,blind-561
+7597af1f-8154-4e68-bb65-6ca187412857,Phu Nho Quan (E),no problem found,,ground survey,42,,,
+79ee184d-f9cc-435f-a5c9-23896d14930d,Banteai Srei (E),position warning,measured over 600 m; river patches say far off,ground survey,,fires,1604,blind-windows
+7a51e6e8-8e6e-40a8-9c0a-9b3294d9dbe1,Poste du Lac (E),no problem found,,ground survey,151,,,
+7a5fc271-21ee-4053-9438-40a66873e691,Phong-Saly (E),no problem found,,ground survey,60,,,
+7b61f45a-fca6-4244-b4f2-5a9cf79e556c,Stung Treng (E),position warning,measured over 600 m; river patches say far off,ground survey,,fires,1092,blind-windows
+7bf1330c-2cf2-4974-9daa-dded9ed72d00,Söng Cau (E),no problem found,,ground survey,95,,,
+7c7b90fa-a2ef-4978-8765-75127fc5b0a3,Battambang (E),no problem found,,ground survey,81,,,
+7dd84a36-b79a-4d9f-a5c4-c1aa2ffb7a6d,Ban Mé Thuot (W),not checked,,ground survey,,,,
+7e292f27-1cd0-404a-ae59-5258900d5d54,Thanh-Ba (E),no problem found,,ground survey,67,,248,blind-mixed
+7ec6dcc4-ba07-4fb3-87ff-78ae548fcf17,Sop Cop (W),position warning,no ground survey,no ground survey,67,,,
+826a2182-bc32-4fa7-babe-59c784ec1440,Muong-Phine (E),no problem found,,ground survey,75,,194,blind-print
+827cfedf-312e-43de-9448-607462f4de31,Kon Plong (E),position warning,no ground survey,no ground survey,390,,,
+8289d9a6-6780-4f1e-8ead-7f9f137d6ada,Ha-Lang (W),no problem found,,ground survey,95,,,
+83501380-a456-4687-a6b7-76f798925a7e,Muong-Vène (W),no problem found,,ground survey,60,,,
+83de267b-a570-4534-b7ae-407998aea3e3,Phiafay (W),no problem found,,ground survey,157,,,
+84fd3f51-4dda-4e87-8b5f-925b47c7c4a3,Kompong Chhnang (E),no problem found,,ground survey,85,,,
+8714ef04-fd0b-44be-a324-1fefd2db9976,Trang Bang (W),no problem found,,ground survey,60,,,
+8777bf20-9e4e-4afb-8813-54a400c0c6c3,Tuyên-Quang (E),no problem found,,ground survey,60,,,
+87ea4c9f-fb7a-4d9f-9540-1a62f103624e,Dak To (W),position warning,no ground survey,no ground survey,404,,426,blind-print
+8a518936-b23a-4f7d-983e-a12288fd2ffa,Muong Hùn Xiêng Hung (W),position warning,no ground survey,no ground survey,120,,213,blind-flags
+8a876d4c-7193-461b-b60d-851df9542a1f,Diên Biên Phu (E),position warning,no ground survey,no ground survey,30,,82,blind-mixed
+8aecc8d9-3d3e-4fdf-9804-3f7de42ad360,Sambor (E),position warning,no ground survey; measured over 600 m; river patches say far off,no ground survey,,fires,1352,blind-windows
+8b5306bd-a96a-4fd3-8f2e-f84dea6362d7,Phnom Tabeng (W),position warning,no ground survey; river patches say far off,no ground survey,,fires,,
+8be2ff16-7f75-4f7c-aa18-56da5f04f88b,Bai-Thuong (E),no problem found,,ground survey,30,,,
+8be86779-1fe3-4aa6-a942-49ec733795e9,Van Gia (E),no problem found,,ground survey,60,,,
+8c05c8f8-eb60-471e-a1ff-9e1ed694d6d9,Sambor (W),position warning,river patches say far off,ground survey,,fires,,
+8cee7a7c-9dac-44b6-8d56-0ac9999f3ec7,Tang Phloch (W),position warning,no ground survey,no ground survey,,,,
+8de9e954-dc8d-468f-8dca-bae49e0ef081,Cam Ranh (E),no problem found,,ground survey,67,,,
+8e1cc8c5-76bd-4801-8a21-b3e8e61fe802,Kratié (W),position warning,river patches say far off,ground survey,,fires,186,blind-windows
+8e4520ca-5fd9-457b-9647-8a1f374d68ea,Sam Teu (W),position warning,no ground survey,no ground survey,30,,89,blind-561
+8f06c5b2-807b-4501-9f5c-c2bedcde85c1,Bai-Thuong (W),no problem found,,ground survey,42,,,
+8fa327fe-fb39-4258-835f-5a2e8ecd635b,Son Ha (E),not checked,,ground survey,,,,
+8fcd3ac5-7661-4284-9e43-d9dbcd5213fc,Bac-Ninh (W),no problem found,,ground survey,42,,,
+9038fcc1-e05b-4217-92a5-1942e2b0da80,Lovéa (E),no problem found,,ground survey,157,,72,blind-print
+90b6dcd2-269e-4829-9d22-32e92c5d68ee,Pak-Seng (W),no problem found,,ground survey,30,,,
+964a6bcc-c839-4bc4-a6e7-b2e8e4f7dd05,Kompong Som (E),position warning,no ground survey; measured over 600 m; river patches say far off,no ground survey,,fires,1508,blind-windows
+96773ca7-1f10-4969-93d0-ee8b35a33522,Saravane (E),no problem found,,ground survey,34,,,
+968508c9-868f-4610-bb24-0ad49e9913a9,Tây Ninh (W),no problem found,,ground survey,90,,,
+96bb8a0d-67c0-4762-9eb6-85c9be8df23c,Muong-Song-Khone (E),no problem found,,ground survey,42,,,
+97d155e5-ebb5-4402-8c4d-4fdb5fe8ccd6,Ban Nam Bac (E),position warning,no ground survey,no ground survey,15,,,
+9839a452-f7f8-4a10-a865-4e900eaa0788,Saigon (W),no problem found,,ground survey,108,,165,blind-print
+9931b535-4baa-4cfe-b9e1-eb45ce77d6e5,Poste Maître (E),no problem found,,ground survey,91,,,
+99aa654e-9c50-48b9-86d1-d246ac8520c4,Nha Trang (W),no problem found,,ground survey,42,,,
+99adde4f-9d56-4a66-b186-6c8e81b63d39,Vinh (E),no problem found,,ground survey,85,,,
+99bfdd1e-a6c2-48f7-bee4-6af18dfc860d,Kompong Trabeck (E),position warning,no ground survey,no ground survey,,,,
+9a1808b9-be9c-4323-9574-9d56bec7b5ca,Prey Veng (E),no problem found,,ground survey,95,,,
+9ac129b4-5037-407d-9f21-293766435fd4,Plei Ku (W),no problem found,,ground survey,237,,463,blind-print
+9b6715c9-6c2d-4446-a0ba-f402ce1fa370,Dalat (E),no problem found,,ground survey,62,,,
+9b67946f-3053-440b-9f05-ac07a1fb236b,Hôi Xuân (E),position warning,no ground survey,no ground survey,67,,,
+9c3b2401-66f9-4d0c-a86f-8101faa0fc40,Thât Khê (W),no problem found,,ground survey,30,,,
+9d1d3a7d-0d52-4120-9e37-e375ade1581f,Dinh-Lâp (E),no problem found,,ground survey,90,,,
+9e32a541-d9e6-4515-ab83-2976881acd06,Trang Bang (E),no problem found,,ground survey,67,,,
+9f0506bd-e3b6-4f1e-83c8-93015b6db101,Haut-Donnaï (W),no problem found,,ground survey,134,,162,blind-windows
+9f4f3b60-0538-4605-a126-ec9dfe94a5b6,Bassac (W),no problem found,,ground survey,150,,,
+9fc52532-7c6f-4367-bb74-b520e08f45bd,Srépok (E),position warning,no ground survey; measured over 600 m; river patches say far off,no ground survey,,fires,3367,blind-neighbours
+a14c47f9-37a0-4118-955a-b5adea93cb4e,Pak Hin Boun (W),position warning,no ground survey,no ground survey,15,,56,blind-flags
+a2115438-ffb3-4251-9bf7-5e71ff8a14bd,Ron (W),not checked,,not stated,21,,,
+a387ff3f-05c4-4d46-8470-079323555c40,Lai Châu (E),no problem found,,ground survey,60,,,
+a38bfb69-ab45-455b-abe8-9368598edf0e,Lôc Ninh (W),no problem found,,ground survey,150,,,
+a4851907-0882-4ab2-9e72-6009ac35f1be,Dalat (W),no problem found,,ground survey,67,,,
+a6664e2e-d9ae-4061-b290-a2685a1dea45,Tang Phloch (E),position warning,no ground survey,no ground survey,,,,
+a7902329-39c0-4ce2-939b-fda7dd57f9b8,Ban Don (E),no problem found,,ground survey,90,,,
+a7f065d8-3c46-447c-a7fd-23e9455db6b4,Pho Bình Gia (E),not checked,,ground survey,,,,
+a8039626-c205-4a4d-a136-87acb33c2fc8,Than-Poun (E),not checked,,ground survey,,,,
+aa3c4bcb-9070-40dc-8ce0-9bd098429f28,Beng Lovéa (E),no problem found,,ground survey,62,,,
+ab1d3f59-f24f-4462-a398-24f53e7a0e66,Muong Vène (E),position warning,no ground survey,no ground survey,30,,,
+ab592683-7ea2-43e7-bf78-bbcbc8dc1045,Luc-An-Chau (W),no problem found,,ground survey,54,,162,blind-print
+ab99db79-58e1-4535-928e-49fe6c7723e8,Lai Châu (W),no problem found,,ground survey,101,,,
+ad354af4-724c-4ddf-86a0-3357c4c6a635,Dinh-Lâp (W),no problem found,,ground survey,42,,,
+ae3c2983-9710-416b-82e6-7448c1414c78,Diên Biên Phu (W),position warning,measured over 600 m; river patches say far off,ground survey,,fires,835,blind-windows
+ae657f84-69bf-497a-8fac-0ecb0e95cea5,Blao (E),no problem found,,ground survey,95,,,
+af1c3c1f-23e3-42ed-b1e7-817294de015e,Ha Tinh (E),no problem found,,ground survey,30,,,
+b0cc3cba-df54-42d8-80f0-5d9be95560ef,Ban Ko Kieng (E),position warning,no ground survey,no ground survey,,,111,blind-print
+b12f0296-9d70-4ec2-83fd-90fb57fba38a,Krau Chmar (E),no problem found,,ground survey,42,,,
+b2ced5b1-57e4-4406-93ff-9f2d44d25f9f,Mimot (W),no problem found,,ground survey,150,,,
+b32de2dc-e2ec-4ca4-8769-24c111fb8b9c,Phnom Leach (E),position warning,river patches say far off,ground survey,,fires,,
+b3b427b3-26d3-4646-9159-f6d09f6a54b1,Mu Gia (W),no problem found,,ground survey,138,,,
+b3d24e3f-eeb0-47dc-9d81-3456c27794ba,Cua Rao E (E),no problem found,,ground survey,95,,,
+b4943ce2-14f7-40f4-a375-f9f0f5b4da5a,Dong-Van (W),no problem found,,ground survey,30,,266,blind-561
+b4c0df32-632c-48d6-ba19-42e4f49aa409,Pho Bình Gia (W),not checked,,ground survey,,,,
+b5bdbead-dd62-4a7c-b935-9e237211fcc6,Hué (E),no problem found,,ground survey,85,,126,blind-mixed
+b6db55fe-1f0d-444e-b06f-ebb883e56286,Hà Giang (E),no problem found,,ground survey,90,,,
+b7195d8d-37e0-43ed-bbf0-bbae860080d5,Prek Preas (W),no problem found,,ground survey,258,,187,blind-561
+b88f996a-4c14-4a61-b753-71a8b1a341b6,Muong Het (E),no problem found,,ground survey,150,,,
+b90ff4e3-f256-43f0-9316-52163827f955,Luân Châu (E),position warning,no ground survey,no ground survey,67,,312,blind-windows
+b99455b8-0b70-4dee-9457-071f7cf6e73d,Lao-Bao (E),no problem found,,ground survey,62,,,
+ba3f38a6-78ed-49d6-a656-8390961cab3b,Qui Nhon (E),no problem found,,ground survey,134,,,
+ba67ffe5-1eb4-45fa-b7df-bea82197d78a,Hanoi (W),no problem found,,ground survey,30,,,
+bb385758-17f8-41bf-b5a9-1ca706a1966b,Ban-Poung (E),position warning,no ground survey,no ground survey,,,,
+bcb3c495-d935-4ba7-b505-7ba8fbdd2fd4,Poste Deshayes (E),position warning,no ground survey; measured over 600 m; river patches say far off,no ground survey,,fires,2538,blind-print
+bccf5524-8214-4088-8453-2395a08927a4,Thât Khê (E),no problem found,,ground survey,15,,,
+bce71023-a522-4b30-91ea-d01602e1c50d,Dak Sut (E),no problem found,,ground survey,108,,,
+bcf2da50-f093-41aa-b1bf-a3c9e53d8b4e,Muong Khoua (W),position warning,no ground survey; measured over 600 m,no ground survey,101,,1412,blind-flags
+bd52c73f-56ac-4115-a562-cbe7ec3544be,Muong Son (E),position warning,no ground survey,no ground survey,45,,,
+be1b968e-262c-412b-93c7-098c4f8d0555,Hué (W),no problem found,,ground survey,42,,,
+bee1af1a-b48f-4db1-9243-59772c86f86e,Moung (E),no problem found,,ground survey,67,,,
+bf9b52c4-b626-4171-87c0-c1e538fdccbe,Sisophon (E),no problem found,,ground survey,90,,,
+c18b8494-09c5-43e6-bd9b-18f40696b32e,Muong Soui (E),no problem found,,ground survey,134,,,
+c19c68a6-5ce8-4b74-86ec-9272f0c98a21,Phan Rang (E),no problem found,,ground survey,42,,,
+c2e4834c-c81d-4666-a264-42587589851a,Paksane (E),position warning,no ground survey,no ground survey,,,,
+c2e76617-25b2-46c9-ad2c-6944de3bfee9,Djiring (W),no problem found,,ground survey,95,,,
+c46c6f64-8a24-4d88-a68c-ca8cb3ec2009,Haute Sé Kong (E),position warning,no ground survey; river patches say far off,no ground survey,,fires,,
+c4963daf-5b8a-4448-a1d2-8fbebfafcbed,Luân Châu,position warning,river patches say far off,ground survey,,fires,,
+c4a278c5-dc5d-4375-879b-2a7bc95f68ad,Phnom Penh (E),position warning,river patches say far off,ground survey,,fires,181,blind-print
+c4a6bf0a-278d-4125-9e2e-6e7a155b7e9e,Cam Pha (W),not checked,,not stated,67,,,
+c6e8df0d-5d66-4675-a9a0-c89c00ea87b2,Thanh-Ba (W),no problem found,,ground survey,0,,,
+c7b7949d-de54-4341-8616-a256dddd5771,Khang Khai (E),position warning,no ground survey,no ground survey,109,,,
+c8846603-1059-4d7f-be78-75708191e447,Tô Bông,no problem found,,ground survey,90,,,
+cba8286c-239d-44cb-85f7-a2cbc24abb61,Muong Phalane (W),no problem found,,ground survey,108,,,
+cbc3475a-6518-49a6-a930-867fdacc6ca0,Bong Son (E),not checked,,ground survey,,,,
+cd6025f9-4e9b-46ab-8554-94053bcb6e97,Haute-Sé Kong (W),position warning,no ground survey; river patches say far off,no ground survey,,fires,,
+cdd7b58e-a6b5-421e-be3e-f8e3a2ad4916,Trapeang Kraleng (E),position warning,no ground survey,no ground survey,47,,145,blind-print
+cf74a1ab-79c2-4c98-9007-20225ffa35f9,Pak Hin Boun (E),position warning,no ground survey,no ground survey,30,,100,blind-mixed
+d09fc5ba-d87e-4504-bb1d-e16c133cf4f7,Bac-Ninh (E),no problem found,,ground survey,67,,,
+d1db5882-a158-43d8-8ae8-420b57f13919,Blao (W),position warning,no ground survey,no ground survey,223,,304,blind-print
+d381f1c3-5d92-4b25-8e36-0106480d525e,Tourane (W),no problem found,,ground survey,60,,,
+d4d4bb88-f2ac-42c8-856a-c048c781b1b6,Phnom Leach (W),position warning,river patches say far off,ground survey,,fires,,
+d5139795-2c78-4159-a376-0ef11f1c0f46,Trapéang Chong (E),no problem found,,ground survey,30,,,
+d53fd730-3d18-413d-b711-c1a21bb74e32,Chamnop (E),position warning,no ground survey; river patches say far off,no ground survey,,fires,,
+d5482d05-911f-46dd-b02d-c0f85dae5abd,Ban Tur (W),no problem found,,ground survey,272,,,
+d6a87608-2a5a-4fe5-a6b2-f67ecfc66bf9,Russey Chrum (W),position warning,no ground survey,no ground survey,481,,,
+d7561735-d521-4aa7-ba74-de5b3e992789,Bac-Kan (E),no problem found,,ground survey,60,,232,blind-print
+d7a35019-ec33-4418-8733-334ee1e4d313,Ninh Binh (E),not checked,,ground survey,,,,
+d8d61cd1-216a-4d0c-a3d2-7461eca8741e,Nam Dinh (E),not checked,,not stated,30,,,
+d968da88-9c90-46bb-8376-b410f1bfc9fd,Cheo Reo (W),not checked,,ground survey,,,108,blind-561
+da274467-2985-43b4-a0ae-dc6f2b64ef4a,Qui Nhon (W),no problem found,,ground survey,181,,,
+db0171f6-564e-4d7c-94a6-cde0f8b4198f,Ban-Calan (E),no problem found,,ground survey,30,,,
+dcc604ec-7a19-4b8f-b850-88e2dd360c6b,Borikhane (W),no problem found,,ground survey,75,,,
+dcfb2452-b976-4092-bddb-8c9e04300db3,Tu Lê (E),no problem found,,ground survey,60,,,
+dd3e54c5-a7af-46fe-8e51-9bd79be31b98,Phsar Oudong (E),not checked,,ground survey,,,,
+dd424aed-fd34-4882-a2b7-6953ec6d82d9,Ban-Calan (W),no problem found,,ground survey,108,,321,blind-561
+dd513b9b-d4de-439e-9a49-694827a647f6,Bao-Lac (W),no problem found,,ground survey,67,,,
+df533792-d419-4d30-bb4a-3db7f2778992,Kon Plong (W),no problem found,,ground survey,153,,,
+dfe53d27-d8d1-4410-b107-941e5fa19061,Hai Phong (W),no problem found,,ground survey,85,,263,blind-561
+e0555f42-2f14-4075-b0d5-b0e68ce81a1e,Saigon (E),no problem found,,ground survey,148,,,
+e0aee830-25aa-4530-bf11-a8b8528f9b02,Kompong Trabeck (W),no problem found,,ground survey,81,,62,blind-561
+e13bcdfc-b852-4349-8119-f988ff6e44ec,Phnom Deck (E),position warning,river patches say far off,ground survey,,fires,,
+e19c409d-e2bb-469e-8c6c-ed7c8d3fcf3f,Dô-Son (W),not checked,,ground survey,,,,
+e19e7743-f209-4947-a2d1-d40c3a11948d,Muong Song Khone (W),no problem found,,ground survey,15,,,
+e43f0089-a1bf-4fc1-a8db-1defaeb24e9a,Mimot (E),no problem found,,ground survey,75,,,
+e4bde047-eb08-4db5-a7b2-c91464f63073,Attopeu (E),position warning,no ground survey; rivers flag it; measured over 600 m; river patches say far off,no ground survey,1148,fires,1040,blind-flags
+e6ee3683-83a9-4497-b95e-7b38a0dc5c12,Muong Phine (W),no problem found,,ground survey,42,,,
+e7c9b604-d451-484b-af6d-10cbc3a95f9c,Viêt Trì (W),no problem found,,ground survey,95,,,
+e7cc411f-63a5-46c8-81da-719ec613014b,Muong Ou Tay (E),no problem found,,ground survey,0,,,
+e89efc64-76cd-4eff-84c3-d92b12819c60,Muong May (E),position warning,no ground survey,no ground survey,60,,,
+e8b02c15-5e15-4bc5-bf99-b5d4e2c008e2,Nha Trang (E),no problem found,,ground survey,95,,,
+ea1c8a7d-775c-49bc-9896-5040f07ac4c6,Paksane (W),position warning,no ground survey,no ground survey,134,,124,blind-flags
+ec38e660-4e32-4a88-abc8-aaf4d591b34f,Khê Kiên (W),no problem found,,ground survey,42,,,
+edb34855-cc39-4b9b-83cd-113f5aafb505,Vientiane Ban Keun (E),position warning,no ground survey,no ground survey,30,,,
+edd8be90-fa2d-422f-aa46-cbc1f6c657ac,Phan Thiet (E),no problem found,,ground survey,134,,,
+ef0c22d1-720b-4f0e-9f42-814b700131c3,Mahaxay (E),position warning,no ground survey,no ground survey,60,,38,blind-561
+ef26c8fc-32b2-49ab-b1ed-ddbf8e7378dc,Phong Thô (E),no problem found,,ground survey,129,,461,blind-print
+efee6216-8b35-4068-9d60-3a822ce1c649,Ya Li (E),position warning,no ground survey,no ground survey,400,,558,blind-561
+f0c155b7-7fb0-46c9-8224-70260a45e494,Son Tây (E),no problem found,,ground survey,30,,,
+f1730eb8-f52f-483d-a00c-dc1d9e29e648,Bong Son (W),no problem found,,ground survey,42,,,
+f19d7c4c-c0f5-4974-999a-78a1769ab739,Ream (W),position warning,no ground survey,no ground survey,,,,
+f3406ea3-521d-4bb9-a252-d2b2d18b2315,Van Gia (W),no problem found,,ground survey,95,,77,blind-print
+f352f638-c8e5-4480-ba1b-2bf81043b1d5,Ha Tinh (W),no problem found,,ground survey,42,,,
+f4201ba5-30de-46e8-8ae6-b109b9dc6f41,Kompong Thom (W),no problem found,,ground survey,85,,,
+f5f8e3ca-c814-4385-a0db-56fec17db2b0,Cheo Reo (E),no problem found,,ground survey,150,,,
+f615ed7e-c125-4768-9820-9ec44dccddec,Ban Tur (E),no problem found,,ground survey,95,,,
+f69076ab-fb15-4497-a411-d60d6cbb6b05,Són-La (E),no problem found,,ground survey,67,,,
+f7aeeae2-162a-4f1f-96f7-ba6a62b82d44,Son Tây (W),no problem found,,ground survey,60,,124,blind-561
+f819c248-7cf7-4fb8-9c70-eecce06b1e2e,Hanoi (E),no problem found,,ground survey,67,,,
+f889bb60-3c3c-4b0e-b14b-69754e1afa15,An Khê (E),no problem found,,ground survey,75,,96,blind-561
+f8c55f03-0aa0-47ef-8c68-badf98156649,Chong Kal (W),position warning,no ground survey; river patches say far off,no ground survey,,fires,,
+f96d1436-5762-4120-8c52-c41234dc3ddc,Chamnop (W),position warning,measured over 600 m; river patches say far off,rough ground work,,fires,1049,blind-561
+f9dd1cd4-018d-4b59-acfa-7d5536ceb55c,Ban Ko Kieng (W),position warning,no ground survey,no ground survey,150,,,
+f9fc556b-8311-4e0a-8f72-fd5801b13ef1,Quan-Ba (E),no problem found,,ground survey,120,,,
+fa43ed0f-d887-4564-a23e-9550cd87d25b,Phong Thô (W),position warning,river patches say far off,ground survey,,fires,,
+facf1520-9fbd-481c-914a-a7f55428972c,Borikhane (E),no problem found,,ground survey,42,,131,blind-561
+fadb82f8-32f1-4c82-93d2-2cffac7a3168,Mon-Cay (W),no problem found,,ground survey,0,,,
+fbb1f2cc-31e8-4d10-926a-d5de49d105ad,Quang Tri (E),no problem found,,ground survey,67,,,
+fbe9e63d-1b00-44b4-b88f-50f67a3c5871,Pa-Kha (W),no problem found,,ground survey,109,,,
+fcc45374-c84d-4901-89c8-bd7cc938791d,Djiring (E),no problem found,,ground survey,136,,,
+fdbf4d00-3080-47b9-ad55-e7ab7f8cadc9,Siem Réap (E),no problem found,,ground survey,162,,,
+ff489df1-78c9-40cd-a0b9-bbb5ac956310,Lang Son (W),not checked,,ground survey,,,,

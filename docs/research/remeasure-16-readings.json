@@ -1,0 +1,196 @@
+{
+ "what": "Claude's reading of the 34 far points, answers known; not a test",
+ "intro": "<h1>Far points, side by side</h1><p>Black ring: the point you marked. Red: today's rivers. Look for the picture where red lies on the old map's blue. The last group uses today's relief instead: red triangles are real summits with their height. The headings are Claude's reading, not a blind one.</p>",
+ "groups": [
+  {
+   "title": "Your click is wrong, the sheet is in place",
+   "rows": [
+    {
+     "row": 2,
+     "picture": "02.jpg",
+     "reading": "The river junction already fits as placed."
+    },
+    {
+     "row": 20,
+     "picture": "20.jpg",
+     "reading": "The river fits as placed."
+    },
+    {
+     "row": 28,
+     "picture": "28.jpg",
+     "reading": "The stream fits as placed."
+    },
+    {
+     "row": 21,
+     "picture": "21.jpg",
+     "reading": "Probably. You marked a road junction; the river on the left fits as placed. The road may have moved."
+    },
+    {
+     "row": 14,
+     "picture": "14.jpg",
+     "reading": "Probably. You marked the tip of a Mekong island, which can move; the side stream fits roughly as placed."
+    }
+   ]
+  },
+  {
+   "title": "Your click is wrong, but the sheet is off anyway",
+   "rows": [
+    {
+     "row": 11,
+     "picture": "11.jpg",
+     "reading": "Two side streams fit at 1.8 km, not at your click."
+    },
+    {
+     "row": 12,
+     "picture": "12.jpg",
+     "reading": "The river fits at 1.4 km; you took another junction."
+    },
+    {
+     "row": 23,
+     "picture": "23.jpg",
+     "reading": "The bends fit at 750 m, not 6 km."
+    },
+    {
+     "row": 30,
+     "picture": "30.jpg",
+     "reading": "The river fits at 3.9 km: worse than your click says."
+    },
+    {
+     "row": 31,
+     "picture": "31.jpg",
+     "reading": "Probably about 4 km, like the point above."
+    }
+   ]
+  },
+  {
+   "title": "Your click is right, the sheet is off",
+   "rows": [
+    {
+     "row": 9,
+     "picture": "09.jpg",
+     "reading": ""
+    },
+    {
+     "row": 10,
+     "picture": "10.jpg",
+     "reading": ""
+    },
+    {
+     "row": 4,
+     "picture": "04.jpg",
+     "reading": ""
+    },
+    {
+     "row": 5,
+     "picture": "05.jpg",
+     "reading": ""
+    },
+    {
+     "row": 7,
+     "picture": "07.jpg",
+     "reading": "Probably: the junction fits at your click, but the old river is drawn roughly."
+    },
+    {
+     "row": 19,
+     "picture": "19.jpg",
+     "reading": "Roughly: the river fits a little further, 2 km."
+    },
+    {
+     "row": 15,
+     "picture": "15.jpg",
+     "reading": ""
+    },
+    {
+     "row": 16,
+     "picture": "16.jpg",
+     "reading": ""
+    },
+    {
+     "row": 17,
+     "picture": "17.jpg",
+     "reading": ""
+    },
+    {
+     "row": 22,
+     "picture": "22.jpg",
+     "reading": ""
+    },
+    {
+     "row": 24,
+     "picture": "24.jpg",
+     "reading": ""
+    },
+    {
+     "row": 25,
+     "picture": "25.jpg",
+     "reading": ""
+    },
+    {
+     "row": 26,
+     "picture": "26.jpg",
+     "reading": ""
+    },
+    {
+     "row": 27,
+     "picture": "27.jpg",
+     "reading": ""
+    },
+    {
+     "row": 29,
+     "picture": "29.jpg",
+     "reading": ""
+    },
+    {
+     "row": 32,
+     "picture": "32.jpg",
+     "reading": ""
+    },
+    {
+     "row": 33,
+     "picture": "33.jpg",
+     "reading": "Roughly: about 800 m from the river match."
+    },
+    {
+     "row": 34,
+     "picture": "34.jpg",
+     "reading": ""
+    }
+   ]
+  },
+  {
+   "title": "Settled with the height map: 4 of 6",
+   "rows": [
+    {
+     "row": 1,
+     "picture": "dem01.jpg",
+     "reading": "Click wrong, sheet in place. The map prints 1172 m; a 1177 m summit is 100 m from the sheet's place. Your click is on a slope."
+    },
+    {
+     "row": 3,
+     "picture": "dem03.jpg",
+     "reading": "Click wrong, sheet in place. The peaks to the left (998) and right (1280) line up with 972 and 1229; the nearest summit is 200 m away."
+    },
+    {
+     "row": 8,
+     "picture": "dem08.jpg",
+     "reading": "Click wrong, sheet in place. Printed 887 falls on 886, and the ground at the point is 818 m where the map prints 816. You took the higher summit, 890."
+    },
+    {
+     "row": 13,
+     "picture": "dem13.jpg",
+     "reading": "Click right. The sheet puts this mountain on a flat plain; the real one is 2.6 km away, at your click."
+    },
+    {
+     "row": 6,
+     "picture": "dem06.jpg",
+     "reading": "Not settled. The peak Xa Drông (1333) falls on 1331, so the sheet is in place there. The road by the pass may still be drawn about 1 km off."
+    },
+    {
+     "row": 18,
+     "picture": "dem18.jpg",
+     "reading": "Not settled. The ground is flat."
+    }
+   ]
+  }
+ ]
+}

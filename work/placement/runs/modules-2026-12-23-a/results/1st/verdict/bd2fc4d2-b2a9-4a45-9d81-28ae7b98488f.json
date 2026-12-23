@@ -1,0 +1,340 @@
+{
+ "sheet": "bd2fc4d2-b2a9-4a45-9d81-28ae7b98488f",
+ "module": "verdict",
+ "answer": {
+  "frame": [
+   -112.5,
+   -75.0,
+   -600.0,
+   -550.0
+  ],
+  "gcps": [
+   {
+    "pixel": [
+     72.0,
+     331.0
+    ],
+    "lonlat": [
+     104.808386,
+     12.12583
+    ]
+   },
+   {
+    "pixel": [
+     1383.5,
+     322.5
+    ],
+    "lonlat": [
+     104.980701,
+     12.126658
+    ]
+   },
+   {
+    "pixel": [
+     2695.0,
+     314.0
+    ],
+    "lonlat": [
+     105.153016,
+     12.127337
+    ]
+   },
+   {
+    "pixel": [
+     78.5,
+     2078.5
+    ],
+    "lonlat": [
+     104.80931,
+     11.899827
+    ]
+   },
+   {
+    "pixel": [
+     1389.5,
+     2070.1
+    ],
+    "lonlat": [
+     104.981415,
+     11.900647
+    ]
+   },
+   {
+    "pixel": [
+     2700.5,
+     2061.6
+    ],
+    "lonlat": [
+     105.153521,
+     11.901318
+    ]
+   },
+   {
+    "pixel": [
+     85.0,
+     3826.0
+    ],
+    "lonlat": [
+     104.810216,
+     11.67382
+    ]
+   },
+   {
+    "pixel": [
+     1395.5,
+     3817.6
+    ],
+    "lonlat": [
+     104.982114,
+     11.674632
+    ]
+   },
+   {
+    "pixel": [
+     2706.0,
+     3809.3
+    ],
+    "lonlat": [
+     105.154013,
+     11.675295
+    ]
+   }
+  ],
+  "by": [
+   "the sheet's name",
+   "the margin"
+  ],
+  "claims": [
+   {
+    "frame": [
+     -112.5,
+     -75.0,
+     -600.0,
+     -550.0
+    ],
+    "from": [
+     "printed km"
+    ],
+    "said": {
+     "catalogue": "agrees",
+     "title": "agrees",
+     "km": "agrees",
+     "shape": "agrees",
+     "scale": "cannot tell",
+     "cell_lines": "cannot tell",
+     "open_side": "agrees",
+     "whole_scan": "agrees"
+    },
+    "agree": [
+     "the sheet's name",
+     "the margin"
+    ],
+    "why": []
+   },
+   {
+    "frame": [
+     37.5,
+     75.0,
+     -600.0,
+     -550.0
+    ],
+    "from": [
+     "printed km"
+    ],
+    "said": {
+     "catalogue": "objects",
+     "title": "cannot tell",
+     "km": "agrees",
+     "shape": "agrees",
+     "scale": "cannot tell",
+     "cell_lines": "cannot tell",
+     "open_side": "agrees",
+     "whole_scan": "agrees"
+    },
+    "agree": [
+     "the margin"
+    ],
+    "why": [
+     "only the margin for the cell"
+    ]
+   },
+   {
+    "frame": [
+     -112.5,
+     -75.0,
+     600.0,
+     650.0
+    ],
+    "from": [
+     "printed km"
+    ],
+    "said": {
+     "catalogue": "objects",
+     "title": "cannot tell",
+     "km": "agrees",
+     "shape": "agrees",
+     "scale": "cannot tell",
+     "cell_lines": "cannot tell",
+     "open_side": "agrees",
+     "whole_scan": "agrees"
+    },
+    "agree": [
+     "the margin"
+    ],
+    "why": [
+     "only the margin for the cell"
+    ]
+   },
+   {
+    "frame": [
+     37.5,
+     75.0,
+     600.0,
+     650.0
+    ],
+    "from": [
+     "printed km"
+    ],
+    "said": {
+     "catalogue": "objects",
+     "title": "cannot tell",
+     "km": "agrees",
+     "shape": "agrees",
+     "scale": "cannot tell",
+     "cell_lines": "cannot tell",
+     "open_side": "agrees",
+     "whole_scan": "agrees"
+    },
+    "agree": [
+     "the margin"
+    ],
+    "why": [
+     "only the margin for the cell"
+    ]
+   },
+   {
+    "frame": [
+     -112.5,
+     -75.0,
+     500.0,
+     550.0
+    ],
+    "from": [
+     "printed km"
+    ],
+    "said": {
+     "catalogue": "objects",
+     "title": "cannot tell",
+     "km": "agrees",
+     "shape": "agrees",
+     "scale": "cannot tell",
+     "cell_lines": "cannot tell",
+     "open_side": "agrees",
+     "whole_scan": "agrees"
+    },
+    "agree": [
+     "the margin"
+    ],
+    "why": [
+     "only the margin for the cell"
+    ]
+   },
+   {
+    "frame": [
+     37.5,
+     75.0,
+     500.0,
+     550.0
+    ],
+    "from": [
+     "printed km"
+    ],
+    "said": {
+     "catalogue": "objects",
+     "title": "cannot tell",
+     "km": "agrees",
+     "shape": "agrees",
+     "scale": "cannot tell",
+     "cell_lines": "cannot tell",
+     "open_side": "agrees",
+     "whole_scan": "agrees"
+    },
+    "agree": [
+     "the margin"
+    ],
+    "why": [
+     "only the margin for the cell"
+    ]
+   }
+  ]
+ },
+ "declined": null,
+ "settings": {
+  "titles": "REPO/work/placement/inputs/title-places.json",
+  "title_km": 4,
+  "sides": 0.0045,
+  "skew": 0.01,
+  "cut_px": 40,
+  "ruler_km": 0.2,
+  "box_px": 12,
+  "pixel_shape": 0.9997,
+  "tall": 117.9,
+  "neighbours": true,
+  "snap_km": 0.5,
+  "scan_groups": "work/placement/runs/modules-2026-12-23-a/scan-groups.json",
+  "scale_tol": 0.05,
+  "scale_xy": 0.02,
+  "line_km": [
+   0.3,
+   2.5
+  ],
+  "cells": "REPO/work/placement/inputs/catalogue-cells-1st.json",
+  "names": "REPO/work/placement/inputs/sheet-names.json",
+  "shape": 0.01,
+  "witnesses": [
+   "catalogue",
+   "title",
+   "km",
+   "shape",
+   "scale",
+   "cell_lines",
+   "open_side",
+   "whole_scan"
+  ]
+ },
+ "needs": {
+  "cut/bd2fc4d2-b2a9-4a45-9d81-28ae7b98488f": "a6423d77eaf97396fa19e210d1e0f6644faaa6d9924d7036c26836399ec279f7",
+  "corners/bd2fc4d2-b2a9-4a45-9d81-28ae7b98488f": "6491cef9c48ecfff5c7a70978ecd2198409c2558c858a69884e846f5c4f757dc",
+  "type/bd2fc4d2-b2a9-4a45-9d81-28ae7b98488f": "3e889cc30f0baf7abb4eb2ae0a7a2d6790c590c0282c7483394be9bc64fe8550",
+  "box_numbers/bd2fc4d2-b2a9-4a45-9d81-28ae7b98488f": "44d2c6b40ac9d805a531c4afc3a001987fffa583c4efe0b4aab776aaf8794b43"
+ },
+ "reads": {
+  "REPO/work/placement/inputs/catalogue-cells-1st.json": "853a4d57e63cc2b7077f28b8765e8e8897440569a8944fe6376722a1b0d6465c",
+  "REPO/work/placement/inputs/scan-scale-561.json": "235d86b6f51b3d6d3ecaa73f23d9a14e280a6931591d9dd0c2def41bf036b155",
+  "REPO/work/placement/inputs/sheet-names.json": "f5fd4ac1f6eaa9c914046dad5634b42b41d172840fdd8ab00a759b9cc484ebe8",
+  "REPO/work/placement/inputs/title-places.json": "ee5faf7b278822f9c77a87b1a2b200e3453fc5edcd01b9fa3eac87ae18855c1a",
+  "REPO/work/placement/runs/modules-2026-12-23-a/scan-groups.json": "9a8158139c367de8d33b5cada80b63876e19fe1795c3a8aeba7f4b82bf846ef4",
+  "REPO/work/placement/vma_place/profiles/series.json": "5eea5c0e64aae3282f67661fc36644322157621531ba255e717ddc1351e8e184"
+ },
+ "code": {
+  "REPO/work/core/vma_core/__init__.py": "78d31ed31eeb09ee2413a0083acf8e0192e14529578715a8cb5073a881d8e719",
+  "REPO/work/core/vma_core/iiif.py": "717830c2753f46a80693dad86a992f09caf8929dbe8951bf99b8ab8421c5d3ed",
+  "REPO/work/core/vma_core/paths.py": "aec6d4b4c118e4c738a674d61b5a9194abaf434a357832d8e2eb8f7ef498cb3c",
+  "REPO/work/placement/vma_place/cut.py": "b08bc79ac7f1a7804b3b446e96aa95c3cf8b5d039f8213bf95f1a92c2fc5bdaf",
+  "REPO/work/placement/vma_place/grid.py": "aad19b04fe3c730844f5914fa53b4aff2e680634be1cb61982a65692398a02f4",
+  "REPO/work/placement/vma_place/judge.py": "9165ccb627a52dd534528fb37c67d0dc77064ddc279dca738439dedd9ee8288f",
+  "REPO/work/placement/vma_place/open_side.py": "623e3fedcc72ad8c14eb10383144d3ea81fb6115b29aac736122f32bc227d369",
+  "REPO/work/placement/vma_place/own_print.py": "294813e7441e9cd4ac1fa2b0961b10d1089badc4efa21ba773e4a42d8168e718",
+  "REPO/work/placement/vma_place/place.py": "db397651d8fd6aaa2be415a289b54f6c2369c5296da96a097c6de54e70cb48a5",
+  "REPO/work/placement/vma_place/shape.py": "d311f60df515c58da1596e8e96ffe2db89c40583d524031c75f05e81e31c3358",
+  "REPO/work/placement/vma_place/ticks.py": "00be391d1c501a0a1a884da40bfbfa6569939a726562827b52f62036e08fa4c5",
+  "REPO/work/placement/vma_place/tiles.py": "efb5514e692589dd09f77357366b7a020370425a4572ff498cfaa26af422b07f",
+  "REPO/work/placement/vma_place/witnesses.py": "b043bad2f86ef7db36c1606c31084a49a2edc340fd5e56101f29d3c7d7e0b92a"
+ },
+ "python": {
+  "version": "3.14.7",
+  "numpy": "2.5.5",
+  "PIL": "13.0.0"
+ },
+ "seconds": 0.06
+}

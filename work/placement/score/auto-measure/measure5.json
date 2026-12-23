@@ -1,0 +1,45 @@
+{
+ "9c974b0b-bad6-4116-970d-625f2ce7d44a": {
+  "edition": "1st",
+  "readings": 7,
+  "supported": 3,
+  "measured": false
+ },
+ "6b244862-b9c0-4d3c-af24-89f101c50665": {
+  "edition": "1st",
+  "readings": 18,
+  "supported": 6,
+  "measured": false
+ },
+ "01b90431-935e-403a-ac26-e4922dd0dfb5": {
+  "edition": "2nd",
+  "readings": 31,
+  "supported": 15,
+  "measured": false
+ },
+ "a2aef484-09ab-4bee-9be9-bcfbc44d8501": {
+  "edition": "2nd",
+  "readings": 64,
+  "supported": 29,
+  "measured": false
+ },
+ "8553f73b-a048-4aae-8dab-c13de11b1a12": {
+  "edition": "2nd",
+  "readings": 63,
+  "supported": 52,
+  "measured": true,
+  "error_m": 92.43416490252568,
+  "vector": [
+   60.0,
+   -60.0
+  ],
+  "rivers": [
+   60.0,
+   -30.0
+  ],
+  "hills": [
+   105.0,
+   -90.0
+  ]
+ }
+}

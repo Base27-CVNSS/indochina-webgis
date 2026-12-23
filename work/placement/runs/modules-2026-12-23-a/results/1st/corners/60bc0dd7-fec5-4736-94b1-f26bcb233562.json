@@ -1,0 +1,62 @@
+{
+ "sheet": "60bc0dd7-fec5-4736-94b1-f26bcb233562",
+ "module": "corners",
+ "answer": {
+  "NW": {
+   "px": [
+    295.01,
+    482.0
+   ],
+   "why": "network, spread 0.00"
+  },
+  "NE": {
+   "px": [
+    4720.26,
+    489.0
+   ],
+   "why": "network, spread 0.73"
+  },
+  "SE": {
+   "px": [
+    4711.0,
+    6383.01
+   ],
+   "why": "network, spread 0.00"
+  },
+  "SW": {
+   "px": [
+    287.25,
+    6379.5
+   ],
+   "why": "network, spread 0.89"
+  }
+ },
+ "declined": null,
+ "settings": {
+  "finder": "network"
+ },
+ "needs": {
+  "net_corners/60bc0dd7-fec5-4736-94b1-f26bcb233562": "d33b4314209f8cac484700e2832579758a9f0c66d32dc50980ae93c7ee138cb6",
+  "type/60bc0dd7-fec5-4736-94b1-f26bcb233562": "3e6386afa6e797e128cca82e6f8355d3f4ea6a137f99633fe4c479a143d0af1e",
+  "cut/60bc0dd7-fec5-4736-94b1-f26bcb233562": "8a16620a166e333dcfbc9506e2a80e1acb05194f2c904dec68a34a955eaad211"
+ },
+ "reads": {
+  "REPO/work/placement/vma_place/profiles/series.json": "5eea5c0e64aae3282f67661fc36644322157621531ba255e717ddc1351e8e184"
+ },
+ "code": {
+  "REPO/work/core/vma_core/__init__.py": "78d31ed31eeb09ee2413a0083acf8e0192e14529578715a8cb5073a881d8e719",
+  "REPO/work/core/vma_core/iiif.py": "717830c2753f46a80693dad86a992f09caf8929dbe8951bf99b8ab8421c5d3ed",
+  "REPO/work/core/vma_core/paths.py": "aec6d4b4c118e4c738a674d61b5a9194abaf434a357832d8e2eb8f7ef498cb3c",
+  "REPO/work/placement/vma_place/corners.py": "ae1c58fd25f8cf750ae4c20a05b622a5b8f4f906b18197bf8f8ba724445bc763",
+  "REPO/work/placement/vma_place/cut.py": "b08bc79ac7f1a7804b3b446e96aa95c3cf8b5d039f8213bf95f1a92c2fc5bdaf",
+  "REPO/work/placement/vma_place/open_side.py": "623e3fedcc72ad8c14eb10383144d3ea81fb6115b29aac736122f32bc227d369",
+  "REPO/work/placement/vma_place/shape.py": "d311f60df515c58da1596e8e96ffe2db89c40583d524031c75f05e81e31c3358",
+  "REPO/work/placement/vma_place/tiles.py": "efb5514e692589dd09f77357366b7a020370425a4572ff498cfaa26af422b07f"
+ },
+ "python": {
+  "version": "3.14.7",
+  "numpy": "2.5.3",
+  "PIL": "12.0.0"
+ },
+ "seconds": 0.13
+}

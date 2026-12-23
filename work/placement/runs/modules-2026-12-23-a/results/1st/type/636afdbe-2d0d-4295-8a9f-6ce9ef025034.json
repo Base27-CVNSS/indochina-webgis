@@ -1,0 +1,114 @@
+{
+ "sheet": "636afdbe-2d0d-4295-8a9f-6ce9ef025034",
+ "module": "type",
+ "answer": {
+  "type": "double",
+  "open": [
+   "right"
+  ],
+  "broken": [],
+  "size": {
+   "group": "usual",
+   "ratio": 0.751,
+   "km": [
+    37.5,
+    50.0
+   ]
+  },
+  "places": [
+   2,
+   2,
+   2,
+   1,
+   2,
+   2,
+   2,
+   2
+  ],
+  "sides": {
+   "T": {
+    "outer": 1.0,
+    "broken": 0.0
+   },
+   "B": {
+    "outer": 1.0,
+    "broken": 0.0
+   },
+   "L": {
+    "outer": 1.0,
+    "broken": 0.0
+   },
+   "R": {
+    "outer": 0.0,
+    "broken": 0.0
+   }
+  },
+  "cuts": {
+   "T": {
+    "box": [
+     336,
+     439,
+     4435,
+     366
+    ],
+    "width": 2217,
+    "tiles": "1b62f02ed0f9ac8ed0669e84ffad0f0e5a16861676c51a832c3a00657d0bead5"
+   },
+   "B": {
+    "box": [
+     352,
+     6581,
+     4429,
+     365
+    ],
+    "width": 2214,
+    "tiles": "61e5dac2f58e17ea8e423a1599da2fc3d50aff50e59e7ed6789c6587dad645cb"
+   },
+   "L": {
+    "box": [
+     40,
+     735,
+     372,
+     5915
+    ],
+    "width": 186,
+    "tiles": "ecea9abc387bbecf5dde25feb2e05506a3a5fc80e96e1f15c6cafe0c80698579"
+   },
+   "R": {
+    "box": [
+     4711,
+     745,
+     295,
+     5896
+    ],
+    "width": 147,
+    "tiles": "e231982a68bbadb49f41fbf6152a8b60df99e09d5c80c100d37d61e85ccd5190"
+   }
+  }
+ },
+ "declined": null,
+ "settings": {
+  "double_from": 3,
+  "odd_below": 6,
+  "outer": 0.5,
+  "broken": 0.05
+ },
+ "needs": {
+  "cut/636afdbe-2d0d-4295-8a9f-6ce9ef025034": "e18edec96b4e00ac53e839b4a68fcd9942ccc3335aedc241191e6284485757d9"
+ },
+ "reads": {},
+ "code": {
+  "REPO/work/core/vma_core/__init__.py": "78d31ed31eeb09ee2413a0083acf8e0192e14529578715a8cb5073a881d8e719",
+  "REPO/work/core/vma_core/iiif.py": "717830c2753f46a80693dad86a992f09caf8929dbe8951bf99b8ab8421c5d3ed",
+  "REPO/work/core/vma_core/paths.py": "aec6d4b4c118e4c738a674d61b5a9194abaf434a357832d8e2eb8f7ef498cb3c",
+  "REPO/work/placement/vma_place/cut.py": "b08bc79ac7f1a7804b3b446e96aa95c3cf8b5d039f8213bf95f1a92c2fc5bdaf",
+  "REPO/work/placement/vma_place/sheet_type.py": "2835ee64deaa5eda57766385478cecc30808e69631b2d8aefc2dfcacb90f8e4c",
+  "REPO/work/placement/vma_place/tiles.py": "efb5514e692589dd09f77357366b7a020370425a4572ff498cfaa26af422b07f"
+ },
+ "python": {
+  "version": "3.14.7",
+  "numpy": "2.5.3",
+  "PIL": "12.0.0"
+ },
+ "seconds": 0.69
+}

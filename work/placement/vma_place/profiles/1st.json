@@ -1,0 +1,15 @@
+{
+ "sheets": "REPO/work/placement/inputs/sheets-1st.json",
+ "modules": {
+  "cut": {"parts": ["window"]},
+  "type": {},
+  "net_corners": {},
+  "corners": {},
+  "box_numbers": {},
+  "own_print": {},
+  "judge": {"cells": "REPO/work/placement/inputs/catalogue-cells-1st.json", "names": "REPO/work/placement/inputs/sheet-names.json", "shape": 0.01,
+   "witnesses": ["catalogue", "title", "km", "shape", "scale", "cell_lines", "open_side", "whole_scan"]},
+  "verdict": {"cells": "REPO/work/placement/inputs/catalogue-cells-1st.json", "names": "REPO/work/placement/inputs/sheet-names.json", "shape": 0.01,
+   "witnesses": ["catalogue", "title", "km", "shape", "scale", "cell_lines", "open_side", "whole_scan"]}
+ }
+}

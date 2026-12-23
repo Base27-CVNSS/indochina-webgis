@@ -1,0 +1,578 @@
+{
+ "by country": {
+  "Cambodia": {
+   "records": 120,
+   "measured": 91,
+   "far": 31,
+   "median": 284,
+   "cleared": 48,
+   "random": 22,
+   "random_far": 4,
+   "by_edge": {
+    "2nd single": [
+     31,
+     54
+    ],
+    "2nd double": [
+     0,
+     15
+    ],
+    "1st double": [
+     0,
+     22
+    ]
+   }
+  },
+  "southern Laos": {
+   "records": 52,
+   "measured": 34,
+   "far": 8,
+   "median": 297,
+   "cleared": 27,
+   "random": 15,
+   "random_far": 0,
+   "by_edge": {
+    "2nd single": [
+     8,
+     16
+    ],
+    "2nd double": [
+     0,
+     5
+    ],
+    "1st double": [
+     0,
+     13
+    ]
+   }
+  },
+  "northern Laos": {
+   "records": 74,
+   "measured": 55,
+   "far": 9,
+   "median": 175,
+   "cleared": 53,
+   "random": 14,
+   "random_far": 3,
+   "by_edge": {
+    "2nd single": [
+     3,
+     30
+    ],
+    "2nd double": [
+     2,
+     8
+    ],
+    "1st double": [
+     4,
+     15
+    ]
+   }
+  },
+  "Vietnam": {
+   "records": 301,
+   "measured": 194,
+   "far": 14,
+   "median": 156,
+   "cleared": 255,
+   "random": 61,
+   "random_far": 4,
+   "by_edge": {
+    "2nd single": [
+     7,
+     72
+    ],
+    "2nd double": [
+     2,
+     28
+    ],
+    "1st double": [
+     4,
+     92
+    ]
+   }
+  },
+  "China and Thailand": {
+   "records": 32,
+   "measured": 21,
+   "far": 4,
+   "median": 275,
+   "cleared": 18,
+   "random": 7,
+   "random_far": 0,
+   "by_edge": {
+    "2nd single": [
+     2,
+     5
+    ],
+    "2nd double": [
+     1,
+     7
+    ],
+    "1st double": [
+     1,
+     9
+    ]
+   }
+  }
+ },
+ "south against the rest, measured": [
+  "39 of 125",
+  "27 of 270",
+  4.518711606929251e-07
+ ],
+ "south against the rest, random": [
+  "4 of 37",
+  "7 of 82",
+  0.7373253228902217
+ ],
+ "south against the rest, 2nd edition single": [
+  "39 of 70",
+  "12 of 107",
+  2.2807777285220932e-10
+ ],
+ "south against the rest, 2nd edition double": [
+  "0 of 20",
+  "5 of 43",
+  0.16879539418058184
+ ],
+ "direction": {
+  "up to 600 m": {
+   "n": 329,
+   "west": 187,
+   "south": 203,
+   "median": [
+    -16.0,
+    -29.0
+   ],
+   "rayleigh_p": 2.96572e-05
+  },
+  "over 600 m": {
+   "n": 66,
+   "west": 43,
+   "south": 37,
+   "median": [
+    -569.0,
+    -100.0
+   ],
+   "rayleigh_p": 0.000638441
+  },
+  "over 600 m, Cambodia and southern Laos": {
+   "n": 39,
+   "west": 28,
+   "south": 24,
+   "median": [
+    -668.0,
+    -272.0
+   ],
+   "rayleigh_p": 0.000185119
+  },
+  "over 600 m, elsewhere": {
+   "n": 27,
+   "west": 15,
+   "south": 13,
+   "median": [
+    -48.0,
+    7.0
+   ],
+   "rayleigh_p": 0.534449
+  }
+ },
+ "relief": {
+  "matched": 125,
+  "measured_too": 83,
+  "relief_over_600": [
+   [
+    "Attopeu (E)",
+    "southern Laos",
+    [
+     -1036.0,
+     -448.0
+    ],
+    "1044",
+    [
+     "-1008",
+     "-272"
+    ]
+   ],
+   [
+    "Attopeu (W)",
+    "southern Laos",
+    [
+     -1219.0,
+     -89.0
+    ],
+    "1208",
+    [
+     "-1206",
+     "-71"
+    ]
+   ],
+   [
+    "Ban Keng Say (E)",
+    "southern Laos",
+    [
+     -1418.0,
+     668.0
+    ],
+    "1236",
+    [
+     "-1230",
+     "-68"
+    ]
+   ],
+   [
+    "Ban Phone (E)",
+    "southern Laos",
+    [
+     -1189.0,
+     388.0
+    ],
+    "2024",
+    [
+     "1153",
+     "-1653"
+    ]
+   ],
+   [
+    "Dak Sut (W)",
+    "southern Laos",
+    [
+     -592.0,
+     554.0
+    ],
+    "2748",
+    [
+     "841",
+     "-1712"
+    ]
+   ],
+   [
+    "Haute Sé Kong (E)",
+    "southern Laos",
+    [
+     -946.0,
+     265.0
+    ],
+    "3636",
+    [
+     "2147",
+     "-1095"
+    ]
+   ],
+   [
+    "Haute-Sé Kong (W)",
+    "southern Laos",
+    [
+     -1369.0,
+     525.0
+    ],
+    "782",
+    [
+     "-578",
+     "528"
+    ]
+   ],
+   [
+    "Mu Gia (W)",
+    "northern Laos",
+    [
+     -754.0,
+     -1662.0
+    ],
+    "",
+    [
+     "",
+     ""
+    ]
+   ]
+  ],
+  "far": [
+   [
+    "An Diêm (E)",
+    "Vietnam",
+    [
+     -11.0,
+     -11.0
+    ],
+    15,
+    "1218",
+    [
+     "-983",
+     "77"
+    ]
+   ],
+   [
+    "Attopeu (E)",
+    "southern Laos",
+    [
+     -1036.0,
+     -448.0
+    ],
+    1128,
+    "1044",
+    [
+     "-1008",
+     "-272"
+    ]
+   ],
+   [
+    "Attopeu (W)",
+    "southern Laos",
+    [
+     -1219.0,
+     -89.0
+    ],
+    1222,
+    "1208",
+    [
+     "-1206",
+     "-71"
+    ]
+   ],
+   [
+    "Ban Keng Say (E)",
+    "southern Laos",
+    [
+     -1418.0,
+     668.0
+    ],
+    1567,
+    "1236",
+    [
+     "-1230",
+     "-68"
+    ]
+   ],
+   [
+    "Ban Phone (E)",
+    "southern Laos",
+    [
+     -1189.0,
+     388.0
+    ],
+    1250,
+    "2024",
+    [
+     "1153",
+     "-1653"
+    ]
+   ],
+   [
+    "Borikhane (W)",
+    "northern Laos",
+    [
+     39.0,
+     -32.0
+    ],
+    50,
+    "1104",
+    [
+     "-77",
+     "-1101"
+    ]
+   ],
+   [
+    "Bên Giang (W)",
+    "Vietnam",
+    [
+     -313.0,
+     -439.0
+    ],
+    539,
+    "857",
+    [
+     "-253",
+     "260"
+    ]
+   ],
+   [
+    "Dak Sut (W)",
+    "southern Laos",
+    [
+     -592.0,
+     554.0
+    ],
+    810,
+    "2748",
+    [
+     "841",
+     "-1712"
+    ]
+   ],
+   [
+    "Haute Sé Kong (E)",
+    "southern Laos",
+    [
+     -946.0,
+     265.0
+    ],
+    982,
+    "3636",
+    [
+     "2147",
+     "-1095"
+    ]
+   ],
+   [
+    "Haute-Sé Kong (W)",
+    "southern Laos",
+    [
+     -1369.0,
+     525.0
+    ],
+    1466,
+    "782",
+    [
+     "-578",
+     "528"
+    ]
+   ],
+   [
+    "Kon Plong (E)",
+    "Vietnam",
+    [
+     378.0,
+     38.0
+    ],
+    379,
+    "681",
+    [
+     "491",
+     "407"
+    ]
+   ],
+   [
+    "Muong Khoua (W)",
+    "northern Laos",
+    [
+     -56.0,
+     -18.0
+    ],
+    59,
+    "1408",
+    [
+     "889",
+     "343"
+    ]
+   ],
+   [
+    "Muong May (W)",
+    "northern Laos",
+    [
+     -6.0,
+     141.0
+    ],
+    140,
+    "716",
+    [
+     "-11",
+     "-115"
+    ]
+   ],
+   [
+    "Pha Bo (E)",
+    "northern Laos",
+    [
+     -95.0,
+     46.0
+    ],
+    105,
+    "2106",
+    [
+     "1849",
+     "245"
+    ]
+   ],
+   [
+    "Son Ha (E)",
+    "Vietnam",
+    [
+     66.0,
+     174.0
+    ],
+    186,
+    "1640",
+    [
+     "-1027",
+     "315"
+    ]
+   ],
+   [
+    "Son Ha (W)",
+    "Vietnam",
+    [
+     286.0,
+     -19.0
+    ],
+    286,
+    "616",
+    [
+     "571",
+     "129"
+    ]
+   ],
+   [
+    "Xieng Khouang ouest (W)",
+    "northern Laos",
+    [
+     -28.0,
+     -79.0
+    ],
+    83,
+    "1364",
+    [
+     "1006",
+     "888"
+    ]
+   ]
+  ],
+  "table": {
+   "relief up to 600, points up to 600": 66,
+   "relief up to 600, points over 600": 10,
+   "relief over 600, points over 600": 7
+  }
+ },
+ "region and edge": {
+  "Cambodia and southern Laos, single": {
+   "records": 87,
+   "measured": 70,
+   "far": 39,
+   "not_examined": 13,
+   "not_measurable": 4,
+   "median": 740,
+   "random": 15,
+   "random_far": 4
+  },
+  "Cambodia and southern Laos, double": {
+   "records": 85,
+   "measured": 55,
+   "far": 0,
+   "not_examined": 29,
+   "not_measurable": 1,
+   "median": 177,
+   "random": 22,
+   "random_far": 0
+  },
+  "elsewhere, single": {
+   "records": 148,
+   "measured": 107,
+   "far": 12,
+   "not_examined": 39,
+   "not_measurable": 2,
+   "median": 158,
+   "random": 23,
+   "random_far": 2
+  },
+  "elsewhere, double": {
+   "records": 254,
+   "measured": 159,
+   "far": 14,
+   "not_examined": 81,
+   "not_measurable": 14,
+   "median": 170,
+   "random": 59,
+   "random_far": 5
+  }
+ }
+}

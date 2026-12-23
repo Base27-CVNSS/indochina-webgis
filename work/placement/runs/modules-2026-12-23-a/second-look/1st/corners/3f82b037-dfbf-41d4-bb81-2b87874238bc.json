@@ -1,0 +1,50 @@
+{
+ "sheet": "3f82b037-dfbf-41d4-bb81-2b87874238bc",
+ "module": "corners",
+ "answer": {
+  "NW": {
+   "px": [
+    338.0,
+    568.0
+   ],
+   "why": "network, spread 0.00"
+  },
+  "NE": {
+   "px": [
+    4771.01,
+    557.0
+   ],
+   "why": "second look: network, spread 0.00"
+  },
+  "SE": {
+   "px": [
+    4778.0,
+    6446.5
+   ],
+   "why": "network, spread 0.49"
+  },
+  "SW": {
+   "px": [
+    341.99,
+    6454.0
+   ],
+   "why": "network, spread 0.00"
+  }
+ },
+ "declined": null,
+ "settings": {
+  "finder": "network"
+ },
+ "needs": {},
+ "reads": {
+  "REPO/work/placement/runs/modules-2026-12-23-a/second-look.json": "96467c5efed1c34afad13f8b6f67c4a87c0e0878674e27fce35af561847f7ab1"
+ },
+ "code": {},
+ "python": {
+  "version": "3.14.7",
+  "numpy": "2.5.5",
+  "PIL": "13.0.0",
+  "torch": "2.15.0"
+ },
+ "seconds": 0
+}

@@ -1,0 +1,228 @@
+{
+ "sheet": "3fd3527b-a79b-4556-aba3-6aba93d0cc0d",
+ "module": "verdict",
+ "answer": {
+  "frame": [
+   37.5,
+   75.0,
+   -50.0,
+   0.0
+  ],
+  "gcps": [
+   {
+    "pixel": [
+     378.0,
+     695.0
+    ],
+    "lonlat": [
+     106.194363,
+     17.099378
+    ]
+   },
+   {
+    "pixel": [
+     2588.9,
+     692.1
+    ],
+    "lonlat": [
+     106.370567,
+     17.099066
+    ]
+   },
+   {
+    "pixel": [
+     4799.8,
+     689.2
+    ],
+    "lonlat": [
+     106.54677,
+     17.098601
+    ]
+   },
+   {
+    "pixel": [
+     380.5,
+     3655.5
+    ],
+    "lonlat": [
+     106.193971,
+     16.873534
+    ]
+   },
+   {
+    "pixel": [
+     2590.9,
+     3653.6
+    ],
+    "lonlat": [
+     106.369929,
+     16.873151
+    ]
+   },
+   {
+    "pixel": [
+     4801.4,
+     3651.6
+    ],
+    "lonlat": [
+     106.545886,
+     16.872615
+    ]
+   },
+   {
+    "pixel": [
+     383.0,
+     6616.0
+    ],
+    "lonlat": [
+     106.193586,
+     16.647684
+    ]
+   },
+   {
+    "pixel": [
+     2593.0,
+     6615.0
+    ],
+    "lonlat": [
+     106.369301,
+     16.64723
+    ]
+   },
+   {
+    "pixel": [
+     4803.0,
+     6614.0
+    ],
+    "lonlat": [
+     106.545015,
+     16.646624
+    ]
+   }
+  ],
+  "by": [
+   "the sheet's name",
+   "the margin"
+  ],
+  "claims": [
+   {
+    "frame": [
+     37.5,
+     75.0,
+     -50.0,
+     0.0
+    ],
+    "from": [
+     "catalogue",
+     "printed grades",
+     "printed km"
+    ],
+    "said": {
+     "catalogue": "agrees",
+     "title": "agrees",
+     "grades": "agrees",
+     "ticks": "agrees",
+     "km": "agrees",
+     "neighbours": "cannot tell",
+     "diagram": "cannot tell",
+     "shape": "agrees",
+     "scale": "cannot tell",
+     "cell_lines": "cannot tell",
+     "km_box": "agrees",
+     "ruler": "cannot tell",
+     "whole_scan": "agrees"
+    },
+    "agree": [
+     "the sheet's name",
+     "the margin"
+    ],
+    "why": []
+   }
+  ]
+ },
+ "declined": null,
+ "settings": {
+  "titles": "REPO/work/placement/inputs/title-places.json",
+  "title_km": 4,
+  "sides": 0.0045,
+  "skew": 0.01,
+  "cut_px": 40,
+  "ruler_km": 0.2,
+  "box_px": 12,
+  "pixel_shape": 0.9997,
+  "tall": 117.9,
+  "neighbours": true,
+  "snap_km": 0.5,
+  "scan_groups": "work/placement/runs/modules-2026-12-23-a/scan-groups.json",
+  "scale_tol": 0.05,
+  "scale_xy": 0.02,
+  "line_km": [
+   0.3,
+   2.5
+  ],
+  "cells": "REPO/work/placement/inputs/catalogue-cells-2nd.json",
+  "names": "REPO/work/placement/inputs/sheet-names.json",
+  "shape": 0.02,
+  "witnesses": [
+   "catalogue",
+   "title",
+   "grades",
+   "ticks",
+   "km",
+   "neighbours",
+   "diagram",
+   "shape",
+   "scale",
+   "cell_lines",
+   "km_box",
+   "ruler",
+   "whole_scan"
+  ]
+ },
+ "needs": {
+  "cut/3fd3527b-a79b-4556-aba3-6aba93d0cc0d": "cea3558208bdb2256b4c686d703cd651af636d47a687bd045fb466ccda940e9f",
+  "corners/3fd3527b-a79b-4556-aba3-6aba93d0cc0d": "7495c18d9ae9a33d659a10c834536a33f9549d8fa171a7c10c796460d2c8671b",
+  "type/3fd3527b-a79b-4556-aba3-6aba93d0cc0d": "bc2df8cd88033415aa0a6c43b2737e80d67a4f431c51973735e8b3616192b7de",
+  "check/3fd3527b-a79b-4556-aba3-6aba93d0cc0d": "e8f0dafc99ccb5fc47ba21ea11a0c6bedb9f6a94eb9c6d49e5e19960e74ed268",
+  "box_numbers/3fd3527b-a79b-4556-aba3-6aba93d0cc0d": "d4d0d01e3b0310fd80288bed4532ad4e4309180513830e1ebcd3c53c9cc01db1",
+  "place/3fd3527b-a79b-4556-aba3-6aba93d0cc0d": "eb554036715e3585eea0f320fb70fd6c648d314e3f03a47526898d79ad8bf4c7",
+  "scale/series": "1293c3399e3151ce795f8c6a5499fa739e3034243b94e60ff537d3602775a023",
+  "km_box/3fd3527b-a79b-4556-aba3-6aba93d0cc0d": "3977b094e0a7a5302a289b8f923c595c379450267675e3868ee9a67317945589",
+  "neighbours/series": "7da2d60b41c274b426bac60649e0f1f7d0432e41eabc0e16ea60b99774e50a13",
+  "edges/series": "227531096b0979f8fa35c87e1fc2bfa4483f0d606add96628f6e3839f764e0ba"
+ },
+ "reads": {
+  "REPO/work/indochine-100k/grid-cells-561.json": "f43e4ded2805b58b8c28878af31a313991c15aa9dbdcff7f3181c6132b1ba7cb",
+  "REPO/work/placement/inputs/catalogue-cells-2nd.json": "93739614872099b4560b1d619f904d770920493021b900139fe34d83904a6bde",
+  "REPO/work/placement/inputs/scan-scale-561.json": "235d86b6f51b3d6d3ecaa73f23d9a14e280a6931591d9dd0c2def41bf036b155",
+  "REPO/work/placement/inputs/sheet-names.json": "f5fd4ac1f6eaa9c914046dad5634b42b41d172840fdd8ab00a759b9cc484ebe8",
+  "REPO/work/placement/inputs/title-places.json": "ee5faf7b278822f9c77a87b1a2b200e3453fc5edcd01b9fa3eac87ae18855c1a",
+  "REPO/work/placement/models/grade-label.pt": "cf91f5f581012f06a7b0bc72a44c5570aba1033d4a400f2bfb08362d4e45c546",
+  "REPO/work/placement/runs/modules-2026-12-23-a/scan-groups.json": "9a8158139c367de8d33b5cada80b63876e19fe1795c3a8aeba7f4b82bf846ef4",
+  "REPO/work/placement/vma_place/profiles/series.json": "5eea5c0e64aae3282f67661fc36644322157621531ba255e717ddc1351e8e184"
+ },
+ "code": {
+  "REPO/work/core/vma_core/__init__.py": "78d31ed31eeb09ee2413a0083acf8e0192e14529578715a8cb5073a881d8e719",
+  "REPO/work/core/vma_core/iiif.py": "717830c2753f46a80693dad86a992f09caf8929dbe8951bf99b8ab8421c5d3ed",
+  "REPO/work/core/vma_core/paths.py": "aec6d4b4c118e4c738a674d61b5a9194abaf434a357832d8e2eb8f7ef498cb3c",
+  "REPO/work/placement/vma_place/cut.py": "b08bc79ac7f1a7804b3b446e96aa95c3cf8b5d039f8213bf95f1a92c2fc5bdaf",
+  "REPO/work/placement/vma_place/grid.py": "aad19b04fe3c730844f5914fa53b4aff2e680634be1cb61982a65692398a02f4",
+  "REPO/work/placement/vma_place/judge.py": "9165ccb627a52dd534528fb37c67d0dc77064ddc279dca738439dedd9ee8288f",
+  "REPO/work/placement/vma_place/open_side.py": "623e3fedcc72ad8c14eb10383144d3ea81fb6115b29aac736122f32bc227d369",
+  "REPO/work/placement/vma_place/own_print.py": "294813e7441e9cd4ac1fa2b0961b10d1089badc4efa21ba773e4a42d8168e718",
+  "REPO/work/placement/vma_place/place.py": "db397651d8fd6aaa2be415a289b54f6c2369c5296da96a097c6de54e70cb48a5",
+  "REPO/work/placement/vma_place/shape.py": "d311f60df515c58da1596e8e96ffe2db89c40583d524031c75f05e81e31c3358",
+  "REPO/work/placement/vma_place/tick_reader.py": "c85dbf81d81ff5295bb12d42378067801ea3cda2ad7ed7b14949fb09f11b2f96",
+  "REPO/work/placement/vma_place/ticks.py": "00be391d1c501a0a1a884da40bfbfa6569939a726562827b52f62036e08fa4c5",
+  "REPO/work/placement/vma_place/tiles.py": "efb5514e692589dd09f77357366b7a020370425a4572ff498cfaa26af422b07f",
+  "REPO/work/placement/vma_place/witnesses.py": "b043bad2f86ef7db36c1606c31084a49a2edc340fd5e56101f29d3c7d7e0b92a"
+ },
+ "python": {
+  "version": "3.14.7",
+  "numpy": "2.5.5",
+  "scipy": "1.17.1",
+  "PIL": "13.0.0",
+  "torch": "2.15.0"
+ },
+ "seconds": 0.02
+}

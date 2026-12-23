@@ -1,0 +1,48 @@
+{
+ "sheet": "dd3e54c5-a7af-46fe-8e51-9bd79be31b98",
+ "module": "corners",
+ "answer": {
+  "NW": {
+   "px": [
+    177.5,
+    370.5
+   ],
+   "why": "clicked by a person"
+  },
+  "NE": {
+   "px": [
+    2794.5,
+    365.99
+   ],
+   "why": "network, spread 0.49"
+  },
+  "SE": {
+   "px": [
+    2790.5,
+    3872.0
+   ],
+   "why": "clicked by a person"
+  },
+  "SW": {
+   "px": [
+    173.5,
+    3879.0
+   ],
+   "why": "clicked by a person"
+  }
+ },
+ "declined": null,
+ "settings": {
+  "finder": "network"
+ },
+ "needs": {},
+ "reads": {
+  "REPO/work/placement/answers/modules-2026-12-20-a/dd3e54c5-a7af-46fe-8e51-9bd79be31b98/corner.json": "1bf2fed260438dfc861b3f2d83236fb5ada851b6b2b44b5d5226db0be161ea80"
+ },
+ "code": {},
+ "python": {
+  "version": "3.14.7",
+  "numpy": "2.5.5"
+ },
+ "seconds": 0
+}

@@ -1,0 +1,7 @@
+{
+ "about": "Corners put right after the run, by a look at the scan (docs/research/joins-2026-12-21.md). px in the full scan.",
+ "corners": {
+  "73beda89-8d01-491f-ae5e-db14163cb7a7": {"NE": {"px": [4864.0, 637.0], "was": [4862.0, 654.0], "why": "the mark was on the 20-grade line, 17 px inside the frame"}},
+  "f6dad58d-cd7e-4ed5-9a2a-896cfd299d4e": {"SE": {"px": [4800.0, 6369.5], "was": [4796.5, 6369.0], "why": "the mark was on the meridian beside the frame line"}}
+ }
+}

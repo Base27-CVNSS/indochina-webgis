@@ -1,0 +1,46 @@
+NO HARM met: stopped now [], moved []
+placed 529 of 566; new 41: {'outer line': 5, 'skew': 5, 'other': 1, 'numbers': 4, 'the printed km': 15, 'the neighbours': 4, 'the cell the print names': 7}
+  f364df16  Battambang (E)          numbers                     no reference
+  dfc05a73  Battambang (W)          numbers                     22 m
+  cca5f602  Cam - Link (E)          numbers                     12 m
+  c657b26a  Phan - Rang (W)         numbers                     4514 m
+  79a34e70  Quang Tri (W)           other                       11 m
+  31831ade  Bac - Ninh (W)          outer line                  77 m
+  59e9bd38  Nam - Dinh (E)          outer line                  95 m
+  446bed8d  Phat-Diêm (E)           outer line                  214 m
+  d7e6d96e  Phu - Nho-Quan (W)      outer line                  93 m
+  a3bf28bc  Thanh -Hoa (W)          outer line                  132 m
+  69914af7  Ban Mé Thuot (E)        skew                        no reference
+  435063e2  Bi-Nhi (W)              skew                        no reference
+  bccf5524  Thât Khê (E)            skew                        no reference
+  3d8d5d6c  Thât- Khê (E)           skew                        11 m
+  a563ec9b  Viêt - Trì (W)          skew                        10 m
+  cd980a1a  Ban Khana (W)           the cell the print names    no reference
+  79ee184d  Banteai Srei (E)        the cell the print names    no reference
+  583fa8fd  Banteai Srei (W)        the cell the print names    no reference
+  5923ac6c  Khong (W)               the cell the print names    no reference
+  4d762955  Kralanh (E)             the cell the print names    no reference
+  5c06d0d8  Kralanh (W)             the cell the print names    no reference
+  efee6216  Ya Li (E)               the cell the print names    no reference
+  559ba082  Mon-Cay (E)             the neighbours              16 m
+  7530d40e  Nam Dinh (W)            the neighbours              2 m
+  a6664e2e  Tang Phloch (E)         the neighbours              0 m
+  3b2b62bb  Than-Poun (W)           the neighbours              9 m
+  d09fc5ba  Bac-Ninh (E)            the printed km              18 m
+  5f804e82  Dong-Hoi (E)            the printed km              no reference
+  50689317  Dong-Hoi (W)            the printed km              10 m
+  e19c409d  Dô-Son (W)              the printed km              no reference
+  b6db55fe  Hà Giang (E)            the printed km              14 m
+  5300b1fc  Lang Son (E)            the printed km              no reference
+  488d9453  Luc-An-Chau (E)         the printed km              no reference
+  09a93bb7  Muong Phalane (E)       the printed km              no reference
+  826a2182  Muong-Phine (E)         the printed km              14 m
+  83501380  Muong-Vène (W)          the printed km              9 m
+  6783fbf2  Són La (W)              the printed km              14 m
+  c6e8df0d  Thanh-Ba (W)            the printed km              no reference
+  3736d5e0  Tourakom (W)            the printed km              no reference
+  8777bf20  Tuyên-Quang (E)         the printed km              no reference
+  2af5a166  Tuyên-Quang (W)         the printed km              no reference
+RIGHT: 18 of 21 within 100 m; over: ['Phat-Diêm (E)', 'Thanh -Hoa (W)', 'Phan - Rang (W)']
+PLANTED CELLS, rules 4 and 7: 0 of 2296 taken, on {'1st': 178, '2nd': 109} sheets
+PLANTED CORNERS, rule 3: of 8464 moved by 60 px the old limits catch 8464, the new 8464

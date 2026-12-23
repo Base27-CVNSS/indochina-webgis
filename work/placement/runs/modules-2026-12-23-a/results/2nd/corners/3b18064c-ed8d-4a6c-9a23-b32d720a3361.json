@@ -1,0 +1,61 @@
+{
+ "sheet": "3b18064c-ed8d-4a6c-9a23-b32d720a3361",
+ "module": "corners",
+ "answer": {
+  "NW": {
+   "px": [
+    314.75,
+    662.99
+   ],
+   "why": "network, spread 0.74"
+  },
+  "NE": {
+   "px": [
+    4739.0,
+    676.75
+   ],
+   "why": "network, spread 0.73"
+  },
+  "SE": {
+   "px": [
+    4745.0,
+    6543.0
+   ],
+   "why": "network, spread 0.00"
+  },
+  "SW": {
+   "px": [
+    321.5,
+    6548.0
+   ],
+   "why": "network, spread 0.49"
+  }
+ },
+ "declined": null,
+ "settings": {
+  "finder": "network"
+ },
+ "needs": {
+  "net_corners/3b18064c-ed8d-4a6c-9a23-b32d720a3361": "fef52f3593e082818db24247e97548261b6df7e3c2836736d9324557f8556e15",
+  "type/3b18064c-ed8d-4a6c-9a23-b32d720a3361": "5c606b63d945d21d19d22116fe8064b8db6dc1892498afed1b1310ecf0597603"
+ },
+ "reads": {
+  "REPO/work/placement/vma_place/profiles/series.json": "5eea5c0e64aae3282f67661fc36644322157621531ba255e717ddc1351e8e184"
+ },
+ "code": {
+  "REPO/work/core/vma_core/__init__.py": "78d31ed31eeb09ee2413a0083acf8e0192e14529578715a8cb5073a881d8e719",
+  "REPO/work/core/vma_core/iiif.py": "717830c2753f46a80693dad86a992f09caf8929dbe8951bf99b8ab8421c5d3ed",
+  "REPO/work/core/vma_core/paths.py": "aec6d4b4c118e4c738a674d61b5a9194abaf434a357832d8e2eb8f7ef498cb3c",
+  "REPO/work/placement/vma_place/corners.py": "ae1c58fd25f8cf750ae4c20a05b622a5b8f4f906b18197bf8f8ba724445bc763",
+  "REPO/work/placement/vma_place/cut.py": "b08bc79ac7f1a7804b3b446e96aa95c3cf8b5d039f8213bf95f1a92c2fc5bdaf",
+  "REPO/work/placement/vma_place/open_side.py": "623e3fedcc72ad8c14eb10383144d3ea81fb6115b29aac736122f32bc227d369",
+  "REPO/work/placement/vma_place/shape.py": "d311f60df515c58da1596e8e96ffe2db89c40583d524031c75f05e81e31c3358",
+  "REPO/work/placement/vma_place/tiles.py": "efb5514e692589dd09f77357366b7a020370425a4572ff498cfaa26af422b07f"
+ },
+ "python": {
+  "version": "3.14.7",
+  "numpy": "2.5.3",
+  "PIL": "12.0.0"
+ },
+ "seconds": 0.03
+}

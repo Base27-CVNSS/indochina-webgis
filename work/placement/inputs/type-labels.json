@@ -1,0 +1,477 @@
+{
+ "about": "Frame type by eye from the four corner windows, one reader (Claude), 20 Dec 2026, saved before the comparison with the module. Rule: docs/research/edge-styles.md",
+ "sheets": {
+  "827cfedf-312e-43de-9448-607462f4de31": {
+   "n": 1,
+   "type": "single",
+   "open": null,
+   "why": null,
+   "edition": "2nd",
+   "random": true
+  },
+  "46410e03-6e71-4943-bdf7-da01063b9cd4": {
+   "n": 2,
+   "type": "odd",
+   "open": null,
+   "why": "no outer edge",
+   "edition": "1st",
+   "random": false
+  },
+  "bb1a2d57-a049-4bd8-9cc4-f5f04f0872db": {
+   "n": 3,
+   "type": "double",
+   "open": "left",
+   "why": null,
+   "edition": "1st",
+   "random": true
+  },
+  "b16b2c17-4d4d-458f-995c-ecd09d8589ba": {
+   "n": 4,
+   "type": "double",
+   "open": null,
+   "why": null,
+   "edition": "1st",
+   "random": true
+  },
+  "3b1e9a6f-3d4e-4b69-95fd-f765a5461dba": {
+   "n": 5,
+   "type": "double",
+   "open": "left",
+   "why": null,
+   "edition": "1st",
+   "random": true
+  },
+  "60b8180d-71de-4402-b994-d44b6e4a2c85": {
+   "n": 6,
+   "type": "double",
+   "open": null,
+   "why": null,
+   "edition": "2nd",
+   "random": false
+  },
+  "56264af3-3248-4382-83a4-62b753501e49": {
+   "n": 7,
+   "type": "double",
+   "open": "left",
+   "why": null,
+   "edition": "1st",
+   "random": true
+  },
+  "ce907fa2-17df-4fe0-974f-7cc5bb4797cb": {
+   "n": 8,
+   "type": "double",
+   "open": "right",
+   "why": null,
+   "edition": "1st",
+   "random": true
+  },
+  "84b6d9a2-fd5c-44ed-a2c1-2252261c01e3": {
+   "n": 9,
+   "type": "double",
+   "open": "left",
+   "why": null,
+   "edition": "1st",
+   "random": true
+  },
+  "c4963daf-5b8a-4448-a1d2-8fbebfafcbed": {
+   "n": 10,
+   "type": "single",
+   "open": null,
+   "why": null,
+   "edition": "2nd",
+   "random": false
+  },
+  "8ccbd5b2-d31a-4e13-acd8-effd8d3303b8": {
+   "n": 11,
+   "type": "double",
+   "open": "left",
+   "why": null,
+   "edition": "1st",
+   "random": true
+  },
+  "e89efc64-76cd-4eff-84c3-d92b12819c60": {
+   "n": 12,
+   "type": "single",
+   "open": null,
+   "why": null,
+   "edition": "2nd",
+   "random": true
+  },
+  "8d96b643-9a73-421c-ae92-67601fd3c4d6": {
+   "n": 13,
+   "type": "double",
+   "open": "right",
+   "why": null,
+   "edition": "1st",
+   "random": true
+  },
+  "7e18a262-cd46-4be7-841e-2667c097970a": {
+   "n": 14,
+   "type": "double",
+   "open": "left",
+   "why": null,
+   "edition": "1st",
+   "random": true
+  },
+  "a43b9aba-bbd2-4157-a2af-f6e1adaaa015": {
+   "n": 15,
+   "type": "double",
+   "open": null,
+   "why": null,
+   "edition": "2nd",
+   "random": false
+  },
+  "c450a73b-a98a-45c5-9a32-e24f12bb4b7c": {
+   "n": 16,
+   "type": "double",
+   "open": null,
+   "why": null,
+   "edition": "1st",
+   "random": true
+  },
+  "73beda89-8d01-491f-ae5e-db14163cb7a7": {
+   "n": 17,
+   "type": "double",
+   "open": "right",
+   "why": null,
+   "edition": "1st",
+   "random": true
+  },
+  "5f804e82-2ad6-4924-bf00-fee91291cc60": {
+   "n": 18,
+   "type": "double",
+   "open": null,
+   "why": null,
+   "edition": "2nd",
+   "random": true
+  },
+  "c4a6bf0a-278d-4125-9e2e-6e7a155b7e9e": {
+   "n": 19,
+   "type": "double",
+   "open": null,
+   "why": null,
+   "edition": "2nd",
+   "random": true
+  },
+  "d5139795-2c78-4159-a376-0ef11f1c0f46": {
+   "n": 20,
+   "type": "single",
+   "open": null,
+   "why": null,
+   "edition": "2nd",
+   "random": true
+  },
+  "c5fe64ef-62fb-4e30-a525-166259681009": {
+   "n": 21,
+   "type": "double",
+   "open": "left",
+   "why": null,
+   "edition": "1st",
+   "random": true
+  },
+  "00fecb6f-b40f-4d54-b94b-27fcc0d5921c": {
+   "n": 22,
+   "type": "double",
+   "open": null,
+   "why": null,
+   "edition": "2nd",
+   "random": true
+  },
+  "8de9e954-dc8d-468f-8dca-bae49e0ef081": {
+   "n": 23,
+   "type": "single",
+   "open": null,
+   "why": null,
+   "edition": "2nd",
+   "random": false
+  },
+  "dea7e283-8eff-4c6a-b9f2-9f23b1373be6": {
+   "n": 24,
+   "type": "double",
+   "open": "right",
+   "why": null,
+   "edition": "1st",
+   "random": true
+  },
+  "3a6fb0d4-3f91-4977-acd7-7f9889c840fe": {
+   "n": 25,
+   "type": "single",
+   "open": null,
+   "why": null,
+   "edition": "2nd",
+   "random": false
+  },
+  "c2e76617-25b2-46c9-ad2c-6944de3bfee9": {
+   "n": 26,
+   "type": "single",
+   "open": null,
+   "why": null,
+   "edition": "2nd",
+   "random": true
+  },
+  "fa43ed0f-d887-4564-a23e-9550cd87d25b": {
+   "n": 27,
+   "type": "double",
+   "open": null,
+   "why": null,
+   "edition": "2nd",
+   "random": true
+  },
+  "e0aee830-25aa-4530-bf11-a8b8528f9b02": {
+   "n": 28,
+   "type": "single",
+   "open": null,
+   "why": null,
+   "edition": "2nd",
+   "random": true
+  },
+  "54f97629-6c09-4168-ae68-9f60b8644948": {
+   "n": 29,
+   "type": "single",
+   "open": null,
+   "why": null,
+   "edition": "2nd",
+   "random": true
+  },
+  "e6ee3683-83a9-4497-b95e-7b38a0dc5c12": {
+   "n": 30,
+   "type": "double",
+   "open": null,
+   "why": null,
+   "edition": "2nd",
+   "random": true
+  },
+  "a2115438-ffb3-4251-9bf7-5e71ff8a14bd": {
+   "n": 31,
+   "type": "odd",
+   "open": null,
+   "why": "thick outer line, no band",
+   "edition": "2nd",
+   "random": false
+  },
+  "1eda9df3-4ee3-4555-92a8-47c50b447fc3": {
+   "n": 32,
+   "type": "double",
+   "open": null,
+   "why": null,
+   "edition": "2nd",
+   "random": false
+  },
+  "08d92d98-fbff-4e65-9e43-71d2613c8826": {
+   "n": 33,
+   "type": "odd",
+   "open": null,
+   "why": "double inner line, no band",
+   "edition": "1st",
+   "random": false
+  },
+  "99adde4f-9d56-4a66-b186-6c8e81b63d39": {
+   "n": 34,
+   "type": "single",
+   "open": null,
+   "why": null,
+   "edition": "2nd",
+   "random": false
+  },
+  "be1b968e-262c-412b-93c7-098c4f8d0555": {
+   "n": 35,
+   "type": "single",
+   "open": null,
+   "why": null,
+   "edition": "2nd",
+   "random": true
+  },
+  "26ab0e48-cd8c-4ab7-ad30-dc91cae40670": {
+   "n": 36,
+   "type": "double",
+   "open": null,
+   "why": null,
+   "edition": "1st",
+   "random": true
+  },
+  "2ddb90d9-dfd6-4e82-89db-de7ff47a27a6": {
+   "n": 37,
+   "type": "double",
+   "open": "right",
+   "why": null,
+   "edition": "1st",
+   "random": true
+  },
+  "0c592559-86c5-4c4e-994a-6c255a614f60": {
+   "n": 38,
+   "type": "double",
+   "open": null,
+   "why": null,
+   "edition": "2nd",
+   "random": true
+  },
+  "0c79071c-f21a-42cd-aeb6-f316bbae0779": {
+   "n": 39,
+   "type": "single",
+   "open": null,
+   "why": null,
+   "edition": "2nd",
+   "random": true
+  },
+  "3736d5e0-7447-44d8-949b-b5364366ce2c": {
+   "n": 40,
+   "type": "double",
+   "open": null,
+   "why": null,
+   "edition": "2nd",
+   "random": false
+  },
+  "6e2228cc-8381-438e-ba77-15dd7d9662ba": {
+   "n": 41,
+   "type": "double",
+   "open": "right",
+   "why": null,
+   "edition": "1st",
+   "random": true
+  },
+  "a5e4cf58-266f-4f43-bcc3-a6e9b517fc53": {
+   "n": 42,
+   "type": "odd",
+   "open": null,
+   "why": "double inner line, no band",
+   "edition": "1st",
+   "random": false
+  },
+  "dcc604ec-7a19-4b8f-b850-88e2dd360c6b": {
+   "n": 43,
+   "type": "single",
+   "open": null,
+   "why": null,
+   "edition": "2nd",
+   "random": true
+  },
+  "338188ee-186e-49c7-9857-338c7bd2c9fa": {
+   "n": 44,
+   "type": "single",
+   "open": null,
+   "why": null,
+   "edition": "2nd",
+   "random": true
+  },
+  "130371ca-84f2-4cdf-b327-682e6b039426": {
+   "n": 45,
+   "type": "odd",
+   "open": null,
+   "why": "no edge on the left",
+   "edition": "1st",
+   "random": false
+  },
+  "076e8bb9-2914-4502-a85f-8eaa6c12f73e": {
+   "n": 46,
+   "type": "double",
+   "open": "left",
+   "why": null,
+   "edition": "1st",
+   "random": true
+  },
+  "5ba27947-0a68-4175-b9f3-85a75336e4c0": {
+   "n": 47,
+   "type": "double",
+   "open": "left",
+   "why": null,
+   "edition": "1st",
+   "random": true
+  },
+  "c46c6f64-8a24-4d88-a68c-ca8cb3ec2009": {
+   "n": 48,
+   "type": "single",
+   "open": null,
+   "why": null,
+   "edition": "2nd",
+   "random": true
+  },
+  "17a0da3d-fd2f-4cb9-8ad1-e374d0081e17": {
+   "n": 49,
+   "type": "double",
+   "open": "right",
+   "why": null,
+   "edition": "1st",
+   "random": false
+  },
+  "0cd26d16-2a68-4706-bc25-cd37cff90409": {
+   "n": 50,
+   "type": "double",
+   "open": null,
+   "why": null,
+   "edition": "1st",
+   "random": true
+  },
+  "461cd1aa-41a7-4731-a51d-97bdd11cd2ae": {
+   "n": 51,
+   "type": "double",
+   "open": null,
+   "why": null,
+   "edition": "2nd",
+   "random": false
+  },
+  "4d75074e-7c2e-4bd6-8014-4c3ee5a2f463": {
+   "n": 52,
+   "type": "double",
+   "open": "right",
+   "why": null,
+   "edition": "2nd",
+   "random": false
+  },
+  "d1704060-65df-4738-ad09-d4b95fa0ae84": {
+   "n": 53,
+   "type": "odd",
+   "open": null,
+   "why": "map runs to the outer line",
+   "edition": "1st",
+   "random": false
+  },
+  "9e32a541-d9e6-4515-ab83-2976881acd06": {
+   "n": 54,
+   "type": "single",
+   "open": null,
+   "why": null,
+   "edition": "2nd",
+   "random": true
+  },
+  "711f723c-dd45-4852-b337-5b95d4c3400d": {
+   "n": 55,
+   "type": "double",
+   "open": "left",
+   "why": null,
+   "edition": "1st",
+   "random": true
+  },
+  "cca5f602-655c-4528-a48c-8fd4b81b58ba": {
+   "n": 56,
+   "type": "double",
+   "open": "left",
+   "why": null,
+   "edition": "1st",
+   "random": false
+  },
+  "75bbffc7-a490-468c-bfd1-3e0f1f4f3ad4": {
+   "n": 57,
+   "type": "double",
+   "open": "left",
+   "why": null,
+   "edition": "1st",
+   "random": true
+  },
+  "a14c47f9-37a0-4118-955a-b5adea93cb4e": {
+   "n": 58,
+   "type": "single",
+   "open": null,
+   "why": null,
+   "edition": "2nd",
+   "random": true
+  },
+  "e13bcdfc-b852-4349-8119-f988ff6e44ec": {
+   "n": 59,
+   "type": "double",
+   "open": null,
+   "why": null,
+   "edition": "2nd",
+   "random": false
+  }
+ }
+}

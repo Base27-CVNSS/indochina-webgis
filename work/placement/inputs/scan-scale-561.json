@@ -1,0 +1,8 @@
+{
+ "about": "Ground metres per scan pixel (x, y), the median of 262 standard sheets (docs/research/terrain-coast-561.md). Taken out of aside-561.json, which also holds a hand list.",
+ "scan_m_per_px": [
+  8.539,
+  8.487
+ ],
+ "sheets": 262
+}

@@ -1,0 +1,50 @@
+{
+ "sheet": "79ec6c29-8051-4afa-9ef0-44c428f79395",
+ "module": "corners",
+ "answer": {
+  "NW": {
+   "px": [
+    369.99,
+    501.0
+   ],
+   "why": "network, spread 0.00"
+  },
+  "NE": {
+   "px": [
+    4788.51,
+    495.48
+   ],
+   "why": "outer line: the inner one is a degree line"
+  },
+  "SE": {
+   "px": [
+    4782.5,
+    6384.0
+   ],
+   "why": "second look: network, spread 0.50"
+  },
+  "SW": {
+   "px": [
+    370.0,
+    6390.0
+   ],
+   "why": "network, spread 0.00"
+  }
+ },
+ "declined": null,
+ "settings": {
+  "finder": "network"
+ },
+ "needs": {},
+ "reads": {
+  "REPO/work/placement/runs/modules-2026-12-23-a/second-look.json": "96467c5efed1c34afad13f8b6f67c4a87c0e0878674e27fce35af561847f7ab1"
+ },
+ "code": {},
+ "python": {
+  "version": "3.14.7",
+  "numpy": "2.5.5",
+  "PIL": "13.0.0",
+  "torch": "2.15.0"
+ },
+ "seconds": 0
+}

@@ -1,0 +1,532 @@
+{
+ "single": {
+  "records": 235,
+  "measured": 177,
+  "never shown": 52,
+  "tried": 6,
+  "measured_over": 51,
+  "measured_median": 222,
+  "median_before_correction": 576,
+  "closer": 166,
+  "never_cleared": 45,
+  "never_uncleared": 7,
+  "never_over": 1.4,
+  "never_over_95": [
+   0,
+   6
+  ],
+  "estimate_median": 189,
+  "estimate_median_95": [
+   180,
+   206
+  ],
+  "points": 442,
+  "point_median": 239,
+  "local": 256,
+  "common_shift": 18
+ },
+ "double": {
+  "records": 339,
+  "measured": 214,
+  "never shown": 110,
+  "tried": 15,
+  "measured_over": 14,
+  "measured_median": 172,
+  "median_before_correction": 552,
+  "closer": 208,
+  "never_cleared": 105,
+  "never_uncleared": 5,
+  "never_over": 2.2,
+  "never_over_95": [
+   0,
+   10
+  ],
+  "estimate_median": 168,
+  "estimate_median_95": [
+   156,
+   182
+  ],
+  "points": 547,
+  "point_median": 161,
+  "local": 213,
+  "common_shift": 3
+ },
+ "odd": {
+  "records": 5,
+  "tried": 1,
+  "measured": 4,
+  "measured_over": 1,
+  "measured_median": 266,
+  "median_before_correction": 658,
+  "closer": 4,
+  "never_cleared": 0,
+  "never_uncleared": 0,
+  "never_over": 0.0,
+  "never_over_95": [
+   0,
+   0
+  ],
+  "estimate_median": 146,
+  "estimate_median_95": [
+   266,
+   266
+  ],
+  "points": 9
+ },
+ "all": {
+  "records": 579,
+  "measured": 395,
+  "never shown": 162,
+  "tried": 22,
+  "measured_over": 66,
+  "measured_median": 188,
+  "median_before_correction": 560,
+  "closer": 378,
+  "never_cleared": 150,
+  "never_uncleared": 12,
+  "never_over": 3.6,
+  "never_over_95": [
+   0,
+   15
+  ],
+  "estimate_median": 178,
+  "estimate_median_95": [
+   166,
+   188
+  ],
+  "points": 998,
+  "point_median": 187,
+  "local": 229,
+  "common_shift": 12
+ },
+ "by the machine's answer": {
+  "cleared": {
+   "records": 401,
+   "measured": 243,
+   "over": 9
+  },
+  "person": {
+   "records": 109,
+   "measured": 100,
+   "over": 25
+  },
+  "flagged": {
+   "records": 46,
+   "measured": 42,
+   "over": 30
+  },
+  "no reading": {
+   "records": 23,
+   "measured": 10,
+   "over": 2
+  }
+ },
+ "samples": {
+  "cleared": [
+   1,
+   60
+  ],
+  "not cleared": [
+   2,
+   21
+  ]
+ },
+ "over 600": [
+  [
+   9424,
+   "Haut - Donnaï",
+   "odd",
+   "1st"
+  ],
+  [
+   5665,
+   "Sré Khtum (E)",
+   "single",
+   "2nd"
+  ],
+  [
+   4733,
+   "Russey Chrum (W)",
+   "single",
+   "2nd"
+  ],
+  [
+   4388,
+   "Kralanh (W)",
+   "single",
+   "2nd"
+  ],
+  [
+   3636,
+   "Haute Sé Kong (E)",
+   "single",
+   "2nd"
+  ],
+  [
+   3625,
+   "Vang - Vieng (E)",
+   "double",
+   "1st"
+  ],
+  [
+   3422,
+   "Sré Khtum (W)",
+   "single",
+   "2nd"
+  ],
+  [
+   3380,
+   "Srépok (E)",
+   "single",
+   "2nd"
+  ],
+  [
+   2786,
+   "Phnom Leach (E)",
+   "single",
+   "2nd"
+  ],
+  [
+   2748,
+   "Dak Sut (W)",
+   "single",
+   "2nd"
+  ],
+  [
+   2525,
+   "Poste Deshayes (E)",
+   "single",
+   "2nd"
+  ],
+  [
+   2214,
+   "Ban Phone (W)",
+   "single",
+   "2nd"
+  ],
+  [
+   2106,
+   "Pha Bo (E)",
+   "single",
+   "2nd"
+  ],
+  [
+   2103,
+   "Poste Deshayes (W)",
+   "single",
+   "2nd"
+  ],
+  [
+   2035,
+   "Banteai Srei (W)",
+   "single",
+   "2nd"
+  ],
+  [
+   2033,
+   "Ban-Poung (E)",
+   "single",
+   "2nd"
+  ],
+  [
+   2024,
+   "Ban Phone (E)",
+   "single",
+   "2nd"
+  ],
+  [
+   1956,
+   "Sambor (W)",
+   "single",
+   "2nd"
+  ],
+  [
+   1864,
+   "Kompong Som (W)",
+   "single",
+   "2nd"
+  ],
+  [
+   1769,
+   "Srépok (W)",
+   "single",
+   "2nd"
+  ],
+  [
+   1640,
+   "Son Ha (E)",
+   "single",
+   "2nd"
+  ],
+  [
+   1619,
+   "Banteai Srei (E)",
+   "single",
+   "2nd"
+  ],
+  [
+   1603,
+   "Kralanh (E)",
+   "single",
+   "2nd"
+  ],
+  [
+   1564,
+   "Cheom Ksan (E)",
+   "single",
+   "2nd"
+  ],
+  [
+   1494,
+   "Kompong Som (E)",
+   "single",
+   "2nd"
+  ],
+  [
+   1440,
+   "Ream (W)",
+   "single",
+   "2nd"
+  ],
+  [
+   1430,
+   "Cheom Ksan (W)",
+   "single",
+   "2nd"
+  ],
+  [
+   1420,
+   "Ya Li",
+   "double",
+   "1st"
+  ],
+  [
+   1408,
+   "Muong Khoua (W)",
+   "single",
+   "2nd"
+  ],
+  [
+   1371,
+   "Kratié (E)",
+   "single",
+   "2nd"
+  ],
+  [
+   1366,
+   "Sambor (E)",
+   "single",
+   "2nd"
+  ],
+  [
+   1364,
+   "Xieng Khouang ouest (W)",
+   "double",
+   "2nd"
+  ],
+  [
+   1341,
+   "Dong-Hoi (E)",
+   "double",
+   "2nd"
+  ],
+  [
+   1269,
+   "Gia Ray (E)",
+   "single",
+   "2nd"
+  ],
+  [
+   1249,
+   "Prek Preas (E)",
+   "single",
+   "2nd"
+  ],
+  [
+   1236,
+   "Ban Keng Say (E)",
+   "single",
+   "2nd"
+  ],
+  [
+   1227,
+   "Borikhane (E)",
+   "double",
+   "1st"
+  ],
+  [
+   1223,
+   "Ko Mayol (E)",
+   "single",
+   "2nd"
+  ],
+  [
+   1220,
+   "Bi-Nhi (W)",
+   "double",
+   "2nd"
+  ],
+  [
+   1218,
+   "An Diêm (E)",
+   "single",
+   "2nd"
+  ],
+  [
+   1208,
+   "Attopeu (W)",
+   "single",
+   "2nd"
+  ],
+  [
+   1123,
+   "Thmar Puok",
+   "single",
+   "2nd"
+  ],
+  [
+   1104,
+   "Borikhane (W)",
+   "single",
+   "2nd"
+  ],
+  [
+   1103,
+   "Stung Treng (E)",
+   "single",
+   "2nd"
+  ],
+  [
+   1047,
+   "Chamnop (W)",
+   "single",
+   "2nd"
+  ],
+  [
+   1044,
+   "Attopeu (E)",
+   "single",
+   "2nd"
+  ],
+  [
+   988,
+   "Phnom Tabeng (W)",
+   "single",
+   "2nd"
+  ],
+  [
+   971,
+   "Ko Mayol (W)",
+   "single",
+   "2nd"
+  ],
+  [
+   857,
+   "Bên Giang (W)",
+   "single",
+   "2nd"
+  ],
+  [
+   852,
+   "Chamnop (E)",
+   "single",
+   "2nd"
+  ],
+  [
+   850,
+   "Bô - Kham",
+   "double",
+   "1st"
+  ],
+  [
+   841,
+   "Ma-Li-Po",
+   "double",
+   "1st"
+  ],
+  [
+   840,
+   "Hon Quan (E)",
+   "double",
+   "1st"
+  ],
+  [
+   830,
+   "Diên Biên Phu (W)",
+   "double",
+   "2nd"
+  ],
+  [
+   782,
+   "Haute-Sé Kong (W)",
+   "single",
+   "2nd"
+  ],
+  [
+   779,
+   "Bô Kham (W)",
+   "single",
+   "2nd"
+  ],
+  [
+   738,
+   "Pak-Hin-Boun (E)",
+   "double",
+   "1st"
+  ],
+  [
+   716,
+   "Muong May (W)",
+   "double",
+   "2nd"
+  ],
+  [
+   702,
+   "Bô Kheo (W)",
+   "single",
+   "2nd"
+  ],
+  [
+   681,
+   "Kon Plong (E)",
+   "single",
+   "2nd"
+  ],
+  [
+   678,
+   "Phnom Tabeng (E)",
+   "single",
+   "2nd"
+  ],
+  [
+   672,
+   "Trapéang Chong (E)",
+   "single",
+   "2nd"
+  ],
+  [
+   661,
+   "Muong - May (W)",
+   "double",
+   "1st"
+  ],
+  [
+   616,
+   "Son Ha (W)",
+   "single",
+   "2nd"
+  ],
+  [
+   614,
+   "Kon - tum (E)",
+   "double",
+   "1st"
+  ],
+  [
+   602,
+   "Chong Kal (E)",
+   "single",
+   "2nd"
+  ]
+ ]
+}

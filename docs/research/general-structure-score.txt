@@ -1,0 +1,59 @@
+PLACED 517 of 566 (stop line 520; the special rules 529)
+{('1st', 'now', 'placed'): 183, ('1st', 'stopped now', 'person'): 23, ('1st', 'stopped now', 'placed'): 1, ('1st', 'now', 'person'): 11, ('2nd', 'now', 'placed'): 333, ('2nd', 'stopped now', 'person'): 13, ('2nd', 'now', 'person'): 2}
+same place: median 3.0 m, most 13.3 m; over 15 m: []
+two sources: {"the margin + the sheet's name": 353, "the diagram + the margin + the sheet's name": 155, "the diagram + the sheet's name": 2, 'the map at its edges + the margin': 7}
+to a person now:
+   ('1st', 'double', 'Hon-Gio', '14d25f66', 'only the margin for the cell')
+   ('1st', 'double', 'Phu - Diên (E)', '3c3da051', 'only the margin for the cell')
+   ('1st', 'double', 'Cap Pak - Loung', '45d39f7a', 'only the margin for the cell')
+   ('1st', 'double', 'Plaine des Jarres (E)', '4860f2ef', 'only the margin for the cell')
+   ('1st', 'double', 'Soukhouma', '495ef497', 'only the margin for the cell')
+   ('1st', 'double', 'Xieng - Khouang (W)', '7f2e5c30', 'only the margin for the cell')
+   ('1st', 'double', 'Pnom Koulen (E)', '9308ff93', 'only the margin for the cell')
+   ('1st', 'double', 'Vang - Vieng (E)', 'adcbef30', 'only the margin for the cell')
+   ('1st', 'double', 'Kralanh (E)', 'f834ac44', 'only the margin for the cell')
+   ('1st', 'double', 'Ma-Li-Po', 'f982ae5a', 'only the margin for the cell')
+   ('1st', 'double', 'Xieng - Thouang (E)', 'fe09ee69', 'only the margin for the cell')
+   ('2nd', 'double', 'Than-Poun (W)', '3b2b62bb', 'the margin objects')
+   ('2nd', 'single', 'Siem Réap (E)', 'fdbf4d00', 'the diagram objects')
+placed only by the one decision:
+   ('1st', 'double', 'Phu - Gia', '08d92d98', ["the sheet's name", 'the margin'], 'S23 the print leaves a choice')
+
+WITHOUT ONE WITNESS (from the saved answers)
+   all heard     517 placed, 0 elsewhere
+   catalogue     479 placed, 0 elsewhere
+   title         504 placed, 0 elsewhere
+   grades        511 placed, 0 elsewhere
+   ticks         504 placed, 0 elsewhere
+   km            327 placed, 0 elsewhere
+   neighbours    510 placed, 0 elsewhere
+   diagram       516 placed, 0 elsewhere
+   shape         522 placed, 0 elsewhere
+   km_box        519 placed, 0 elsewhere
+   open_side     517 placed, 0 elsewhere
+   ruler         517 placed, 0 elsewhere
+   whole_scan    517 placed, 0 elsewhere
+
+PLANTED: one source wrong, with every witness that reads it
+(('catalogue', 'cell'), {'person': 2561, 'still right': 3643})
+(('catalogue', 'half'), {'person': 426, 'still right': 608})
+(('print', 'cell'), {'person': 6188, 'WRONG': 4, 'still right': 12})
+(('print', 'half'), {'person': 1023, 'WRONG': 9, 'still right': 2})
+wrong ones:
+   13
+   ('print', '1st', 'double', 'Phu - Gia', -37.5, 0)
+   ('print', '1st', 'double', 'Cua - Sot', 0, -50)
+   ('print', '1st', 'double', 'Tuy -Hoa', -37.5, 0)
+   ('print', '1st', 'double', 'Paksé', 37.5, 0)
+   ('print', '1st', 'double', 'Savannakhet', -37.5, 0)
+   ('print', '1st', 'double', 'Savannakhet', 75, 0)
+   ('print', '1st', 'double', 'Keng-Kabao', -37.5, 0)
+   ('print', '1st', 'double', 'Qui - Nhon', -37.5, 0)
+   ('print', '1st', 'double', 'Qui - Nhon', 37.5, 0)
+   ('print', '1st', 'double', 'Bô - Kham', -37.5, 0)
+   ('print', '1st', 'double', 'Bô - Kham', 37.5, 0)
+   ('print', '1st', 'double', 'Van Trinh', 0, -50)
+   ('print', '1st', 'double', 'Hon -Vat', 0, 50)
+PLANTED CORNERS {('unmoved', 'passes'): 517, ('moved', 'caught'): 8272}
+THE OLD RULES, whole print wrong, print-first sheets: {'person': 873, 'WRONG': 1857}
+taken by the one decision, stopped by the old rules: [('Phu - Gia', -37.5, 0)]

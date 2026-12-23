@@ -1,0 +1,580 @@
+sheet,name,edition,edge,placed,measured,error_m,east_m,north_m,readings,supported,check_point_error_m,check_points_settled,source_kind,photograph_dates,on_site,annotation
+00270fcf-9db6-47a3-ab4b-a012a811cbc0,Phnom Tabeng (E),2nd,single,automatic,True,426,-250,-52,54,36,678,,sketch,1945-1950,public,annotations/00270fcf-9db6-47a3-ab4b-a012a811cbc0.json
+00be6ac3-8fd5-4ac7-be8f-18313ba2dd2a,Mu Gia (E),2nd,single,automatic,True,172,-16,-64,50,34,215,,survey,,public,annotations/00be6ac3-8fd5-4ac7-be8f-18313ba2dd2a.json
+00fecb6f-b40f-4d54-b94b-27fcc0d5921c,Phnom Penh (W),2nd,double,automatic,True,65,14,-15,55,38,,,"survey, updated",,public,annotations/00fecb6f-b40f-4d54-b94b-27fcc0d5921c.json
+01809df2-d722-42d6-aa62-5c9095b33679,Poste du Lac (W),2nd,single,automatic,True,158,29,-83,68,62,,,"survey, updated",,public,annotations/01809df2-d722-42d6-aa62-5c9095b33679.json
+01895e7a-033d-4263-b1b6-f582a1152802,My - Tho (W),1st,double,automatic,True,81,-33,-80,63,52,98,,none read,,public,annotations/01895e7a-033d-4263-b1b6-f582a1152802.json
+01b90431-935e-403a-ac26-e4922dd0dfb5,Thakhek,2nd,single,with operator input,False,,,,31,15,,,sketch,1952-1954,draft,annotations/01b90431-935e-403a-ac26-e4922dd0dfb5.json
+01d5110b-9f84-4e80-9d29-d92ec940db38,Russey Chrum (E),2nd,single,automatic,True,222,-179,-89,62,46,316,,sketch,1945-1950,public,annotations/01d5110b-9f84-4e80-9d29-d92ec940db38.json
+0215f697-358e-4649-959a-5e1da59921a0,Kampot (E),2nd,double,automatic,True,227,-434,411,32,17,,,survey,,public,annotations/0215f697-358e-4649-959a-5e1da59921a0.json
+02e923e5-efbb-4c55-bd67-962f7fae8e33,Dak Sut (W),2nd,single,automatic,True,851,-685,428,87,85,2748,,sketch,1945-1950,public,annotations/02e923e5-efbb-4c55-bd67-962f7fae8e33.json
+03973ced-e945-4fa1-923b-b66a526eabf8,Pak Seng (E),2nd,single,automatic,True,101,23,47,94,94,150,,sketch,both,public,annotations/03973ced-e945-4fa1-923b-b66a526eabf8.json
+03cb6e47-b2a3-4716-a972-907bc9980f11,Phu - Diên (W),1st,double,with operator input,True,112,-1031,586,53,33,195,,survey,,public,annotations/03cb6e47-b2a3-4716-a972-907bc9980f11.json
+03d09a78-2197-4762-ac79-f0c85962eba1,Ya Li,1st,double,automatic,False,,,,45,5,1420,False,survey,,public,annotations/03d09a78-2197-4762-ac79-f0c85962eba1.json
+03d7e00d-4057-4585-a0da-dedccbb0a5cc,Attopeu (W),2nd,single,automatic,True,1214,-1107,-180,78,69,1208,,sketch,both,public,annotations/03d7e00d-4057-4585-a0da-dedccbb0a5cc.json
+03e339a6-e196-41df-a7bc-5f77491634f1,Kompong Chhnang (W),2nd,double,automatic,True,142,15,-149,52,36,,,"survey, updated",,public,annotations/03e339a6-e196-41df-a7bc-5f77491634f1.json
+0423bba3-e5ee-4e4b-b4a2-7a10079698a1,Pailin (E),2nd,double,automatic,False,,,,32,15,,,survey,,public,annotations/0423bba3-e5ee-4e4b-b4a2-7a10079698a1.json
+04f35f4f-b19a-4992-bfc7-d1da75a9ddba,Phan Thiet (W),2nd,single,automatic,True,95,34,-63,50,41,,,"survey, updated",,public,annotations/04f35f4f-b19a-4992-bfc7-d1da75a9ddba.json
+04fb7b4c-13ed-456f-b4cc-63b5f36db22e,Hon Quan (E),2nd,single,automatic,True,292,73,63,49,28,238,,sketch,both,public,annotations/04fb7b4c-13ed-456f-b4cc-63b5f36db22e.json
+0549534c-7354-412e-a940-0932e765932f,An Khê (W),2nd,single,automatic,True,136,18,60,85,81,203,,sketch,both,public,annotations/0549534c-7354-412e-a940-0932e765932f.json
+0576d9eb-38d0-4ca0-bae6-fa4a4bfb2fea,Muong May (W),2nd,double,automatic,False,,,,42,14,716,False,survey,,public,annotations/0576d9eb-38d0-4ca0-bae6-fa4a4bfb2fea.json
+062006ba-0ae0-49be-9491-41eb8004baa8,Porong (E),1st,double,automatic,False,,,,33,13,114,True,none read,,public,annotations/062006ba-0ae0-49be-9491-41eb8004baa8.json
+076e8bb9-2914-4502-a85f-8eaa6c12f73e,Tam - Ky (E),1st,double,automatic,True,77,29,-14,49,41,,,none read,,public,annotations/076e8bb9-2914-4502-a85f-8eaa6c12f73e.json
+07d62603-5fe6-4c34-82eb-c7d5161eae4b,Ban Phone (W),2nd,single,automatic,True,1737,-1350,1097,72,61,2214,,sketch,1945-1950,public,annotations/07d62603-5fe6-4c34-82eb-c7d5161eae4b.json
+0823467d-5f04-44d7-8e90-b0dd7d8f804a,Cam- Ranh (W),1st,double,automatic,True,190,61,-92,80,80,576,,survey,,public,annotations/0823467d-5f04-44d7-8e90-b0dd7d8f804a.json
+08d92d98-fbff-4e65-9e43-71d2613c8826,Phu - Gia,1st,odd,automatic,False,,,,13,4,,,none read,,public,annotations/08d92d98-fbff-4e65-9e43-71d2613c8826.json
+09a93bb7-56f4-4e0a-99df-8bcc69a9a64a,Muong Phalane (E),2nd,double,automatic,True,125,31,56,56,45,71,,survey,,public,annotations/09a93bb7-56f4-4e0a-99df-8bcc69a9a64a.json
+09cbc4a5-dae2-41f1-ba3f-097106975994,Trang - Bang (W),1st,double,automatic,True,113,-21,-100,52,34,491,,survey,,public,annotations/09cbc4a5-dae2-41f1-ba3f-097106975994.json
+0b2a324d-9e75-439a-8554-2ece9c30ea0b,Hué (W),1st,double,automatic,True,73,-16,-56,59,45,,,survey,,public,annotations/0b2a324d-9e75-439a-8554-2ece9c30ea0b.json
+0bde07b3-291c-4a51-9425-3610862a4b06,Thakhek,1st,double,with operator input,False,,,,54,24,127,True,survey,,public,annotations/0bde07b3-291c-4a51-9425-3610862a4b06.json
+0be89446-1689-4220-bb94-481a253e5937,Plaine des Jarres (W),1st,double,automatic,True,96,2,-5,51,39,178,,none read,,public,annotations/0be89446-1689-4220-bb94-481a253e5937.json
+0c592559-86c5-4c4e-994a-6c255a614f60,Takeo (E),2nd,double,automatic,True,96,-60,-14,45,30,162,,"survey, updated",,public,annotations/0c592559-86c5-4c4e-994a-6c255a614f60.json
+0c79071c-f21a-42cd-aeb6-f316bbae0779,An Diêm (W),2nd,single,automatic,True,262,-32,-61,91,91,424,,mosaic,1945-1950,public,annotations/0c79071c-f21a-42cd-aeb6-f316bbae0779.json
+0cd26d16-2a68-4706-bc25-cd37cff90409,Cua - Sot,1st,double,automatic,False,,,,16,7,,,survey,,public,annotations/0cd26d16-2a68-4706-bc25-cd37cff90409.json
+0ce803a8-8dcb-4aca-8b07-9ea60071e97e,Krau- Chmar (E),1st,double,automatic,True,141,-7,-35,37,25,443,,none read,,public,annotations/0ce803a8-8dcb-4aca-8b07-9ea60071e97e.json
+0d026129-f521-48eb-8cd9-b86a1a256fa3,Muong Hun Xieng Hung (E),2nd,single,automatic,True,107,21,96,85,82,133,,sketch,both,public,annotations/0d026129-f521-48eb-8cd9-b86a1a256fa3.json
+0d2bc33e-f09b-4a3f-8263-075611bd265b,Tam Ky (W),2nd,single,automatic,True,66,-42,-22,96,96,,,sketch,both,public,annotations/0d2bc33e-f09b-4a3f-8263-075611bd265b.json
+0d8f077a-916a-49ad-a015-d99f1ddc0d0d,Dong-Hoi (W),1st,double,automatic,True,58,0,7,46,28,295,,survey,,public,annotations/0d8f077a-916a-49ad-a015-d99f1ddc0d0d.json
+0e8e7be8-6d77-43f7-96a4-a53fc1c65368,Qui Chäu (W),2nd,single,automatic,True,83,-12,75,91,90,260,,sketch,1952-1954,public,annotations/0e8e7be8-6d77-43f7-96a4-a53fc1c65368.json
+0f858548-0542-454d-a8d8-4058492c1879,Prey - Veng (W),1st,double,automatic,True,78,-25,-20,55,41,166,,survey,,public,annotations/0f858548-0542-454d-a8d8-4058492c1879.json
+108624bd-4043-44ef-8177-174ae53e06b1,Nong-Het (W),2nd,single,automatic,True,70,-10,56,81,77,84,,sketch,1952-1954,public,annotations/108624bd-4043-44ef-8177-174ae53e06b1.json
+10c5ebee-97b0-4dd8-a7f1-482442a60b9f,Ban Sot (E),2nd,single,automatic,True,79,-78,-18,84,84,85,,sketch,1952-1954,public,annotations/10c5ebee-97b0-4dd8-a7f1-482442a60b9f.json
+10e6a00f-2aea-42d1-8c41-370fc0993099,Muong-Tè (W),2nd,double,automatic,True,109,8,49,47,36,,,survey,,public,annotations/10e6a00f-2aea-42d1-8c41-370fc0993099.json
+130371ca-84f2-4cdf-b327-682e6b039426,Ron (W),1st,odd,with operator input,True,43,8,-25,68,46,90,,survey,,public,annotations/130371ca-84f2-4cdf-b327-682e6b039426.json
+1369db8c-1c56-420f-8e8b-ba8b43b166f3,Moung (W),2nd,single,automatic,True,91,16,-36,43,23,93,,"survey, updated",,public,annotations/1369db8c-1c56-420f-8e8b-ba8b43b166f3.json
+137019d6-29f3-48bf-90e2-a270eff533a0,Phu - My (W),1st,double,automatic,True,109,88,-80,55,39,,,survey,,public,annotations/137019d6-29f3-48bf-90e2-a270eff533a0.json
+13b11b89-ced4-4eaf-907a-19d7806a3dca,Kompong Sralao (W),2nd,single,automatic,False,,,,24,4,,,sketch,1945-1950,draft,annotations/13b11b89-ced4-4eaf-907a-19d7806a3dca.json
+13c46626-ec75-4dbc-a117-fbb9fa85565e,Pha-Lane (W),1st,double,automatic,True,197,-1348,1547,26,13,305,,survey,,public,annotations/13c46626-ec75-4dbc-a117-fbb9fa85565e.json
+1422e188-1841-4c32-9061-7a43b835ccb5,Phu Nho Quan (W),2nd,double,automatic,True,77,21,21,72,63,,,survey,,public,annotations/1422e188-1841-4c32-9061-7a43b835ccb5.json
+14279ec8-c75b-449c-ab35-913754fdf5d0,Ko Mayol (W),2nd,single,automatic,True,928,-767,424,51,39,971,,mosaic,1945-1950,public,annotations/14279ec8-c75b-449c-ab35-913754fdf5d0.json
+14b5e9c9-cfba-4764-881c-f5a6027138c6,Kon - tum (E),1st,double,automatic,True,441,-357,-289,30,15,614,,none read,,public,annotations/14b5e9c9-cfba-4764-881c-f5a6027138c6.json
+14d25f66-bc76-4f3d-8812-5c4df694deac,Hon-Gio,1st,double,with operator input,False,,,,15,7,61,True,survey,,public,annotations/14d25f66-bc76-4f3d-8812-5c4df694deac.json
+15645cbe-4ab5-49bd-b349-0e4914828941,Trapeang Kraleng (W),2nd,single,automatic,True,144,-28,-49,85,77,418,,sketch,1945-1950,public,annotations/15645cbe-4ab5-49bd-b349-0e4914828941.json
+16ab1934-7b4f-4d4a-8ba3-98b07e679ee9,Kompong-Cham (W),2nd,double,automatic,True,64,32,-56,47,24,142,,"survey, updated",,public,annotations/16ab1934-7b4f-4d4a-8ba3-98b07e679ee9.json
+16e9af6c-2c30-450e-8aaf-3dac8be15f62,Qui Chäu (E),2nd,single,automatic,True,110,46,86,81,80,180,,sketch,1952-1954,public,annotations/16e9af6c-2c30-450e-8aaf-3dac8be15f62.json
+17a0da3d-fd2f-4cb9-8ad1-e374d0081e17,Vang - Vieng (W),1st,double,with operator input,False,,,,51,20,127,True,survey,,public,annotations/17a0da3d-fd2f-4cb9-8ad1-e374d0081e17.json
+185cc073-18a4-42be-826d-c6a02fb17277,Saravane (W),1st,double,automatic,True,173,59,25,50,40,240,,survey,,public,annotations/185cc073-18a4-42be-826d-c6a02fb17277.json
+18cf8ecc-5dc4-410f-8507-14c2dd08151e,Huong Khé (W),2nd,single,automatic,True,59,2,48,96,96,243,,sketch,1952-1954,public,annotations/18cf8ecc-5dc4-410f-8507-14c2dd08151e.json
+190264be-7e68-4c88-97be-e6287e832a3f,Haut-Donnaï (E),2nd,single,automatic,True,106,26,-62,60,42,,,survey,,public,annotations/190264be-7e68-4c88-97be-e6287e832a3f.json
+19d4396c-6449-412e-ab17-c253351096f9,Pho Bình Gia (E),1st,double,automatic,True,78,-56,21,52,28,,,none read,,public,annotations/19d4396c-6449-412e-ab17-c253351096f9.json
+1a47d0a9-0b84-4dbc-a9b0-4822d70a4ad9,Tchépone (W),2nd,double,automatic,True,95,40,35,49,31,,,survey,,public,annotations/1a47d0a9-0b84-4dbc-a9b0-4822d70a4ad9.json
+1acdba18-814c-431e-be1d-2dd78b26529d,Dalat (E),1st,double,automatic,True,109,46,-90,74,67,,,none read,,public,annotations/1acdba18-814c-431e-be1d-2dd78b26529d.json
+1c72e59e-9a04-460b-aabc-5d7a154df3db,Van - Yên (W),1st,double,automatic,True,77,-9,51,47,42,,,survey,,public,annotations/1c72e59e-9a04-460b-aabc-5d7a154df3db.json
+1cc01b6d-fb57-41e9-82be-51b1ff4cf576,Pha-Lane (E),1st,double,automatic,True,137,-58,-862,29,16,55,,none read,,public,annotations/1cc01b6d-fb57-41e9-82be-51b1ff4cf576.json
+1cc1b0aa-5157-4ef0-af5f-5a991b130647,Ke - Bao (E),1st,double,automatic,True,146,123,-16,25,19,,,none read,,public,annotations/1cc1b0aa-5157-4ef0-af5f-5a991b130647.json
+1ce2d961-4147-44eb-964c-9a7f64ea48d4,Muong-Tè (E),2nd,double,automatic,True,108,-13,16,64,54,592,,survey,,public,annotations/1ce2d961-4147-44eb-964c-9a7f64ea48d4.json
+1e5b6160-ca9a-457a-aa6a-20cd31797b47,Pak-sane (W),1st,double,automatic,True,304,71,-44,38,21,410,,survey,,public,annotations/1e5b6160-ca9a-457a-aa6a-20cd31797b47.json
+1eda9df3-4ee3-4555-92a8-47c50b447fc3,Phnom Leach,2nd,double,automatic,False,,,,41,18,265,True,survey,,public,annotations/1eda9df3-4ee3-4555-92a8-47c50b447fc3.json
+1f025a9f-ea9e-4816-ad35-edfba60bf518,Tri Binh (W),2nd,single,automatic,True,99,92,-8,26,18,99,,"survey, updated",,public,annotations/1f025a9f-ea9e-4816-ad35-edfba60bf518.json
+1f8b34e6-bdc8-4c29-b7fb-bf411f3d0d7f,Van Trinh,2nd,single,automatic,True,58,30,2,10,6,27,,survey,,public,annotations/1f8b34e6-bdc8-4c29-b7fb-bf411f3d0d7f.json
+20ca3c18-d5a2-4f81-a94a-740599acd864,Bac - Ninh (E),1st,double,automatic,True,104,-146,-39,73,65,156,,none read,,public,annotations/20ca3c18-d5a2-4f81-a94a-740599acd864.json
+2199b9d8-0d32-4852-913a-9872372d94e7,Sré Khtum (E),2nd,single,automatic,True,201,-154,-105,61,44,5665,,mosaic,both,public,annotations/2199b9d8-0d32-4852-913a-9872372d94e7.json
+21d9bfd5-4a1f-4773-a9c7-a047138e0f10,Tam - Ky (W),1st,double,automatic,True,80,-47,-30,70,62,111,,survey,,public,annotations/21d9bfd5-4a1f-4773-a9c7-a047138e0f10.json
+22209777-98cc-4da9-9f40-68760cdf9870,Mélouprey (E),2nd,single,automatic,True,438,-570,640,32,17,294,,sketch,1945-1950,public,annotations/22209777-98cc-4da9-9f40-68760cdf9870.json
+2293e554-3ee6-456f-a841-fde1d2a9580d,Son Ha (W),2nd,single,automatic,True,328,328,-39,88,88,616,,sketch,1945-1950,public,annotations/2293e554-3ee6-456f-a841-fde1d2a9580d.json
+22def28f-cd1b-4f6a-9019-63e703ab22d9,Takeo (W),2nd,double,automatic,False,,,,43,20,,,"survey, updated",,public,annotations/22def28f-cd1b-4f6a-9019-63e703ab22d9.json
+261c851c-4c2c-4243-8155-9a2dc201dd25,Anlong Veng (E),2nd,single,automatic,False,,,,29,6,,,sketch,1945-1950,public,annotations/261c851c-4c2c-4243-8155-9a2dc201dd25.json
+269eb049-dbfa-4679-b1af-a2fe58bdffa0,Thmar Puok,2nd,single,automatic,False,,,,18,0,1123,False,none read,,public,annotations/269eb049-dbfa-4679-b1af-a2fe58bdffa0.json
+26ab0e48-cd8c-4ab7-ad30-dc91cae40670,Ban-Poung,1st,double,automatic,False,,,,24,1,557,False,survey,,public,annotations/26ab0e48-cd8c-4ab7-ad30-dc91cae40670.json
+2705faf5-537d-4786-90a6-c278779d03ac,Ban Song Kon (W),2nd,single,automatic,True,497,314,196,46,42,472,,mosaic,1945-1950,public,annotations/2705faf5-537d-4786-90a6-c278779d03ac.json
+27325a7c-b4b1-46aa-9361-249a7a383ce4,Bô Kheo (W),2nd,single,automatic,False,,,,50,22,702,False,mosaic,1945-1950,public,annotations/27325a7c-b4b1-46aa-9361-249a7a383ce4.json
+283ae0d8-dca7-4a2d-a86e-1e56dc08527e,Thanh Hoa (E),2nd,single,automatic,True,80,2,16,69,55,127,,survey,,public,annotations/283ae0d8-dca7-4a2d-a86e-1e56dc08527e.json
+28566824-7c09-45cd-8a6f-69a03d7d2b90,Oudong (W),1st,double,with operator input,False,,,,33,6,62,False,none read,,public,annotations/28566824-7c09-45cd-8a6f-69a03d7d2b90.json
+287d7a08-d14e-4186-a0e3-e31c1456a4e2,Bac-Kan (W),2nd,double,with operator input,True,98,-25,11,64,53,,,survey,,public,annotations/287d7a08-d14e-4186-a0e3-e31c1456a4e2.json
+28e5d86f-6a84-426b-a944-0f4c27c778eb,Tây - Ninh (E),1st,double,automatic,True,140,52,-66,55,37,238,,none read,,public,annotations/28e5d86f-6a84-426b-a944-0f4c27c778eb.json
+2af5a166-10ab-4aad-88c2-6a173e358be9,Tuyên-Quang (W),2nd,double,automatic,True,70,-40,63,81,78,193,,survey,,public,annotations/2af5a166-10ab-4aad-88c2-6a173e358be9.json
+2b289c7e-b8fb-4f91-8718-7baa688f6db4,Luang Prabang (E),2nd,single,automatic,True,90,-66,31,88,88,97,,sketch,1952-1954,public,annotations/2b289c7e-b8fb-4f91-8718-7baa688f6db4.json
+2b6b8fad-f328-4f42-8fe2-21a8bc09d947,Phnom Penh (W),2nd,double,automatic,True,138,557,-494,51,32,275,,"survey, updated",,public,annotations/2b6b8fad-f328-4f42-8fe2-21a8bc09d947.json
+2b8d670c-eca2-4c9a-9d0c-13eaa49a4936,Muong -Soui (E),1st,double,automatic,True,269,-90,-159,60,46,,,none read,,public,annotations/2b8d670c-eca2-4c9a-9d0c-13eaa49a4936.json
+2bb8c8a2-0a68-46f1-acb5-2d89759c2e7c,Ke - Bao (W),1st,double,automatic,True,81,-319,-414,58,41,,,none read,,public,annotations/2bb8c8a2-0a68-46f1-acb5-2d89759c2e7c.json
+2d35666c-53d0-43a2-b34c-3e4135e71587,Bô Kham (W),2nd,single,automatic,True,779,-579,44,46,30,779,,mosaic,1945-1950,public,annotations/2d35666c-53d0-43a2-b34c-3e4135e71587.json
+2d9602ee-408c-4cec-8ef2-d7539d42ddfe,Viêt- Trì (E),1st,double,automatic,True,66,24,21,56,47,81,,none read,,public,annotations/2d9602ee-408c-4cec-8ef2-d7539d42ddfe.json
+2ddb90d9-dfd6-4e82-89db-de7ff47a27a6,Kompong -Cham (W),1st,double,automatic,False,,,,31,9,80,True,survey,,public,annotations/2ddb90d9-dfd6-4e82-89db-de7ff47a27a6.json
+302ad01e-78c3-4fd4-98e4-552b85e0b570,Phnom Deck (W),2nd,double,automatic,True,190,330,526,49,25,177,,"survey, updated",,public,annotations/302ad01e-78c3-4fd4-98e4-552b85e0b570.json
+3088c85a-4e5d-4adb-a6d9-400525506076,Son - Tây (W),1st,double,automatic,True,98,361,64,53,40,249,,none read,,public,annotations/3088c85a-4e5d-4adb-a6d9-400525506076.json
+30905575-c341-4e31-84d7-68c42d8188f6,Yên - Minh (E),1st,double,automatic,True,227,-42,190,15,9,210,,none read,,public,annotations/30905575-c341-4e31-84d7-68c42d8188f6.json
+30ccc9f2-d0de-41fd-803e-7b4f1183d0b5,Phu - Nho-Quan (E),1st,double,automatic,True,71,199,248,50,42,35,,none read,,public,annotations/30ccc9f2-d0de-41fd-803e-7b4f1183d0b5.json
+31831ade-c90c-4486-a6d0-eea57fc3515f,Bac - Ninh (W),1st,double,automatic,True,97,43,68,72,58,254,,survey,,public,annotations/31831ade-c90c-4486-a6d0-eea57fc3515f.json
+3258f393-e69d-4621-af29-1191ce88851c,Són - La (E),1st,double,automatic,True,80,26,-5,39,30,,,none read,,public,annotations/3258f393-e69d-4621-af29-1191ce88851c.json
+329da7e0-8e4e-4b24-8928-ccac16a1e345,Phu Diên Châu (W),2nd,single,with operator input,True,86,51,-20,74,69,120,,survey,,public,annotations/329da7e0-8e4e-4b24-8928-ccac16a1e345.json
+331d201f-5d94-4635-9739-5dd326a4d496,Tuyên- Quang (E),1st,double,automatic,True,77,15,3,68,53,317,,none read,,public,annotations/331d201f-5d94-4635-9739-5dd326a4d496.json
+334fd258-a37e-4a9f-af6b-3b949ca91f7a,Tam Ky (E),2nd,single,automatic,True,106,-104,-68,59,49,,,"survey, updated",,public,annotations/334fd258-a37e-4a9f-af6b-3b949ca91f7a.json
+338188ee-186e-49c7-9857-338c7bd2c9fa,Nong Het (E),2nd,single,automatic,True,67,-18,43,82,78,45,,sketch,1952-1954,public,annotations/338188ee-186e-49c7-9857-338c7bd2c9fa.json
+34d187dc-8046-4d01-998c-1276f54697bc,Kas Moul,2nd,single,automatic,False,,,,18,3,533,False,sketch,1945-1950,public,annotations/34d187dc-8046-4d01-998c-1276f54697bc.json
+34ef3598-8406-4f43-b5cf-42373df0610f,Rach - Gia (W),1st,double,automatic,False,,,,34,16,127,True,none read,,public,annotations/34ef3598-8406-4f43-b5cf-42373df0610f.json
+3658780c-ef1b-401a-8447-6dd4b9e8aab1,Hon Quan (W),2nd,single,automatic,True,165,-41,-131,48,27,,,"survey, updated",,public,annotations/3658780c-ef1b-401a-8447-6dd4b9e8aab1.json
+365cd561-0a3f-47a3-ae11-58f311ccbdb2,Tuy -Hoa,1st,double,automatic,False,,,,14,3,496,False,survey,,public,annotations/365cd561-0a3f-47a3-ae11-58f311ccbdb2.json
+3736d5e0-7447-44d8-949b-b5364366ce2c,Tourakom (W),2nd,double,automatic,True,247,-127,-69,50,25,276,,survey,,draft,annotations/3736d5e0-7447-44d8-949b-b5364366ce2c.json
+38305a6d-b86f-41af-8f5d-b4b8f7f6d9df,Cheom Ksan (W),2nd,single,automatic,False,,,,50,23,1430,False,sketch,1945-1950,public,annotations/38305a6d-b86f-41af-8f5d-b4b8f7f6d9df.json
+38518ffe-3e88-4469-a162-abd10c4a4b32,Napé (W),2nd,single,automatic,True,126,-108,-40,76,69,98,,sketch,1952-1954,public,annotations/38518ffe-3e88-4469-a162-abd10c4a4b32.json
+38d8877f-64e9-42cf-bb98-8ac90c5d3c8f,Khang Khai (W),2nd,double,automatic,True,110,56,87,54,47,,,survey,,public,annotations/38d8877f-64e9-42cf-bb98-8ac90c5d3c8f.json
+39c8bc64-df4e-4231-b2d0-343f818b5442,Mélouprey (W),2nd,single,automatic,False,,,,56,26,322,True,sketch,1945-1950,public,annotations/39c8bc64-df4e-4231-b2d0-343f818b5442.json
+3a559e64-809b-4cad-a027-6142eca2270c,Paksé,1st,double,automatic,True,87,45,-33,44,33,425,,survey,,public,annotations/3a559e64-809b-4cad-a027-6142eca2270c.json
+3a5be1b2-b181-47f7-85f2-179b72954f78,Cheom Ksan (E),2nd,single,automatic,True,1728,-312,1488,37,22,1564,,sketch,1945-1950,public,annotations/3a5be1b2-b181-47f7-85f2-179b72954f78.json
+3a6fb0d4-3f91-4977-acd7-7f9889c840fe,Gia Ray (W),2nd,single,automatic,True,145,29,-91,54,38,54,,"survey, updated",,public,annotations/3a6fb0d4-3f91-4977-acd7-7f9889c840fe.json
+3a931ab3-d936-4d8b-9b57-67c80c332141,Pursat (W),2nd,single,automatic,True,170,310,352,45,28,106,,"survey, updated",,public,annotations/3a931ab3-d936-4d8b-9b57-67c80c332141.json
+3b18064c-ed8d-4a6c-9a23-b32d720a3361,Lao-Kay (E),2nd,double,automatic,True,95,24,47,73,66,,,survey,,public,annotations/3b18064c-ed8d-4a6c-9a23-b32d720a3361.json
+3b1e9a6f-3d4e-4b69-95fd-f765a5461dba,Trang- Bang (E),1st,double,automatic,True,81,-35,-59,52,35,66,,none read,,public,annotations/3b1e9a6f-3d4e-4b69-95fd-f765a5461dba.json
+3b2b62bb-5557-477e-888f-bed1fa477fe2,Than-Poun (W),2nd,double,with operator input,True,1991,-971,-733,10,5,,,survey,,public,annotations/3b2b62bb-5557-477e-888f-bed1fa477fe2.json
+3b61a7ea-09dc-41cf-9a0c-a29402dfadeb,Luân Châu (W),2nd,single,automatic,True,47,-26,33,87,83,103,,sketch,1952-1954,public,annotations/3b61a7ea-09dc-41cf-9a0c-a29402dfadeb.json
+3c0fb979-fbf6-4451-8352-abfd657a0059,Muong Het (W),2nd,single,automatic,True,107,25,84,79,73,142,,sketch,1952-1954,public,annotations/3c0fb979-fbf6-4451-8352-abfd657a0059.json
+3c3da051-3c82-451d-9d8f-3eb4d581affc,Phu - Diên (E),1st,double,with operator input,False,,,,36,14,103,True,none read,,public,annotations/3c3da051-3c82-451d-9d8f-3eb4d581affc.json
+3c89705e-e390-4e29-9716-38282a775633,Tuyên-Quang (W),1st,double,automatic,True,59,-15,41,64,53,93,,survey,,public,annotations/3c89705e-e390-4e29-9716-38282a775633.json
+3d0a6cca-5ca3-4ceb-9334-5374d4d2afb4,Phan Rang (W),2nd,single,automatic,True,121,-52,-82,68,60,117,,"survey, updated",,public,annotations/3d0a6cca-5ca3-4ceb-9334-5374d4d2afb4.json
+3d8d139e-7609-4d57-94dc-733e35032ae6,Battambang (W),2nd,single,automatic,True,151,335,-603,43,29,,,"survey, updated",,public,annotations/3d8d139e-7609-4d57-94dc-733e35032ae6.json
+3d8d5d6c-4dd3-40a8-bbb7-0e28656d32cd,Thât- Khê (E),1st,double,automatic,True,85,388,367,49,28,127,,none read,,public,annotations/3d8d5d6c-4dd3-40a8-bbb7-0e28656d32cd.json
+3f10ed47-25e7-47e0-b831-58f284ec6c1f,Sré Khtum (W),2nd,single,automatic,True,1434,350,319,40,25,3422,,mosaic,1945-1950,public,annotations/3f10ed47-25e7-47e0-b831-58f284ec6c1f.json
+3f1b49b5-cf33-4e79-9c75-737c5ddf0e59,Chhuk (W),2nd,single,automatic,True,162,-77,-125,88,88,187,,sketch,1945-1950,public,annotations/3f1b49b5-cf33-4e79-9c75-737c5ddf0e59.json
+3f740ce8-2041-4f54-a556-4edebc2a1f45,Ninh Binh (W),2nd,single,automatic,True,55,14,-20,77,71,111,,survey,,public,annotations/3f740ce8-2041-4f54-a556-4edebc2a1f45.json
+3f82b037-dfbf-41d4-bb81-2b87874238bc,Kralanh (W),1st,double,with operator input,False,,,,28,9,111,True,survey,,public,annotations/3f82b037-dfbf-41d4-bb81-2b87874238bc.json
+3fd3527b-a79b-4556-aba3-6aba93d0cc0d,Tchépone (E),2nd,double,automatic,True,77,29,-28,72,64,328,,survey,,public,annotations/3fd3527b-a79b-4556-aba3-6aba93d0cc0d.json
+4020fa6b-0087-4512-8cae-862d95070785,Ko Mayol (E),2nd,single,automatic,True,838,11,214,69,60,1223,,mosaic,1945-1950,public,annotations/4020fa6b-0087-4512-8cae-862d95070785.json
+40648c8e-4104-499b-ab19-1d03882a316a,Lao-Kay (W),2nd,double,automatic,True,80,-41,31,64,49,,,survey,,public,annotations/40648c8e-4104-499b-ab19-1d03882a316a.json
+40901d43-3ba9-40c5-92e9-e571fae47016,Tourane (E),2nd,single,automatic,True,43,55,25,37,31,,,"survey, updated",,public,annotations/40901d43-3ba9-40c5-92e9-e571fae47016.json
+40a63c9c-bae3-402e-b932-4f92660b56ff,Long - Xuyën (W),1st,double,automatic,True,66,-40,-11,63,58,412,,none read,,public,annotations/40a63c9c-bae3-402e-b932-4f92660b56ff.json
+4113b924-8e24-4614-bfe2-3df752cf61ae,Thanh-Ba (E),1st,double,automatic,True,125,-270,-163,31,25,190,,none read,,public,annotations/4113b924-8e24-4614-bfe2-3df752cf61ae.json
+41b944b2-ab0a-4604-947b-061956f01ee2,Lao -Bao (E),1st,double,automatic,True,80,433,412,51,50,105,,none read,,public,annotations/41b944b2-ab0a-4604-947b-061956f01ee2.json
+41fbee2b-35bd-4791-8e97-06ed8213387d,Mu-Gia (E),1st,double,automatic,True,166,27,-123,57,52,,,none read,,public,annotations/41fbee2b-35bd-4791-8e97-06ed8213387d.json
+427427a1-7b44-49c7-96fe-34048cbdd20f,An -Châu (W),1st,double,automatic,True,57,87,32,61,45,,,survey,,public,annotations/427427a1-7b44-49c7-96fe-34048cbdd20f.json
+42ac774a-ec13-4f0a-a9dc-0f6f72783d31,Hôi Xuân (W),2nd,single,automatic,True,122,-152,61,95,93,118,,sketch,1952-1954,public,annotations/42ac774a-ec13-4f0a-a9dc-0f6f72783d31.json
+42fcdb33-d461-4285-af3d-dd07f49b236f,Kon - tum (W),1st,double,automatic,True,278,-220,-217,43,24,111,,survey,,public,annotations/42fcdb33-d461-4285-af3d-dd07f49b236f.json
+435063e2-5b8d-4a42-a8cd-d2b1e176592c,Bi-Nhi (W),2nd,double,automatic,False,,,,32,8,1220,False,survey,,public,annotations/435063e2-5b8d-4a42-a8cd-d2b1e176592c.json
+435e35c6-d44e-446e-8999-a165ed0cbfcb,Xieng Khouang est (E),2nd,single,automatic,True,57,12,14,95,94,,,sketch,1952-1954,public,annotations/435e35c6-d44e-446e-8999-a165ed0cbfcb.json
+43b6937f-a42c-446e-b0a0-c5a79a38a454,Cao - Bang (W),1st,double,with operator input,True,55,23,-28,58,54,,,survey,,public,annotations/43b6937f-a42c-446e-b0a0-c5a79a38a454.json
+43cc3dd1-6e1a-4419-9602-8271d589b47a,Chong Kal (E),2nd,single,automatic,True,788,212,-836,40,23,602,,sketch,1945-1950,public,annotations/43cc3dd1-6e1a-4419-9602-8271d589b47a.json
+44176367-f159-472d-a9bd-6bd334a5737a,Ban Nam Bac (W),2nd,single,automatic,True,67,-65,-32,92,89,162,,sketch,1952-1954,public,annotations/44176367-f159-472d-a9bd-6bd334a5737a.json
+446bed8d-1934-4d8d-a13b-aa7849bab45a,Phat-Diêm (E),1st,double,automatic,False,,,,25,10,,,none read,,public,annotations/446bed8d-1934-4d8d-a13b-aa7849bab45a.json
+447742a8-a489-43a1-93c9-a4a41d07c10e,Phong - Thô (W),1st,double,automatic,False,,,,15,4,,,none read,,public,annotations/447742a8-a489-43a1-93c9-a4a41d07c10e.json
+44aae444-8403-49a7-b5b6-e9657f90f7ad,Cam Pha est (E),2nd,double,automatic,True,181,164,-48,16,11,,,survey,,public,annotations/44aae444-8403-49a7-b5b6-e9657f90f7ad.json
+452e84c2-e679-4075-b281-bbe4aea41154,Dak To (E),2nd,single,automatic,True,144,-37,-108,58,35,,,"survey, updated",,public,annotations/452e84c2-e679-4075-b281-bbe4aea41154.json
+45d39f7a-750d-4f09-a002-b26fcad50eef,Cap Pak - Loung,1st,double,with operator input,True,341,2742,2664,18,9,178,,none read,,public,annotations/45d39f7a-750d-4f09-a002-b26fcad50eef.json
+45e9e857-f40a-494e-904a-3b2ef0bc0d7d,Pa-Kha (E),2nd,double,automatic,True,123,66,5,43,35,192,,survey,,public,annotations/45e9e857-f40a-494e-904a-3b2ef0bc0d7d.json
+461cd1aa-41a7-4731-a51d-97bdd11cd2ae,Phsar Oudong (W),2nd,double,automatic,False,,,,42,18,133,True,"survey, updated",,public,annotations/461cd1aa-41a7-4731-a51d-97bdd11cd2ae.json
+46410e03-6e71-4943-bdf7-da01063b9cd4,Ban Sot (E),1st,odd,with operator input,False,,,,19,1,387,False,none read,,public,annotations/46410e03-6e71-4943-bdf7-da01063b9cd4.json
+468666e9-3c2c-4031-b226-04c1ff3baa45,Khong-Sédone (E),2nd,double,automatic,True,169,88,-56,53,43,,,survey,,draft,annotations/468666e9-3c2c-4031-b226-04c1ff3baa45.json
+46d9171d-1447-4465-a315-89d8671a1462,Siem Réap (W),2nd,single,automatic,False,,,,38,17,263,True,"survey, updated",,public,annotations/46d9171d-1447-4465-a315-89d8671a1462.json
+48584dae-d4e3-4821-82a1-bab588ec3dd2,Quang Ngai,2nd,single,automatic,True,122,100,-10,53,44,156,,"survey, updated",,public,annotations/48584dae-d4e3-4821-82a1-bab588ec3dd2.json
+4860f2ef-c283-4aca-9b9c-c2aba578eacd,Plaine des Jarres (E),1st,double,automatic,False,,,,50,22,400,True,none read,,public,annotations/4860f2ef-c283-4aca-9b9c-c2aba578eacd.json
+487d48ce-4c9b-467f-80a7-e0f99cd03d65,Phu - Tinh - Gia (E),1st,double,automatic,True,47,-86,-7,56,37,60,,none read,,public,annotations/487d48ce-4c9b-467f-80a7-e0f99cd03d65.json
+488d9453-88ba-4c6d-ade4-b221e95d735e,Luc-An-Chau (E),2nd,double,automatic,True,134,14,51,76,66,146,,survey,,public,annotations/488d9453-88ba-4c6d-ade4-b221e95d735e.json
+4891053d-8b36-4842-b705-1b7243c03d5d,Pa -Kha (W),1st,double,automatic,True,112,52,87,18,12,,,survey,,public,annotations/4891053d-8b36-4842-b705-1b7243c03d5d.json
+49004e34-a1fe-4d74-bf82-d14c6ee8311b,Chhuk (E),2nd,single,automatic,True,77,1,30,73,66,80,,sketch,1945-1950,public,annotations/49004e34-a1fe-4d74-bf82-d14c6ee8311b.json
+495ef497-0785-409f-bdaf-f09e22ca89b1,Soukhouma,1st,double,with operator input,False,,,,46,21,192,False,survey,,public,annotations/495ef497-0785-409f-bdaf-f09e22ca89b1.json
+49717028-2032-437e-a57e-c2732d6855a1,Quang Ngai,1st,double,with operator input,True,78,-2,-16,81,70,57,,survey,,public,annotations/49717028-2032-437e-a57e-c2732d6855a1.json
+4981483e-68b0-485a-a7d5-d319b15b3147,Gia Ray (E),2nd,single,automatic,True,122,-37,-94,75,60,1269,,"survey, updated",,public,annotations/4981483e-68b0-485a-a7d5-d319b15b3147.json
+49d28930-8c4b-4970-8fa0-ccc0e2714599,An - Châu (E),1st,double,automatic,True,77,62,16,59,45,145,,none read,,public,annotations/49d28930-8c4b-4970-8fa0-ccc0e2714599.json
+4bb33f0c-ce4a-46b5-b978-d606ac49b772,Mon - Cay (E),1st,double,automatic,True,77,4,28,50,35,55,,none read,,public,annotations/4bb33f0c-ce4a-46b5-b978-d606ac49b772.json
+4d75074e-7c2e-4bd6-8014-4c3ee5a2f463,Pailin (W),2nd,double,automatic,False,,,,27,10,498,True,survey,,public,annotations/4d75074e-7c2e-4bd6-8014-4c3ee5a2f463.json
+4d762955-14f8-4209-9e6e-7bd2e4cdcc1b,Kralanh (E),2nd,single,automatic,False,,,,46,17,1603,False,mosaic,both,public,annotations/4d762955-14f8-4209-9e6e-7bd2e4cdcc1b.json
+4da1d33d-6b29-4fd7-a846-7e8473a449e4,Pha Bo (E),2nd,single,automatic,True,134,-85,46,85,82,2106,,sketch,1952-1954,public,annotations/4da1d33d-6b29-4fd7-a846-7e8473a449e4.json
+4e70153f-d765-4966-a794-e5d86c8fa6d8,Muong Soui (W),2nd,double,automatic,True,141,-2,74,55,48,541,,survey,,public,annotations/4e70153f-d765-4966-a794-e5d86c8fa6d8.json
+4e7b87fc-2f55-4e43-b5a5-9794b664dca3,Vinh (W),2nd,single,automatic,True,54,-28,-6,85,78,,,survey,,public,annotations/4e7b87fc-2f55-4e43-b5a5-9794b664dca3.json
+4e7cac73-256c-4231-8ed4-bd9057c137a6,Xuyên- Moc (W),1st,double,automatic,False,,,,38,18,92,False,none read,,public,annotations/4e7cac73-256c-4231-8ed4-bd9057c137a6.json
+4f388ac7-35b6-415e-90af-a0e05475b5be,Nam- Dinh (W),1st,double,automatic,True,117,-293,1134,67,50,135,,none read,,public,annotations/4f388ac7-35b6-415e-90af-a0e05475b5be.json
+4f3addb2-6a27-48f6-a30e-bc848eb4b7ec,Bao-Lac (E),2nd,double,automatic,True,139,-217,29,60,46,254,,survey,,public,annotations/4f3addb2-6a27-48f6-a30e-bc848eb4b7ec.json
+4f54f188-d50c-4c11-8f4f-11fbe4529ac0,Saravane (W),2nd,single,automatic,True,137,92,-32,48,35,289,,"survey, updated",,public,annotations/4f54f188-d50c-4c11-8f4f-11fbe4529ac0.json
+50689317-5dbf-46db-ba84-0fa4c0a67213,Dong-Hoi (W),2nd,double,automatic,True,83,-12,-47,35,22,90,,survey,,public,annotations/50689317-5dbf-46db-ba84-0fa4c0a67213.json
+511cc2da-8cf7-40de-8fb9-abca8adb8388,Cam Ranh (W),2nd,single,automatic,True,118,-243,-278,64,50,,,"survey, updated",,public,annotations/511cc2da-8cf7-40de-8fb9-abca8adb8388.json
+51288411-20dc-4e5c-b0a0-db91ed754018,Napé (E),2nd,single,automatic,True,120,-58,67,86,82,175,,photo,1952-1954,public,annotations/51288411-20dc-4e5c-b0a0-db91ed754018.json
+5185e960-ddb1-4f98-9cba-f9198e91840e,Poste Deshayes (W),2nd,single,automatic,True,2093,-1417,1305,52,38,2103,,mosaic,1945-1950,public,annotations/5185e960-ddb1-4f98-9cba-f9198e91840e.json
+5210e749-524c-4b66-914b-80e3f0cd8d30,Lovéa (W),2nd,single,automatic,False,,,,24,1,,,survey,,draft,annotations/5210e749-524c-4b66-914b-80e3f0cd8d30.json
+52c814cf-0256-4369-8be6-30e3ba225468,Dong-Van (E),2nd,double,automatic,True,200,-1278,882,15,12,144,,survey,,public,annotations/52c814cf-0256-4369-8be6-30e3ba225468.json
+5300b1fc-7b90-4c8d-a800-5f369bea96ca,Lang Son (E),2nd,double,automatic,True,173,-26,-132,42,34,,,survey,,public,annotations/5300b1fc-7b90-4c8d-a800-5f369bea96ca.json
+53076632-dd16-4a70-ae0f-2a3878c93d6c,Muong- Phine (E),1st,double,automatic,True,78,-30,-37,56,36,237,,none read,,public,annotations/53076632-dd16-4a70-ae0f-2a3878c93d6c.json
+543d4a4b-49f2-4648-80a8-1464284136cb,Ban Keng Say (E),2nd,single,automatic,True,1314,-1287,125,71,64,1236,,sketch,both,public,annotations/543d4a4b-49f2-4648-80a8-1464284136cb.json
+5454a767-0c05-4f9a-8d17-4db899c76569,Tây - Ninh (W),1st,double,automatic,True,100,-494,-419,48,26,,,survey,,public,annotations/5454a767-0c05-4f9a-8d17-4db899c76569.json
+54ad3ca5-27f6-48b4-8e3d-cd20c993c268,Muong - May (W),1st,double,automatic,True,322,32,-146,42,24,661,,survey,,public,annotations/54ad3ca5-27f6-48b4-8e3d-cd20c993c268.json
+54f97629-6c09-4168-ae68-9f60b8644948,Bên Giang (W),2nd,single,automatic,True,638,-170,-61,87,79,857,,sketch,1945-1950,public,annotations/54f97629-6c09-4168-ae68-9f60b8644948.json
+55394603-825c-4d62-b8ff-15a2d6bb0291,Viêt Trì (E),2nd,single,automatic,True,53,30,37,84,77,71,,survey,,public,annotations/55394603-825c-4d62-b8ff-15a2d6bb0291.json
+557c1b72-ecbf-4113-8c29-4efb16cea25e,Bô Kham (E),2nd,single,automatic,True,998,-614,300,44,28,100,,sketch,1945-1950,public,annotations/557c1b72-ecbf-4113-8c29-4efb16cea25e.json
+559ba082-a861-45a8-bbff-e0285f727bd9,Mon-Cay (E),2nd,double,automatic,True,188,-158,25,37,23,110,,survey,,public,annotations/559ba082-a861-45a8-bbff-e0285f727bd9.json
+55a96be2-22a2-47e7-88b3-5013cfdb1498,Svay-Rieng (W),2nd,double,automatic,True,89,-66,17,39,28,,,"survey, updated",,public,annotations/55a96be2-22a2-47e7-88b3-5013cfdb1498.json
+5621306f-dcbe-4580-a51f-54c9cbcb30f3,Kompong Sralao (E),2nd,single,automatic,False,,,,46,19,219,True,"survey, updated",,public,annotations/5621306f-dcbe-4580-a51f-54c9cbcb30f3.json
+5622d2fc-f2a7-4e47-8ee2-ef9b2009e838,Lai- Châu (W),1st,double,automatic,True,239,25,-86,58,47,,,survey,,public,annotations/5622d2fc-f2a7-4e47-8ee2-ef9b2009e838.json
+56264af3-3248-4382-83a4-62b753501e49,Phan -Thiet (E),1st,double,automatic,True,209,58,-166,37,28,,,none read,,public,annotations/56264af3-3248-4382-83a4-62b753501e49.json
+562fd87b-b04a-4d17-a06b-6f5f6b9e68d2,Vang Vieng (E),2nd,double,automatic,False,,,,29,5,,,survey,,public,annotations/562fd87b-b04a-4d17-a06b-6f5f6b9e68d2.json
+5769c604-08a4-4fe6-8a36-983af5053e5a,Trapéang Chong (W),2nd,single,automatic,True,229,-1431,-897,43,22,211,,"survey, updated",,public,annotations/5769c604-08a4-4fe6-8a36-983af5053e5a.json
+5785a841-b48b-45cd-a1bc-cb377b13e29b,Cao-Bang (E),2nd,double,automatic,True,116,49,47,46,32,,,survey,,draft,annotations/5785a841-b48b-45cd-a1bc-cb377b13e29b.json
+57f24746-d879-45ae-9ce0-0b69b5e087a4,Pha Bo (W),2nd,single,automatic,True,240,-184,136,61,51,241,,sketch,1952-1954,public,annotations/57f24746-d879-45ae-9ce0-0b69b5e087a4.json
+583fa8fd-e5d5-4ca8-aa46-43ef3781fca7,Banteai Srei (W),2nd,single,automatic,False,,,,46,19,2035,True,sketch,1945-1950,public,annotations/583fa8fd-e5d5-4ca8-aa46-43ef3781fca7.json
+58bb9367-2c02-42d5-96ca-498337bb7b5b,Ba -Xa (W),1st,double,with operator input,True,124,108,73,9,8,,,survey,,public,annotations/58bb9367-2c02-42d5-96ca-498337bb7b5b.json
+5923ac6c-4ca8-4256-8f7a-72405403b80b,Khong (W),2nd,single,automatic,False,,,,44,6,267,True,"survey, updated",,public,annotations/5923ac6c-4ca8-4256-8f7a-72405403b80b.json
+59b5f224-ca82-426e-b0f0-14eb09e9d91f,Stung Treng (W),2nd,single,automatic,False,,,,48,16,284,False,"survey, updated",,public,annotations/59b5f224-ca82-426e-b0f0-14eb09e9d91f.json
+59b7ab12-6586-4aec-9e3a-55b5fb6624de,Hai Phong (E),2nd,double,automatic,True,58,32,-7,73,69,209,,survey,,public,annotations/59b7ab12-6586-4aec-9e3a-55b5fb6624de.json
+59ccd22b-c179-467c-8e60-619554a72c13,Ban Song Kon (E),2nd,single,automatic,True,695,-550,149,72,57,499,,mosaic,1945-1950,public,annotations/59ccd22b-c179-467c-8e60-619554a72c13.json
+59e9bd38-a561-4701-b001-04c36e35ace6,Nam - Dinh (E),1st,double,automatic,True,47,6,2,49,37,,,none read,,public,annotations/59e9bd38-a561-4701-b001-04c36e35ace6.json
+5a12144b-a171-4d42-9b3e-484b58f72643,Phiafay (W),1st,double,automatic,True,179,96,-9,48,28,,,survey,,public,annotations/5a12144b-a171-4d42-9b3e-484b58f72643.json
+5a859801-db39-4998-969a-d86e3ea5c63e,Thanh Hoa (W),2nd,single,automatic,True,140,277,-4,48,26,,,survey,,public,annotations/5a859801-db39-4998-969a-d86e3ea5c63e.json
+5a9491f7-0a8e-46d1-bde5-69ce046335bc,Tchépone (W),1st,double,automatic,True,93,8,-54,18,14,421,,survey,,public,annotations/5a9491f7-0a8e-46d1-bde5-69ce046335bc.json
+5ae08c9c-2e97-4ea6-b5ef-6fc239be936d,Hon -Dau (W),1st,double,automatic,False,,,,13,3,577,False,none read,,public,annotations/5ae08c9c-2e97-4ea6-b5ef-6fc239be936d.json
+5b2d3c2f-3e04-4783-95f9-0fd0144415a1,Poulo-Gambir,1st,double,automatic,False,,,,7,0,172,True,survey,,public,annotations/5b2d3c2f-3e04-4783-95f9-0fd0144415a1.json
+5ba27947-0a68-4175-b9f3-85a75336e4c0,Bao- Lac (E),1st,double,automatic,True,110,46,41,72,63,312,,none read,,public,annotations/5ba27947-0a68-4175-b9f3-85a75336e4c0.json
+5c06d0d8-65c8-453b-8313-c3dc88e0a2d4,Kralanh (W),2nd,single,automatic,True,101,448,-228,46,24,4388,,mosaic,both,public,annotations/5c06d0d8-65c8-453b-8313-c3dc88e0a2d4.json
+5c36fcb3-3161-40b7-b3e5-d9762d5a485a,Poste Maître (W),2nd,single,automatic,True,137,25,-47,53,34,,,survey,,public,annotations/5c36fcb3-3161-40b7-b3e5-d9762d5a485a.json
+5cbd1eeb-199a-4856-9bbd-9bc5ca90f6a4,Mon - Cay (W),1st,double,automatic,True,81,-15,-9,81,72,99,,survey,,public,annotations/5cbd1eeb-199a-4856-9bbd-9bc5ca90f6a4.json
+5d96a9d6-db2c-4ce7-a759-acc458718712,Ban Taphane (E),2nd,single,automatic,True,178,36,-116,59,48,,,"survey, updated",,public,annotations/5d96a9d6-db2c-4ce7-a759-acc458718712.json
+5dfc24fb-b2c5-43fe-b74a-6d5abb564f62,Muong Son (W),2nd,single,automatic,True,81,31,73,90,87,108,,sketch,1952-1954,public,annotations/5dfc24fb-b2c5-43fe-b74a-6d5abb564f62.json
+5e00f655-6cd5-4383-9db6-11fc42d5f8fc,Ban - Mé - Thuot (W),1st,double,automatic,False,,,,37,6,82,False,survey,,public,annotations/5e00f655-6cd5-4383-9db6-11fc42d5f8fc.json
+5e1ca3a9-4e94-4ec4-976a-86c13ad12b27,Kratié (E),2nd,single,automatic,True,1375,760,626,65,45,1371,,mosaic,1945-1950,public,annotations/5e1ca3a9-4e94-4ec4-976a-86c13ad12b27.json
+5e57bfba-6492-454e-ba58-54cb26dbd3e7,Söng Cau (W),2nd,single,automatic,True,103,1,-58,65,52,,,"survey, updated",,public,annotations/5e57bfba-6492-454e-ba58-54cb26dbd3e7.json
+5f5e9dde-4267-4b10-bd05-b8a55ab4c470,Hà Giang (W),2nd,double,automatic,True,93,31,29,65,54,,,survey,,public,annotations/5f5e9dde-4267-4b10-bd05-b8a55ab4c470.json
+5f804e82-2ad6-4924-bf00-fee91291cc60,Dong-Hoi (E),2nd,double,automatic,False,,,,2,0,1341,False,survey,,public,annotations/5f804e82-2ad6-4924-bf00-fee91291cc60.json
+60a3de16-8bb6-4827-9b1b-d51a50320689,Lôc Ninh (E),2nd,single,automatic,True,171,94,-61,58,41,99,,"survey, updated",,public,annotations/60a3de16-8bb6-4827-9b1b-d51a50320689.json
+60b8180d-71de-4402-b994-d44b6e4a2c85,Poste du Lac,2nd,double,automatic,True,133,-19,-81,119,81,166,,survey,,public,annotations/60b8180d-71de-4402-b994-d44b6e4a2c85.json
+60bc0dd7-fec5-4736-94b1-f26bcb233562,Kompong- Sralao (E),1st,double,automatic,True,218,143,-129,46,28,,,none read,,public,annotations/60bc0dd7-fec5-4736-94b1-f26bcb233562.json
+610c3bda-4307-4de1-80e6-5e673b7273f0,Phan - Rang (E),1st,double,with operator input,True,122,49,-116,34,21,214,,none read,,public,annotations/610c3bda-4307-4de1-80e6-5e673b7273f0.json
+611af307-111a-4198-b954-ed364ea4df57,Tri Binh (E),2nd,single,automatic,True,229,85,62,10,6,,,"survey, updated",,public,annotations/611af307-111a-4198-b954-ed364ea4df57.json
+61272041-c511-4384-91af-f4694954f79c,Ron (E),2nd,double,automatic,True,67,-35,20,78,74,,,survey,,public,annotations/61272041-c511-4384-91af-f4694954f79c.json
+62fac952-29ea-4514-8a70-c75053234429,An Diêm (E),2nd,single,automatic,True,108,-17,-13,78,74,1218,,"survey, updated",,public,annotations/62fac952-29ea-4514-8a70-c75053234429.json
+634d132b-6b8e-47b2-87e2-37a3e3495c63,Ban Sot (W),2nd,single,automatic,True,122,-43,205,19,15,142,,sketch,1952-1954,public,annotations/634d132b-6b8e-47b2-87e2-37a3e3495c63.json
+636afdbe-2d0d-4295-8a9f-6ce9ef025034,Hon - Quan (W),1st,double,automatic,True,165,-77,-136,50,28,,,none read,,public,annotations/636afdbe-2d0d-4295-8a9f-6ce9ef025034.json
+639ea798-7042-4b9a-8594-a8f9a6887b15,Bô Kheo (E),2nd,single,automatic,False,,,,46,18,587,True,mosaic,1945-1950,public,annotations/639ea798-7042-4b9a-8594-a8f9a6887b15.json
+6408a404-f8d3-425f-9d4f-1970903e6716,Stung - Treng (W),1st,double,with operator input,True,233,25,-211,42,28,304,,survey,,public,annotations/6408a404-f8d3-425f-9d4f-1970903e6716.json
+65366fa5-092a-4225-a576-69e83bf4c647,Phu Diên Châu (E),2nd,double,automatic,True,80,-45,-13,65,61,53,,survey,,public,annotations/65366fa5-092a-4225-a576-69e83bf4c647.json
+65559440-3d12-4cfe-9d52-9e872564f3bd,Muong Ou Tay (W),2nd,double,automatic,True,141,-33,96,49,38,,,survey,,public,annotations/65559440-3d12-4cfe-9d52-9e872564f3bd.json
+661ad123-b536-4d20-bd9d-ed80508a6670,Phu Gia,2nd,single,automatic,True,125,-29,-52,18,14,,,survey,,public,annotations/661ad123-b536-4d20-bd9d-ed80508a6670.json
+6783fbf2-9ea1-45a1-9d5d-70316c9249ff,Són La (W),2nd,double,automatic,True,93,-19,-55,72,60,,,survey,,public,annotations/6783fbf2-9ea1-45a1-9d5d-70316c9249ff.json
+683dad2d-faea-45f8-a848-aafc9bba2736,Luc- An - Chau (W),1st,double,automatic,True,101,36,46,55,45,,,survey,,public,annotations/683dad2d-faea-45f8-a848-aafc9bba2736.json
+69567212-cd47-4aeb-9c3c-ebccef3c5a18,Vientiane Ban Keun (W),2nd,double,automatic,True,1178,-535,779,30,18,,,sketch,1952-1954,draft,annotations/69567212-cd47-4aeb-9c3c-ebccef3c5a18.json
+69914af7-ac7d-41d4-b1ed-517f3a33fee9,Ban Mé Thuot (E),2nd,single,automatic,True,165,31,406,82,80,273,,sketch,1945-1950,public,annotations/69914af7-ac7d-41d4-b1ed-517f3a33fee9.json
+69c78109-7163-4434-bd24-1662e7b15a49,Tây Ninh (E),2nd,single,automatic,True,136,44,-60,57,37,121,,"survey, updated",,public,annotations/69c78109-7163-4434-bd24-1662e7b15a49.json
+6a4b42da-c26d-4370-9d62-45e766777ca9,Mahaxay (W),2nd,single,automatic,True,57,36,-15,66,58,52,,sketch,1952-1954,public,annotations/6a4b42da-c26d-4370-9d62-45e766777ca9.json
+6a797234-a42a-4534-ba4d-7b8a56f13eff,Mu-Gia (W),1st,double,automatic,True,247,129,-1,61,51,211,,survey,,public,annotations/6a797234-a42a-4534-ba4d-7b8a56f13eff.json
+6b089c23-934a-46c1-b78e-c327543fa11d,Kompong-Cham (E),2nd,double,automatic,False,,,,41,14,77,True,"survey, updated",,public,annotations/6b089c23-934a-46c1-b78e-c327543fa11d.json
+6b244862-b9c0-4d3c-af24-89f101c50665,Muong Hun Xieng Hung (W),1st,double,with operator input,False,,,,18,6,29,True,survey,,public,annotations/6b244862-b9c0-4d3c-af24-89f101c50665.json
+6b40af90-88e3-444c-b8c8-1757809bbdc7,Khê Kiên (E),2nd,single,automatic,True,67,-41,45,86,86,269,,sketch,1952-1954,public,annotations/6b40af90-88e3-444c-b8c8-1757809bbdc7.json
+6bc2c66d-d86e-4f51-8dae-8eff5e481dcd,Hà - Giang (W),1st,double,automatic,True,220,-49,29,25,17,,,survey,,public,annotations/6bc2c66d-d86e-4f51-8dae-8eff5e481dcd.json
+6bd7a6dd-5863-44d0-9cf1-21940df72f24,Bên Giang (E),2nd,single,automatic,True,120,33,-112,91,83,,,sketch,1945-1950,public,annotations/6bd7a6dd-5863-44d0-9cf1-21940df72f24.json
+6bdd9ab8-22dd-460d-b511-0a29d5dd843f,Bun-Tai (E),2nd,double,automatic,False,,,,29,13,394,False,survey,,public,annotations/6bdd9ab8-22dd-460d-b511-0a29d5dd843f.json
+6c42c7e0-bfb6-45ea-a4a7-dbf507f2e229,Lao-Bao (W),2nd,double,automatic,True,107,4,-69,71,64,,,survey,,public,annotations/6c42c7e0-bfb6-45ea-a4a7-dbf507f2e229.json
+6c598535-81ad-4fe9-8da6-61aa0ba7fe70,Ban Don (W),2nd,single,automatic,True,161,-315,224,61,47,,,survey,,public,annotations/6c598535-81ad-4fe9-8da6-61aa0ba7fe70.json
+6d360ba3-fd14-4ee0-9228-1707dd57562b,Kompong Thom (E),1st,double,automatic,True,81,-357,757,44,25,105,,none read,,public,annotations/6d360ba3-fd14-4ee0-9228-1707dd57562b.json
+6d7a282f-d568-4466-b6e2-e00b5b7d531b,Kompong Thom (E),2nd,double,automatic,False,,,,58,28,,,"survey, updated",,public,annotations/6d7a282f-d568-4466-b6e2-e00b5b7d531b.json
+6daf5d5b-f23f-4b55-8e35-5296a07cf9a9,Ban Phone (E),2nd,single,automatic,True,1388,-1006,-170,75,72,2024,,sketch,1945-1950,public,annotations/6daf5d5b-f23f-4b55-8e35-5296a07cf9a9.json
+6e2228cc-8381-438e-ba77-15dd7d9662ba,Yên -Bay (W),1st,double,automatic,True,125,-1769,83,25,15,,,survey,,public,annotations/6e2228cc-8381-438e-ba77-15dd7d9662ba.json
+6e6c2e02-8b2c-49f2-beaa-e3aa09a67dcf,Cua Rao W (W),2nd,double,automatic,True,91,54,-47,53,41,245,,survey,,public,annotations/6e6c2e02-8b2c-49f2-beaa-e3aa09a67dcf.json
+6e9b839f-2294-4307-b8f3-e38544e21907,Xieng Khouang ouest (W),2nd,double,automatic,True,275,-312,206,42,23,1364,,survey,,draft,annotations/6e9b839f-2294-4307-b8f3-e38544e21907.json
+6eca3a2a-3c32-4a95-8fc6-21934716ac48,M?ong Sai (E),2nd,single,automatic,True,104,-87,16,94,92,165,,sketch,1952-1954,public,annotations/6eca3a2a-3c32-4a95-8fc6-21934716ac48.json
+6ef896bf-d4cf-4202-b402-7693d70154bc,Beng Lovéa (W),2nd,double,automatic,False,,,,34,8,172,False,"survey, updated",,public,annotations/6ef896bf-d4cf-4202-b402-7693d70154bc.json
+705f1ee9-7898-4567-934a-c98f4adb0c1e,Bac - Kan (W),1st,double,automatic,True,95,21,-14,72,59,78,,survey,,public,annotations/705f1ee9-7898-4567-934a-c98f4adb0c1e.json
+70951e24-876e-4b5f-8a7b-1a440ec2fd37,Sop Cop (E),2nd,single,automatic,True,137,-29,114,83,76,,,sketch,1952-1954,public,annotations/70951e24-876e-4b5f-8a7b-1a440ec2fd37.json
+711f723c-dd45-4852-b337-5b95d4c3400d,Ron (E),1st,double,automatic,True,73,-18,-40,62,41,121,,none read,,public,annotations/711f723c-dd45-4852-b337-5b95d4c3400d.json
+730b9c0f-734f-471c-93d3-319768a89930,Sam Neua (W),2nd,single,automatic,True,59,11,37,86,83,311,,sketch,1952-1954,public,annotations/730b9c0f-734f-471c-93d3-319768a89930.json
+737a720f-65f9-4649-bf14-449237014ba2,Song- Khone (W),1st,double,automatic,True,184,-95,111,51,36,,,survey,,public,annotations/737a720f-65f9-4649-bf14-449237014ba2.json
+73beda89-8d01-491f-ae5e-db14163cb7a7,Pak-Hin-Boun (W),1st,double,automatic,True,133,100,56,45,24,,,survey,,public,annotations/73beda89-8d01-491f-ae5e-db14163cb7a7.json
+744055c6-1e8d-4b66-ab98-68ca00bc9050,Phu - Tinh - Gia (W),1st,double,automatic,True,113,-677,-499,27,20,74,,survey,,public,annotations/744055c6-1e8d-4b66-ab98-68ca00bc9050.json
+74b3514d-0f39-4adf-b99d-45b293035646,Ha-Lang,1st,double,automatic,True,72,73,-10,41,31,297,,none read,,public,annotations/74b3514d-0f39-4adf-b99d-45b293035646.json
+7525950b-3475-4a08-a33e-db09654e4e25,Prek Preas (E),2nd,single,automatic,True,1703,-1269,199,54,28,1249,,mosaic,1945-1950,public,annotations/7525950b-3475-4a08-a33e-db09654e4e25.json
+7530d40e-cbb0-4521-b12a-c99acffec27d,Nam Dinh (W),2nd,single,automatic,True,103,-14,87,90,86,168,,survey,,public,annotations/7530d40e-cbb0-4521-b12a-c99acffec27d.json
+753b93ac-e569-4a49-8018-e089354e2be2,Phong-Saly (W),2nd,double,automatic,True,81,-7,60,26,14,170,,survey,,public,annotations/753b93ac-e569-4a49-8018-e089354e2be2.json
+75554cca-2864-463e-9a2e-5a436fa49af9,Savannakhet,1st,double,automatic,False,,,,25,9,161,True,survey,,public,annotations/75554cca-2864-463e-9a2e-5a436fa49af9.json
+756df82a-ee3b-40c9-9e33-7973830c8f85,Srépok (W),2nd,single,automatic,True,3274,-2914,1253,73,59,1769,,mosaic,1945-1950,public,annotations/756df82a-ee3b-40c9-9e33-7973830c8f85.json
+7597af1f-8154-4e68-bb65-6ca187412857,Phu Nho Quan (E),2nd,double,automatic,True,86,68,28,84,80,216,,survey,,public,annotations/7597af1f-8154-4e68-bb65-6ca187412857.json
+75bbffc7-a490-468c-bfd1-3e0f1f4f3ad4,Son - Tây (E),1st,double,automatic,True,77,-12,59,54,29,,,none read,,public,annotations/75bbffc7-a490-468c-bfd1-3e0f1f4f3ad4.json
+78e814df-07ec-4006-85d3-cde3a70d9224,Kompong-Cham (E),1st,double,automatic,False,,,,35,1,173,True,none read,,public,annotations/78e814df-07ec-4006-85d3-cde3a70d9224.json
+79a34e70-836d-4691-8eec-3b5371feb925,Quang Tri (W),1st,double,automatic,True,47,-20,11,60,42,159,,survey,,public,annotations/79a34e70-836d-4691-8eec-3b5371feb925.json
+79c1a4a8-a53d-474b-a3fc-9c2d79b95906,Phong -Saly (W),1st,double,automatic,True,101,45,34,29,26,275,,survey,,public,annotations/79c1a4a8-a53d-474b-a3fc-9c2d79b95906.json
+79ec6c29-8051-4afa-9ef0-44c428f79395,Hanoi (W),1st,double,automatic,True,66,-56,-14,84,77,95,,none read,,public,annotations/79ec6c29-8051-4afa-9ef0-44c428f79395.json
+79ee184d-f9cc-435f-a5c9-23896d14930d,Banteai Srei (E),2nd,single,automatic,True,1769,-390,-386,56,31,1619,,sketch,both,public,annotations/79ee184d-f9cc-435f-a5c9-23896d14930d.json
+7a51e6e8-8e6e-40a8-9c0a-9b3294d9dbe1,Poste du Lac (E),2nd,single,automatic,True,165,-45,-133,52,40,455,,"survey, updated",,public,annotations/7a51e6e8-8e6e-40a8-9c0a-9b3294d9dbe1.json
+7a5fc271-21ee-4053-9438-40a66873e691,Phong-Saly (E),2nd,double,automatic,True,205,166,66,30,17,,,survey,,public,annotations/7a5fc271-21ee-4053-9438-40a66873e691.json
+7b61f45a-fca6-4244-b4f2-5a9cf79e556c,Stung Treng (E),2nd,single,automatic,True,1151,-994,84,42,21,1103,,mosaic,1945-1950,public,annotations/7b61f45a-fca6-4244-b4f2-5a9cf79e556c.json
+7be8a136-5263-4e8c-9aea-5fdf712de542,Lang Son (W),1st,double,automatic,True,124,74,96,59,42,186,,survey,,public,annotations/7be8a136-5263-4e8c-9aea-5fdf712de542.json
+7bf1330c-2cf2-4974-9daa-dded9ed72d00,Söng Cau (E),2nd,double,automatic,True,135,-29,-104,64,46,,,"survey, updated",,public,annotations/7bf1330c-2cf2-4974-9daa-dded9ed72d00.json
+7c7b90fa-a2ef-4978-8765-75127fc5b0a3,Battambang (E),2nd,single,automatic,True,72,48,25,29,18,42,,"survey, updated",,public,annotations/7c7b90fa-a2ef-4978-8765-75127fc5b0a3.json
+7d1e6918-25a0-481b-b798-04b8df15aa57,Pursat (E),2nd,single,with operator input,True,138,-42,-23,32,18,233,,"survey, updated",,draft,annotations/7d1e6918-25a0-481b-b798-04b8df15aa57.json
+7dd84a36-b79a-4d9f-a5c4-c1aa2ffb7a6d,Ban Mé Thuot (W),2nd,single,automatic,True,135,-61,-177,46,28,93,,sketch,1945-1950,public,annotations/7dd84a36-b79a-4d9f-a5c4-c1aa2ffb7a6d.json
+7e18a262-cd46-4be7-841e-2667c097970a,Hai -Phong (E),1st,double,automatic,True,98,-12,52,56,55,,,none read,,public,annotations/7e18a262-cd46-4be7-841e-2667c097970a.json
+7e292f27-1cd0-404a-ae59-5258900d5d54,Thanh-Ba (E),2nd,double,automatic,True,131,7,104,55,46,249,,survey,,public,annotations/7e292f27-1cd0-404a-ae59-5258900d5d54.json
+7ec6dcc4-ba07-4fb3-87ff-78ae548fcf17,Sop Cop (W),2nd,single,automatic,True,101,-53,85,83,77,186,,sketch,1952-1954,public,annotations/7ec6dcc4-ba07-4fb3-87ff-78ae548fcf17.json
+7f2e5c30-65b7-44bf-8a4e-f52dc64ffa22,Xieng - Khouang (W),1st,double,with operator input,False,,,,40,16,281,True,survey,,public,annotations/7f2e5c30-65b7-44bf-8a4e-f52dc64ffa22.json
+7fe5e2ef-4fb6-41b9-be17-1cd97e53805c,Keng-Kabao,1st,double,automatic,True,122,-38,6,43,22,110,,survey,,public,annotations/7fe5e2ef-4fb6-41b9-be17-1cd97e53805c.json
+826a2182-bc32-4fa7-babe-59c784ec1440,Muong-Phine (E),2nd,double,automatic,True,98,4,-13,62,52,184,,survey,,public,annotations/826a2182-bc32-4fa7-babe-59c784ec1440.json
+827cfedf-312e-43de-9448-607462f4de31,Kon Plong (E),2nd,single,automatic,True,388,359,74,93,91,681,,sketch,1945-1950,public,annotations/827cfedf-312e-43de-9448-607462f4de31.json
+8289d9a6-6780-4f1e-8ead-7f9f137d6ada,Ha-Lang (W),2nd,double,automatic,True,72,59,-14,37,30,280,,survey,,public,annotations/8289d9a6-6780-4f1e-8ead-7f9f137d6ada.json
+83501380-a456-4687-a6b7-76f798925a7e,Muong-Vène (W),2nd,double,automatic,True,87,15,-10,67,55,,,survey,,public,annotations/83501380-a456-4687-a6b7-76f798925a7e.json
+83de267b-a570-4534-b7ae-407998aea3e3,Phiafay (W),2nd,single,automatic,False,,,,44,14,247,True,"survey, updated",,public,annotations/83de267b-a570-4534-b7ae-407998aea3e3.json
+83f3e6e6-405a-464e-a56b-1a1e8144083a,Phong -Saly (E),1st,double,automatic,True,143,10,-44,44,35,,,none read,,public,annotations/83f3e6e6-405a-464e-a56b-1a1e8144083a.json
+840d85cc-07b8-4b31-82b0-7e08e61d5c61,Tourane (E),1st,double,with operator input,True,168,-398,920,28,22,313,,none read,,public,annotations/840d85cc-07b8-4b31-82b0-7e08e61d5c61.json
+84b6d9a2-fd5c-44ed-a2c1-2252261c01e3,Cheo - Reo (E),1st,double,automatic,True,132,-40,-85,47,39,221,,none read,,public,annotations/84b6d9a2-fd5c-44ed-a2c1-2252261c01e3.json
+84fd3f51-4dda-4e87-8b5f-925b47c7c4a3,Kompong Chhnang (E),2nd,double,automatic,True,99,40,-31,60,44,,,"survey, updated",,public,annotations/84fd3f51-4dda-4e87-8b5f-925b47c7c4a3.json
+8553f73b-a048-4aae-8dab-c13de11b1a12,Cao-Bang (W),2nd,double,with operator input,True,81,68,-41,62,52,,,survey,,draft,annotations/8553f73b-a048-4aae-8dab-c13de11b1a12.json
+858bcf84-bd8b-4358-94d7-c39644c84276,Hué (E),1st,double,automatic,True,43,-213,181,36,19,61,,none read,,public,annotations/858bcf84-bd8b-4358-94d7-c39644c84276.json
+85967c9c-9bb7-4acb-9688-2eaf3d93216b,Sam-Neua (E),2nd,double,automatic,True,91,14,44,75,70,197,,survey,,draft,annotations/85967c9c-9bb7-4acb-9688-2eaf3d93216b.json
+85cce041-aece-449d-9a19-20e4d74ba2aa,Lang - Son (E),1st,double,automatic,True,97,94,12,41,24,61,,none read,,public,annotations/85cce041-aece-449d-9a19-20e4d74ba2aa.json
+869b80fb-0d24-4570-81c6-d248221096a6,Ban Taphane (W),2nd,single,automatic,True,107,-33,-15,31,19,,,"survey, updated",,draft,annotations/869b80fb-0d24-4570-81c6-d248221096a6.json
+86b44aba-9b6a-4d94-9d75-fca0ce3ef389,Phnom - Deck (W),1st,double,automatic,False,,,,30,6,168,False,survey,,public,annotations/86b44aba-9b6a-4d94-9d75-fca0ce3ef389.json
+8714ef04-fd0b-44be-a324-1fefd2db9976,Trang Bang (W),2nd,single,automatic,True,109,-33,-93,64,54,,,"survey, updated",,public,annotations/8714ef04-fd0b-44be-a324-1fefd2db9976.json
+8740fc58-5e41-4387-aa9f-66c9e0977644,Phnom -Penh (W),1st,double,automatic,False,,,,44,18,76,True,survey,,public,annotations/8740fc58-5e41-4387-aa9f-66c9e0977644.json
+8777bf20-9e4e-4afb-8813-54a400c0c6c3,Tuyên-Quang (E),2nd,double,automatic,True,58,28,-16,82,79,137,,survey,,public,annotations/8777bf20-9e4e-4afb-8813-54a400c0c6c3.json
+87d9f32c-1c86-476b-af1f-ab62ecde50a2,Bac - Kan (E),1st,double,automatic,True,57,12,33,69,60,194,,none read,,public,annotations/87d9f32c-1c86-476b-af1f-ab62ecde50a2.json
+87ea4c9f-fb7a-4d9f-9540-1a62f103624e,Dak To (W),2nd,single,automatic,True,379,-232,-272,81,76,417,,sketch,1945-1950,public,annotations/87ea4c9f-fb7a-4d9f-9540-1a62f103624e.json
+88670b1a-5d5f-4e6c-9eff-1173772aae76,Thanh-Ba (W),1st,double,automatic,True,81,-390,630,38,34,77,,survey,,public,annotations/88670b1a-5d5f-4e6c-9eff-1173772aae76.json
+8a518936-b23a-4f7d-983e-a12288fd2ffa,Muong Hùn Xiêng Hung (W),2nd,single,automatic,True,171,-21,174,89,87,215,,sketch,1952-1954,public,annotations/8a518936-b23a-4f7d-983e-a12288fd2ffa.json
+8a876d4c-7193-461b-b60d-851df9542a1f,Diên Biên Phu (E),2nd,single,automatic,True,78,-31,41,86,75,80,,sketch,1952-1954,public,annotations/8a876d4c-7193-461b-b60d-851df9542a1f.json
+8aecc8d9-3d3e-4fdf-9804-3f7de42ad360,Sambor (E),2nd,single,automatic,True,1287,-730,889,48,42,1366,,mosaic,1945-1950,public,annotations/8aecc8d9-3d3e-4fdf-9804-3f7de42ad360.json
+8b5306bd-a96a-4fd3-8f2e-f84dea6362d7,Phnom Tabeng (W),2nd,single,automatic,True,1578,1044,-634,46,23,988,,sketch,1945-1950,public,annotations/8b5306bd-a96a-4fd3-8f2e-f84dea6362d7.json
+8be2ff16-7f75-4f7c-aa18-56da5f04f88b,Bai-Thuong (E),2nd,double,automatic,True,67,-27,19,80,72,189,,survey,,public,annotations/8be2ff16-7f75-4f7c-aa18-56da5f04f88b.json
+8be86779-1fe3-4aa6-a942-49ec733795e9,Van Gia (E),2nd,single,automatic,True,145,-14,-4,66,54,,,"survey, updated",,public,annotations/8be86779-1fe3-4aa6-a942-49ec733795e9.json
+8c05c8f8-eb60-471e-a1ff-9e1ed694d6d9,Sambor (W),2nd,single,automatic,False,,,,40,6,1956,False,"survey, updated",,public,annotations/8c05c8f8-eb60-471e-a1ff-9e1ed694d6d9.json
+8c864114-fa2e-4b03-8195-c8abf44b90bd,Muong -Soui (W),1st,double,automatic,True,145,74,50,59,50,,,none read,,public,annotations/8c864114-fa2e-4b03-8195-c8abf44b90bd.json
+8ccbd5b2-d31a-4e13-acd8-effd8d3303b8,Mahaxay (E),1st,double,automatic,True,72,6,17,60,40,150,,none read,,public,annotations/8ccbd5b2-d31a-4e13-acd8-effd8d3303b8.json
+8cee7a7c-9dac-44b6-8d56-0ac9999f3ec7,Tang Phloch (W),2nd,single,automatic,True,75,27,-20,49,48,303,,sketch,1945-1950,public,annotations/8cee7a7c-9dac-44b6-8d56-0ac9999f3ec7.json
+8d33887c-7e7f-49dc-8c67-a1280bef9bb4,Angkor (W),1st,double,automatic,False,,,,31,8,444,False,survey,,public,annotations/8d33887c-7e7f-49dc-8c67-a1280bef9bb4.json
+8d96b643-9a73-421c-ae92-67601fd3c4d6,Kam-Keut (W),1st,double,automatic,True,242,-146,-78,49,31,211,,survey,,public,annotations/8d96b643-9a73-421c-ae92-67601fd3c4d6.json
+8de9e954-dc8d-468f-8dca-bae49e0ef081,Cam Ranh (E),2nd,single,automatic,True,104,15,-50,69,64,146,,"survey, updated",,public,annotations/8de9e954-dc8d-468f-8dca-bae49e0ef081.json
+8e1cc8c5-76bd-4801-8a21-b3e8e61fe802,Kratié (W),2nd,single,automatic,True,122,-50,-56,54,31,175,,"survey, updated",,public,annotations/8e1cc8c5-76bd-4801-8a21-b3e8e61fe802.json
+8e4520ca-5fd9-457b-9647-8a1f374d68ea,Sam Teu (W),2nd,single,automatic,True,66,-48,13,93,92,85,,sketch,1952-1954,public,annotations/8e4520ca-5fd9-457b-9647-8a1f374d68ea.json
+8e6b5e5e-a0ea-417b-a31c-f0d5501969aa,Ha-Tinh (W),1st,double,automatic,True,30,43,-116,55,36,104,,survey,,public,annotations/8e6b5e5e-a0ea-417b-a31c-f0d5501969aa.json
+8ef5dcf3-e57f-458e-8185-46496f28bf87,Lai-Châu (E),1st,double,automatic,True,137,55,83,56,43,,,none read,,public,annotations/8ef5dcf3-e57f-458e-8185-46496f28bf87.json
+8f06c5b2-807b-4501-9f5c-c2bedcde85c1,Bai-Thuong (W),2nd,double,with operator input,True,72,39,11,61,52,,,survey,,public,annotations/8f06c5b2-807b-4501-9f5c-c2bedcde85c1.json
+8fa327fe-fb39-4258-835f-5a2e8ecd635b,Son Ha (E),2nd,single,automatic,True,289,150,270,91,85,1640,,sketch,both,public,annotations/8fa327fe-fb39-4258-835f-5a2e8ecd635b.json
+8fb1e1bf-e61d-4f82-8525-6456f18bd9ac,Krau - Chmar (W),1st,double,automatic,True,146,57,537,51,31,151,,survey,,public,annotations/8fb1e1bf-e61d-4f82-8525-6456f18bd9ac.json
+8fcd3ac5-7661-4284-9e43-d9dbcd5213fc,Bac-Ninh (W),2nd,double,with operator input,True,53,371,222,84,71,,,survey,,public,annotations/8fcd3ac5-7661-4284-9e43-d9dbcd5213fc.json
+9038fcc1-e05b-4217-92a5-1942e2b0da80,Lovéa (E),2nd,double,automatic,True,120,-23,-128,42,22,62,,survey,,public,annotations/9038fcc1-e05b-4217-92a5-1942e2b0da80.json
+90b6dcd2-269e-4829-9d22-32e92c5d68ee,Pak-Seng (W),2nd,double,automatic,True,89,2,15,65,60,,,survey,,public,annotations/90b6dcd2-269e-4829-9d22-32e92c5d68ee.json
+910f8bed-20da-4633-9130-65bb73f1dafe,Ban - Tur (W),1st,double,automatic,False,,,,39,17,282,True,survey,,public,annotations/910f8bed-20da-4633-9130-65bb73f1dafe.json
+9308ff93-2642-4e00-ae30-99ffd5a4522a,Pnom Koulen (E),1st,double,with operator input,False,,,,56,20,188,True,none read,,public,annotations/9308ff93-2642-4e00-ae30-99ffd5a4522a.json
+9326f1f0-2190-4068-9ded-772bb5a8c832,Savannakhet,2nd,double,automatic,False,,,,33,4,228,True,survey,,draft,annotations/9326f1f0-2190-4068-9ded-772bb5a8c832.json
+964a6bcc-c839-4bc4-a6e7-b2e8e4f7dd05,Kompong Som (E),2nd,single,automatic,False,,,,45,22,1494,False,sketch,1945-1950,public,annotations/964a6bcc-c839-4bc4-a6e7-b2e8e4f7dd05.json
+96773ca7-1f10-4969-93d0-ee8b35a33522,Saravane (E),2nd,single,automatic,True,73,15,3,65,52,98,,"survey, updated",,public,annotations/96773ca7-1f10-4969-93d0-ee8b35a33522.json
+968508c9-868f-4610-bb24-0ad49e9913a9,Tây Ninh (W),2nd,single,automatic,True,83,-2,-9,48,34,74,,"survey, updated",,public,annotations/968508c9-868f-4610-bb24-0ad49e9913a9.json
+96bb8a0d-67c0-4762-9eb6-85c9be8df23c,Muong-Song-Khone (E),2nd,double,automatic,True,79,43,-37,59,38,,,survey,,public,annotations/96bb8a0d-67c0-4762-9eb6-85c9be8df23c.json
+97641c41-d1d4-406e-8882-2e5a5c4c1cda,Yên - Minh (W),1st,double,automatic,False,,,,39,19,151,True,survey,,public,annotations/97641c41-d1d4-406e-8882-2e5a5c4c1cda.json
+97cfe43a-7e91-4e8f-ac45-3d8559286c5b,Qui - Nhon,1st,double,automatic,True,103,27,-106,72,52,137,,survey,,public,annotations/97cfe43a-7e91-4e8f-ac45-3d8559286c5b.json
+97d155e5-ebb5-4402-8c4d-4fdb5fe8ccd6,Ban Nam Bac (E),2nd,single,automatic,True,59,-30,15,84,79,38,,photo,1952-1954,public,annotations/97d155e5-ebb5-4402-8c4d-4fdb5fe8ccd6.json
+9839a452-f7f8-4a10-a865-4e900eaa0788,Saigon (W),2nd,single,automatic,True,120,-93,-55,71,65,160,,"survey, updated",,public,annotations/9839a452-f7f8-4a10-a865-4e900eaa0788.json
+9843602c-a0d1-41b9-9431-97a4579636a9,Angkor (E),1st,double,automatic,False,,,,43,18,159,True,none read,,public,annotations/9843602c-a0d1-41b9-9431-97a4579636a9.json
+987e53c0-e9c0-421f-9794-98a6ab3fb4db,Rach- Gia (E),1st,double,automatic,True,111,-571,-302,46,24,110,,none read,,public,annotations/987e53c0-e9c0-421f-9794-98a6ab3fb4db.json
+9931b535-4baa-4cfe-b9e1-eb45ce77d6e5,Poste Maître (E),2nd,single,automatic,False,,,,46,21,280,False,survey,,public,annotations/9931b535-4baa-4cfe-b9e1-eb45ce77d6e5.json
+99aa654e-9c50-48b9-86d1-d246ac8520c4,Nha Trang (W),2nd,single,automatic,True,79,94,304,67,46,,,"survey, updated",,public,annotations/99aa654e-9c50-48b9-86d1-d246ac8520c4.json
+99adde4f-9d56-4a66-b186-6c8e81b63d39,Vinh (E),2nd,single,automatic,True,101,-48,65,87,82,,,survey,,public,annotations/99adde4f-9d56-4a66-b186-6c8e81b63d39.json
+99bfdd1e-a6c2-48f7-bee4-6af18dfc860d,Kompong Trabeck (E),2nd,single,automatic,True,460,726,1502,22,16,,,sketch,1945-1950,public,annotations/99bfdd1e-a6c2-48f7-bee4-6af18dfc860d.json
+9a1808b9-be9c-4323-9574-9d56bec7b5ca,Prey Veng (E),2nd,single,automatic,False,,,,41,20,,,"survey, updated",,public,annotations/9a1808b9-be9c-4323-9574-9d56bec7b5ca.json
+9a3a9b04-7ae9-4bc7-ba8f-016aef670fd6,Sisophon (E),1st,double,automatic,True,35,19,-30,39,20,,,none read,,public,annotations/9a3a9b04-7ae9-4bc7-ba8f-016aef670fd6.json
+9ac129b4-5037-407d-9f21-293766435fd4,Plei Ku (W),2nd,single,automatic,True,414,-146,-331,72,67,454,,sketch,both,public,annotations/9ac129b4-5037-407d-9f21-293766435fd4.json
+9b425ee7-4a13-49f7-8948-8a2c9fa3b010,Cao -Bang (E),1st,double,with operator input,True,96,-119,60,52,42,189,,none read,,public,annotations/9b425ee7-4a13-49f7-8948-8a2c9fa3b010.json
+9b6715c9-6c2d-4446-a0ba-f402ce1fa370,Dalat (E),2nd,double,automatic,True,81,-45,-33,72,68,,,survey,,public,annotations/9b6715c9-6c2d-4446-a0ba-f402ce1fa370.json
+9b67946f-3053-440b-9f05-ac07a1fb236b,Hôi Xuân (E),2nd,single,automatic,True,110,58,67,86,85,130,,sketch,1952-1954,public,annotations/9b67946f-3053-440b-9f05-ac07a1fb236b.json
+9c3b2401-66f9-4d0c-a86f-8101faa0fc40,Thât Khê (W),2nd,double,automatic,True,86,61,30,71,58,87,,survey,,public,annotations/9c3b2401-66f9-4d0c-a86f-8101faa0fc40.json
+9cbf096c-4c6a-41f3-a6d1-db27b601545e,Luc- An- Chau (E),1st,double,automatic,True,114,28,18,61,52,190,,none read,,public,annotations/9cbf096c-4c6a-41f3-a6d1-db27b601545e.json
+9d1d3a7d-0d52-4120-9e37-e375ade1581f,Dinh-Lâp (E),2nd,double,automatic,True,123,66,10,84,81,,,survey,,public,annotations/9d1d3a7d-0d52-4120-9e37-e375ade1581f.json
+9d2ddd65-c466-4aeb-9576-2c8164120ddf,Gia Ray (W),1st,double,automatic,True,122,-13,-57,62,44,188,,survey,,public,annotations/9d2ddd65-c466-4aeb-9576-2c8164120ddf.json
+9e1da627-6092-41dc-ab4a-29d6e2612fb9,Porong (W),1st,double,automatic,False,,,,41,7,,,survey,,public,annotations/9e1da627-6092-41dc-ab4a-29d6e2612fb9.json
+9e32a541-d9e6-4515-ab83-2976881acd06,Trang Bang (E),2nd,single,automatic,True,81,-21,-62,55,48,,,"survey, updated",,public,annotations/9e32a541-d9e6-4515-ab83-2976881acd06.json
+9f0506bd-e3b6-4f1e-83c8-93015b6db101,Haut-Donnaï (W),2nd,single,automatic,True,162,217,-431,62,48,171,,survey,,public,annotations/9f0506bd-e3b6-4f1e-83c8-93015b6db101.json
+9f3d7f8f-e3b6-4222-a912-f012bccc9324,Paksane (E),1st,double,automatic,False,,,,24,9,383,True,none read,,public,annotations/9f3d7f8f-e3b6-4222-a912-f012bccc9324.json
+9f4f3b60-0538-4605-a126-ec9dfe94a5b6,Bassac (W),2nd,single,automatic,True,176,87,-124,55,29,,,"survey, updated",,public,annotations/9f4f3b60-0538-4605-a126-ec9dfe94a5b6.json
+9fc52532-7c6f-4367-bb74-b520e08f45bd,Srépok (E),2nd,single,automatic,True,3764,-3223,1101,64,40,3380,,mosaic,1945-1950,public,annotations/9fc52532-7c6f-4367-bb74-b520e08f45bd.json
+a04a2c88-6847-4483-8694-752082101a2e,Nha - Trang (W),1st,double,automatic,True,100,5,-80,69,58,156,,survey,,public,annotations/a04a2c88-6847-4483-8694-752082101a2e.json
+a04bb796-19e4-4130-a47f-411400f5e085,Phan - Thiet (W),1st,double,automatic,True,107,67,-29,57,49,111,,survey,,public,annotations/a04bb796-19e4-4130-a47f-411400f5e085.json
+a05f4196-8fab-4229-87bc-e2e5d5222c92,Hon - Dau (E),1st,double,automatic,False,,,,9,3,,,none read,,public,annotations/a05f4196-8fab-4229-87bc-e2e5d5222c92.json
+a14c47f9-37a0-4118-955a-b5adea93cb4e,Pak Hin Boun (W),2nd,single,automatic,True,83,-30,429,70,56,96,,sketch,1952-1954,public,annotations/a14c47f9-37a0-4118-955a-b5adea93cb4e.json
+a2104ba5-a3d6-491b-b877-a91b56902a84,Kompong Thom (W),1st,double,with operator input,False,,,,41,20,195,True,survey,,public,annotations/a2104ba5-a3d6-491b-b877-a91b56902a84.json
+a2115438-ffb3-4251-9bf7-5e71ff8a14bd,Ron (W),2nd,double,with operator input,True,47,-18,-1,54,43,118,,none read,,public,annotations/a2115438-ffb3-4251-9bf7-5e71ff8a14bd.json
+a2aef484-09ab-4bee-9be9-bcfbc44d8501,Vientiane Ban Keun,2nd,single,with operator input,False,,,,71,34,,,"survey, updated",,draft,annotations/a2aef484-09ab-4bee-9be9-bcfbc44d8501.json
+a2fd46f9-d765-45e5-92b1-dab46b29ba1e,Song- Khone (E),1st,double,automatic,True,99,251,136,63,44,,,none read,,public,annotations/a2fd46f9-d765-45e5-92b1-dab46b29ba1e.json
+a37f34c9-f0a2-4cf0-bc62-8be897a4c2ff,Van - Yên (E),1st,double,automatic,True,59,-224,366,56,38,,,none read,,public,annotations/a37f34c9-f0a2-4cf0-bc62-8be897a4c2ff.json
+a387ff3f-05c4-4d46-8470-079323555c40,Lai Châu (E),2nd,single,automatic,True,157,8,108,62,51,188,,survey,,public,annotations/a387ff3f-05c4-4d46-8470-079323555c40.json
+a38bfb69-ab45-455b-abe8-9368598edf0e,Lôc Ninh (W),2nd,single,automatic,False,,,,42,19,314,True,"survey, updated",,public,annotations/a38bfb69-ab45-455b-abe8-9368598edf0e.json
+a38c46e8-1f07-4805-bbf7-7f04ad9a3b93,Prey - Veng (E),1st,double,automatic,True,80,-33,-9,54,34,,,none read,,public,annotations/a38c46e8-1f07-4805-bbf7-7f04ad9a3b93.json
+a3bf28bc-65ae-47db-9902-56dcc49e0f3a,Thanh -Hoa (W),1st,double,automatic,True,80,-181,-177,54,41,129,,survey,,public,annotations/a3bf28bc-65ae-47db-9902-56dcc49e0f3a.json
+a43b9aba-bbd2-4157-a2af-f6e1adaaa015,Vang Vieng (W),2nd,double,automatic,False,,,,49,21,215,True,survey,,draft,annotations/a43b9aba-bbd2-4157-a2af-f6e1adaaa015.json
+a4851907-0882-4ab2-9e72-6009ac35f1be,Dalat (W),2nd,single,automatic,True,116,-72,-23,58,41,,,"survey, updated",,public,annotations/a4851907-0882-4ab2-9e72-6009ac35f1be.json
+a563ec9b-5c21-440d-9a2c-09bb33341f0b,Viêt - Trì (W),1st,double,automatic,True,221,-615,116,52,34,132,,survey,,public,annotations/a563ec9b-5c21-440d-9a2c-09bb33341f0b.json
+a5e4cf58-266f-4f43-bcc3-a6e9b517fc53,Haut - Donnaï,1st,odd,with operator input,False,,,,62,1,9424,False,photo,,public,annotations/a5e4cf58-266f-4f43-bcc3-a6e9b517fc53.json
+a60d49f2-da90-4d3a-9bc1-02112f4860ab,Bong - Son (W),1st,double,automatic,False,,,,24,11,213,True,survey,,public,annotations/a60d49f2-da90-4d3a-9bc1-02112f4860ab.json
+a6664e2e-d9ae-4061-b290-a2685a1dea45,Tang Phloch (E),2nd,single,automatic,False,,,,8,3,105,True,photo,1945-1950,public,annotations/a6664e2e-d9ae-4061-b290-a2685a1dea45.json
+a73229cf-7048-4228-8dbf-2724b5d6358f,Ha-Tinh (E),1st,double,automatic,True,58,53,-3,27,18,,,none read,,public,annotations/a73229cf-7048-4228-8dbf-2724b5d6358f.json
+a7902329-39c0-4ce2-939b-fda7dd57f9b8,Ban Don (E),2nd,single,automatic,True,81,-18,544,47,24,,,survey,,public,annotations/a7902329-39c0-4ce2-939b-fda7dd57f9b8.json
+a7f065d8-3c46-447c-a7fd-23e9455db6b4,Pho Bình Gia (E),2nd,double,automatic,True,132,43,-75,25,17,,,"survey, updated",,public,annotations/a7f065d8-3c46-447c-a7fd-23e9455db6b4.json
+a8039626-c205-4a4d-a136-87acb33c2fc8,Than-Poun (E),2nd,double,automatic,True,199,-5,192,9,6,43,,survey,,public,annotations/a8039626-c205-4a4d-a136-87acb33c2fc8.json
+a8d7f718-e5d5-4d1a-8862-dc74231dca44,Ha - Tiên (E),1st,double,automatic,True,98,-56,-28,43,36,,,none read,,public,annotations/a8d7f718-e5d5-4d1a-8862-dc74231dca44.json
+a94ca672-522c-41db-af6b-079062652a28,Ke-Bang (E),1st,double,automatic,True,78,-3,33,39,35,,,survey,,public,annotations/a94ca672-522c-41db-af6b-079062652a28.json
+aa072191-861f-43a8-a1f3-c77baf5acc59,Ban - Mé - Thuot (E),1st,double,automatic,False,,,,40,18,375,False,none read,,public,annotations/aa072191-861f-43a8-a1f3-c77baf5acc59.json
+aa3c4bcb-9070-40dc-8ce0-9bd098429f28,Beng Lovéa (E),2nd,double,automatic,True,98,-108,-78,32,18,,,"survey, updated",,public,annotations/aa3c4bcb-9070-40dc-8ce0-9bd098429f28.json
+ab1d3f59-f24f-4462-a398-24f53e7a0e66,Muong Vène (E),2nd,single,automatic,True,59,-37,8,90,88,65,,sketch,1952-1954,public,annotations/ab1d3f59-f24f-4462-a398-24f53e7a0e66.json
+ab592683-7ea2-43e7-bf78-bbcbc8dc1045,Luc-An-Chau (W),2nd,double,automatic,True,101,42,52,65,48,177,,survey,,public,annotations/ab592683-7ea2-43e7-bf78-bbcbc8dc1045.json
+ab99db79-58e1-4535-928e-49fe6c7723e8,Lai Châu (W),2nd,single,automatic,True,95,-21,-47,50,37,,,survey,,public,annotations/ab99db79-58e1-4535-928e-49fe6c7723e8.json
+ad354af4-724c-4ddf-86a0-3357c4c6a635,Dinh-Lâp (W),2nd,double,automatic,True,139,19,60,69,59,,,survey,,public,annotations/ad354af4-724c-4ddf-86a0-3357c4c6a635.json
+adcbef30-0861-4e37-a945-8c90d428b7e0,Vang - Vieng (E),1st,double,with operator input,False,,,,17,2,3625,False,none read,,public,annotations/adcbef30-0861-4e37-a945-8c90d428b7e0.json
+ae3c2983-9710-416b-82e6-7448c1414c78,Diên Biên Phu (W),2nd,double,automatic,False,,,,33,0,830,False,survey,,public,annotations/ae3c2983-9710-416b-82e6-7448c1414c78.json
+ae657f84-69bf-497a-8fac-0ecb0e95cea5,Blao (E),2nd,single,automatic,True,162,102,-81,73,58,,,sketch,both,public,annotations/ae657f84-69bf-497a-8fac-0ecb0e95cea5.json
+af1c3c1f-23e3-42ed-b1e7-817294de015e,Ha Tinh (E),2nd,double,automatic,True,58,10,-17,79,73,,,survey,,public,annotations/af1c3c1f-23e3-42ed-b1e7-817294de015e.json
+b0c0941c-cee2-4641-8717-b0c1014422d0,Ha- Tiên (W),1st,double,automatic,True,97,-37,-66,53,39,,,none read,,public,annotations/b0c0941c-cee2-4641-8717-b0c1014422d0.json
+b0cc3cba-df54-42d8-80f0-5d9be95560ef,Ban Ko Kieng (E),2nd,single,automatic,True,107,-11,-25,83,80,132,,sketch,1952-1954,public,annotations/b0cc3cba-df54-42d8-80f0-5d9be95560ef.json
+b12f0296-9d70-4ec2-83fd-90fb57fba38a,Krau Chmar (E),2nd,double,automatic,True,87,35,33,47,25,,,"survey, updated",,public,annotations/b12f0296-9d70-4ec2-83fd-90fb57fba38a.json
+b16b2c17-4d4d-458f-995c-ecd09d8589ba,Borikhane (W),1st,double,automatic,True,109,-26,56,46,37,124,,survey,,public,annotations/b16b2c17-4d4d-458f-995c-ecd09d8589ba.json
+b2ced5b1-57e4-4406-93ff-9f2d44d25f9f,Mimot (W),2nd,double,automatic,False,,,,54,24,206,True,"survey, updated",,public,annotations/b2ced5b1-57e4-4406-93ff-9f2d44d25f9f.json
+b32de2dc-e2ec-4ca4-8769-24c111fb8b9c,Phnom Leach (E),2nd,single,automatic,False,,,,39,17,2786,False,sketch,1945-1950,public,annotations/b32de2dc-e2ec-4ca4-8769-24c111fb8b9c.json
+b3a2b6cf-fc44-4722-98a1-904cae863c8b,Tourane (W),1st,double,with operator input,True,106,45,-69,72,47,210,,survey,,public,annotations/b3a2b6cf-fc44-4722-98a1-904cae863c8b.json
+b3b427b3-26d3-4646-9159-f6d09f6a54b1,Mu Gia (W),2nd,single,automatic,True,151,141,27,87,87,,,sketch,1952-1954,public,annotations/b3b427b3-26d3-4646-9159-f6d09f6a54b1.json
+b3d24e3f-eeb0-47dc-9d81-3456c27794ba,Cua Rao E (E),2nd,double,automatic,True,86,9,62,64,48,,,survey,,public,annotations/b3d24e3f-eeb0-47dc-9d81-3456c27794ba.json
+b4943ce2-14f7-40f4-a375-f9f0f5b4da5a,Dong-Van (W),2nd,double,automatic,True,126,-167,51,47,28,252,,survey,,public,annotations/b4943ce2-14f7-40f4-a375-f9f0f5b4da5a.json
+b4c0df32-632c-48d6-ba19-42e4f49aa409,Pho Bình Gia (W),2nd,double,automatic,True,134,73,-16,40,36,,,survey,,public,annotations/b4c0df32-632c-48d6-ba19-42e4f49aa409.json
+b5bdbead-dd62-4a7c-b935-9e237211fcc6,Hué (E),2nd,single,automatic,True,79,45,7,47,42,111,,survey,,public,annotations/b5bdbead-dd62-4a7c-b935-9e237211fcc6.json
+b5f07444-4a4f-44ae-8c95-edd6e5cef875,Poulo - Canton (E),1st,double,automatic,True,259,-35,337,5,3,,,none read,,public,annotations/b5f07444-4a4f-44ae-8c95-edd6e5cef875.json
+b62cdf14-d597-45e7-93fd-6363b1e0edcd,Svay-Rieng (E),2nd,double,with operator input,True,55,-21,-32,57,37,133,,"survey, updated",,draft,annotations/b62cdf14-d597-45e7-93fd-6363b1e0edcd.json
+b6db55fe-1f0d-444e-b06f-ebb883e56286,Hà Giang (E),2nd,double,automatic,True,120,40,63,69,61,,,survey,,public,annotations/b6db55fe-1f0d-444e-b06f-ebb883e56286.json
+b7195d8d-37e0-43ed-bbf0-bbae860080d5,Prek Preas (W),2nd,single,automatic,False,,,,42,12,180,True,"survey, updated",,public,annotations/b7195d8d-37e0-43ed-bbf0-bbae860080d5.json
+b80a4119-2480-4aa6-937b-96b2f33894f2,Muong- Phine (W),1st,double,automatic,True,83,8,-12,59,40,113,,none read,,public,annotations/b80a4119-2480-4aa6-937b-96b2f33894f2.json
+b88f996a-4c14-4a61-b753-71a8b1a341b6,Muong Het (E),2nd,single,automatic,True,171,69,90,55,35,322,,survey,,public,annotations/b88f996a-4c14-4a61-b753-71a8b1a341b6.json
+b90ff4e3-f256-43f0-9316-52163827f955,Luân Châu (E),2nd,single,automatic,True,59,-31,53,67,51,312,,sketch,1952-1954,public,annotations/b90ff4e3-f256-43f0-9316-52163827f955.json
+b99455b8-0b70-4dee-9457-071f7cf6e73d,Lao-Bao (E),2nd,double,automatic,True,109,55,-4,85,84,,,survey,,public,annotations/b99455b8-0b70-4dee-9457-071f7cf6e73d.json
+b9c9f624-e0a3-4e3a-8324-2e7437fcb16d,Lao -Bao (W),1st,double,automatic,True,78,-20,-31,51,44,256,,survey,,public,annotations/b9c9f624-e0a3-4e3a-8324-2e7437fcb16d.json
+ba3f38a6-78ed-49d6-a656-8390961cab3b,Qui Nhon (E),2nd,single,automatic,True,134,65,-85,82,73,,,"survey, updated",,public,annotations/ba3f38a6-78ed-49d6-a656-8390961cab3b.json
+ba67ffe5-1eb4-45fa-b7df-bea82197d78a,Hanoi (W),2nd,single,automatic,True,53,13,14,62,46,,,survey,,public,annotations/ba67ffe5-1eb4-45fa-b7df-bea82197d78a.json
+bb1a2d57-a049-4bd8-9cc4-f5f04f0872db,Phong - Thô (E),1st,double,automatic,False,,,,37,15,512,False,none read,,public,annotations/bb1a2d57-a049-4bd8-9cc4-f5f04f0872db.json
+bb385758-17f8-41bf-b5a9-1ca706a1966b,Ban-Poung (E),2nd,single,automatic,True,81,562,818,24,19,2033,,sketch,1952-1954,public,annotations/bb385758-17f8-41bf-b5a9-1ca706a1966b.json
+bb9979fb-e30f-4a61-a90f-ca1e727bd461,Keng Kabao,2nd,double,automatic,True,138,645,441,53,27,323,,survey,,draft,annotations/bb9979fb-e30f-4a61-a90f-ca1e727bd461.json
+bc6ee7e5-ae13-4d4d-b370-21a01fd4fa49,Muong - Het (E),1st,double,automatic,True,174,-95,92,71,68,145,,none read,,public,annotations/bc6ee7e5-ae13-4d4d-b370-21a01fd4fa49.json
+bc9767f2-e270-4b33-8a6b-af39a68f3372,Phu My (E),1st,double,automatic,True,93,84,-22,55,50,107,,none read,,public,annotations/bc9767f2-e270-4b33-8a6b-af39a68f3372.json
+bcb3c495-d935-4ba7-b505-7ba8fbdd2fd4,Poste Deshayes (E),2nd,single,automatic,True,4861,-4686,10,67,61,2525,,mosaic,1945-1950,public,annotations/bcb3c495-d935-4ba7-b505-7ba8fbdd2fd4.json
+bccf5524-8214-4088-8453-2395a08927a4,Thât Khê (E),2nd,double,automatic,True,124,-8,-10,60,46,85,,"survey, updated",,public,annotations/bccf5524-8214-4088-8453-2395a08927a4.json
+bce71023-a522-4b30-91ea-d01602e1c50d,Dak Sut (E),2nd,single,automatic,True,123,101,-69,85,84,,,sketch,both,public,annotations/bce71023-a522-4b30-91ea-d01602e1c50d.json
+bcf2da50-f093-41aa-b1bf-a3c9e53d8b4e,Muong Khoua (W),2nd,single,automatic,True,137,-74,-47,82,80,1408,,sketch,1952-1954,public,annotations/bcf2da50-f093-41aa-b1bf-a3c9e53d8b4e.json
+bd2fc4d2-b2a9-4a45-9d81-28ae7b98488f,Oudong (E),1st,double,automatic,False,,,,40,15,65,True,none read,,public,annotations/bd2fc4d2-b2a9-4a45-9d81-28ae7b98488f.json
+bd52c73f-56ac-4115-a562-cbe7ec3544be,Muong Son (E),2nd,single,automatic,True,67,-43,32,86,76,57,,sketch,1952-1954,public,annotations/bd52c73f-56ac-4115-a562-cbe7ec3544be.json
+bd61f95b-c548-4391-98fb-beb4147a84d1,Tu - Lê (W),1st,double,automatic,True,120,1,67,79,72,280,,survey,,public,annotations/bd61f95b-c548-4391-98fb-beb4147a84d1.json
+be1b968e-262c-412b-93c7-098c4f8d0555,Hué (W),2nd,single,automatic,True,57,247,401,67,57,,,survey,,public,annotations/be1b968e-262c-412b-93c7-098c4f8d0555.json
+bee1af1a-b48f-4db1-9243-59772c86f86e,Moung (E),2nd,single,automatic,True,126,691,-625,40,28,,,"survey, updated",,public,annotations/bee1af1a-b48f-4db1-9243-59772c86f86e.json
+bf56551b-49da-426e-8785-5cccf9a3c4e2,Paksé,2nd,single,automatic,True,143,104,-85,50,32,,,"survey, updated",,draft,annotations/bf56551b-49da-426e-8785-5cccf9a3c4e2.json
+bf9b52c4-b626-4171-87c0-c1e538fdccbe,Sisophon (E),2nd,single,automatic,True,61,-590,-602,48,30,89,,"survey, updated",,public,annotations/bf9b52c4-b626-4171-87c0-c1e538fdccbe.json
+c18b8494-09c5-43e6-bd9b-18f40696b32e,Muong Soui (E),2nd,double,automatic,True,313,-101,-131,50,37,429,,survey,,public,annotations/c18b8494-09c5-43e6-bd9b-18f40696b32e.json
+c19c68a6-5ce8-4b74-86ec-9272f0c98a21,Phan Rang (E),2nd,single,automatic,False,,,,22,9,,,survey,,public,annotations/c19c68a6-5ce8-4b74-86ec-9272f0c98a21.json
+c2291893-4d17-4370-a25e-075016f4db68,Cheo - Reo (W),1st,double,automatic,True,323,-102,-51,43,23,115,,survey,,public,annotations/c2291893-4d17-4370-a25e-075016f4db68.json
+c2e4834c-c81d-4666-a264-42587589851a,Paksane (E),2nd,single,automatic,True,409,-59,365,10,5,84,,sketch,1952-1954,public,annotations/c2e4834c-c81d-4666-a264-42587589851a.json
+c2e76617-25b2-46c9-ad2c-6944de3bfee9,Djiring (W),2nd,single,automatic,True,133,287,-496,59,43,143,,"survey, updated",,public,annotations/c2e76617-25b2-46c9-ad2c-6944de3bfee9.json
+c450a73b-a98a-45c5-9a32-e24f12bb4b7c,Huong Khé (E),1st,double,automatic,True,43,-161,-52,57,43,81,,survey,,public,annotations/c450a73b-a98a-45c5-9a32-e24f12bb4b7c.json
+c46c6f64-8a24-4d88-a68c-ca8cb3ec2009,Haute Sé Kong (E),2nd,single,automatic,True,996,-874,192,73,65,3636,,mosaic,1945-1950,public,annotations/c46c6f64-8a24-4d88-a68c-ca8cb3ec2009.json
+c4963daf-5b8a-4448-a1d2-8fbebfafcbed,Luân Châu,2nd,single,with operator input,False,,,,33,6,248,False,survey,,public,annotations/c4963daf-5b8a-4448-a1d2-8fbebfafcbed.json
+c4a278c5-dc5d-4375-879b-2a7bc95f68ad,Phnom Penh (E),2nd,double,automatic,False,,,,48,23,181,True,"survey, updated",,public,annotations/c4a278c5-dc5d-4375-879b-2a7bc95f68ad.json
+c4a6bf0a-278d-4125-9e2e-6e7a155b7e9e,Cam Pha ouest (W),2nd,double,automatic,True,106,-13,-93,54,47,154,,survey,,public,annotations/c4a6bf0a-278d-4125-9e2e-6e7a155b7e9e.json
+c5a6776f-79d6-47a2-81d6-fc5897f2bd8e,Bô - Kham,1st,double,automatic,False,,,,61,27,850,False,photo,,public,annotations/c5a6776f-79d6-47a2-81d6-fc5897f2bd8e.json
+c5fe64ef-62fb-4e30-a525-166259681009,Muong - May (E),1st,double,automatic,True,180,5,-15,49,43,,,none read,,public,annotations/c5fe64ef-62fb-4e30-a525-166259681009.json
+c612a2a9-691c-4ba1-9520-0f38d3bfaf57,Tu - Lê (E),1st,double,automatic,True,66,10,66,68,59,82,,none read,,public,annotations/c612a2a9-691c-4ba1-9520-0f38d3bfaf57.json
+c657b26a-a144-492f-8c91-4b573e8955c9,Phan - Rang (W),1st,double,automatic,True,163,-2,-108,78,71,,,survey,,public,annotations/c657b26a-a144-492f-8c91-4b573e8955c9.json
+c6e8df0d-5d66-4675-a9a0-c89c00ea87b2,Thanh-Ba (W),2nd,double,automatic,True,80,-8,53,84,81,,,survey,,public,annotations/c6e8df0d-5d66-4675-a9a0-c89c00ea87b2.json
+c76fbae8-c53c-4bd8-ba2f-b19d6700a782,Sisophon (W),2nd,double,automatic,False,,,,29,3,,,survey,,draft,annotations/c76fbae8-c53c-4bd8-ba2f-b19d6700a782.json
+c7b7949d-de54-4341-8616-a256dddd5771,Khang Khai (E),2nd,single,automatic,True,114,-34,-78,89,88,170,,sketch,1952-1954,public,annotations/c7b7949d-de54-4341-8616-a256dddd5771.json
+c8137f51-b9be-41d9-9e46-bdf79c278cb2,Lao - Kay (W),1st,double,automatic,True,110,-31,104,70,58,,,survey,,public,annotations/c8137f51-b9be-41d9-9e46-bdf79c278cb2.json
+c8846603-1059-4d7f-be78-75708191e447,Tô Bông,2nd,single,automatic,True,140,-72,-45,48,36,227,,"survey, updated",,public,annotations/c8846603-1059-4d7f-be78-75708191e447.json
+c8af856b-9d1f-4c2c-8054-b638fd28126d,Lao - Kay (E),1st,double,automatic,True,96,14,81,74,60,101,,none read,,public,annotations/c8af856b-9d1f-4c2c-8054-b638fd28126d.json
+c8d3e7fa-77a8-4f2c-ac41-0ceea7ba6cb3,Thât- Khê (W),1st,double,automatic,True,70,43,37,60,37,153,,survey,,public,annotations/c8d3e7fa-77a8-4f2c-ac41-0ceea7ba6cb3.json
+c8f3ed4d-ff3d-4096-833e-656e6473a3ec,Phat -Diêm (W),1st,double,automatic,True,39,25,8,27,20,,,survey,,public,annotations/c8f3ed4d-ff3d-4096-833e-656e6473a3ec.json
+c92d6c6c-3998-490a-b0aa-6a7ff036d3d7,Pa -Kha (E),1st,double,automatic,False,,,,35,16,245,False,none read,,public,annotations/c92d6c6c-3998-490a-b0aa-6a7ff036d3d7.json
+cba8286c-239d-44cb-85f7-a2cbc24abb61,Muong Phalane (W),2nd,double,automatic,True,175,34,15,44,28,,,survey,,public,annotations/cba8286c-239d-44cb-85f7-a2cbc24abb61.json
+cbc3475a-6518-49a6-a930-867fdacc6ca0,Bong Son (E),2nd,single,automatic,True,136,45,-110,32,28,182,,"survey, updated",,public,annotations/cbc3475a-6518-49a6-a930-867fdacc6ca0.json
+cbe53ed1-58c4-4123-9670-8a11dde97fc6,Yên-Bay (E),1st,double,automatic,True,149,-17,20,55,36,72,,none read,,public,annotations/cbe53ed1-58c4-4123-9670-8a11dde97fc6.json
+cc43ed9f-86e1-4b7d-a48f-4c10f4259d81,Thanh-Hoa (E),1st,double,automatic,True,58,-17,35,64,38,127,,none read,,public,annotations/cc43ed9f-86e1-4b7d-a48f-4c10f4259d81.json
+cca5f602-655c-4528-a48c-8fd4b81b58ba,Cam - Link (E),1st,double,automatic,True,158,40,-135,78,74,168,,none read,,public,annotations/cca5f602-655c-4528-a48c-8fd4b81b58ba.json
+cd6025f9-4e9b-46ab-8554-94053bcb6e97,Haute-Sé Kong (W),2nd,single,automatic,True,1249,-955,508,79,74,782,,mosaic,1945-1950,public,annotations/cd6025f9-4e9b-46ab-8554-94053bcb6e97.json
+cd980a1a-5eba-4e85-b7c7-343a38e6ea5b,Ban Khana (W),2nd,single,automatic,True,139,-2,135,90,88,132,,sketch,1952-1954,draft,annotations/cd980a1a-5eba-4e85-b7c7-343a38e6ea5b.json
+cdd7b58e-a6b5-421e-be3e-f8e3a2ad4916,Trapeang Kraleng (E),2nd,single,automatic,True,113,-37,-57,52,38,135,,sketch,1945-1950,public,annotations/cdd7b58e-a6b5-421e-be3e-f8e3a2ad4916.json
+ce907fa2-17df-4fe0-974f-7cc5bb4797cb,Saigon -Thu-Duc (W),1st,double,automatic,True,120,-67,-68,74,71,145,,survey,,public,annotations/ce907fa2-17df-4fe0-974f-7cc5bb4797cb.json
+cf029676-c4d9-4552-ba71-720c530b702b,Hon Quan (E),1st,double,automatic,False,,,,30,9,840,False,none read,,public,annotations/cf029676-c4d9-4552-ba71-720c530b702b.json
+cf74a1ab-79c2-4c98-9007-20225ffa35f9,Pak Hin Boun (E),2nd,single,automatic,True,66,-14,20,70,60,129,,sketch,1952-1954,public,annotations/cf74a1ab-79c2-4c98-9007-20225ffa35f9.json
+d073eebe-bf59-469c-936f-0159b61ae3ba,Saravane (E),1st,double,automatic,True,78,53,29,58,53,,,none read,,public,annotations/d073eebe-bf59-469c-936f-0159b61ae3ba.json
+d09fc5ba-d87e-4504-bb1d-e16c133cf4f7,Bac-Ninh (E),2nd,double,automatic,True,79,15,54,66,52,,,survey,,public,annotations/d09fc5ba-d87e-4504-bb1d-e16c133cf4f7.json
+d13824cc-ee41-49e8-bb2c-df77dcb32465,Van Trinh,1st,double,automatic,True,30,-9,-2,10,8,83,,none read,,public,annotations/d13824cc-ee41-49e8-bb2c-df77dcb32465.json
+d1704060-65df-4738-ad09-d4b95fa0ae84,Vientiane Ban Keun,1st,odd,with operator input,False,,,,72,22,146,True,"survey, updated",,public,annotations/d1704060-65df-4738-ad09-d4b95fa0ae84.json
+d1db5882-a158-43d8-8ae8-420b57f13919,Blao (W),2nd,single,automatic,True,234,101,-164,69,62,311,,sketch,1945-1950,public,annotations/d1db5882-a158-43d8-8ae8-420b57f13919.json
+d381f1c3-5d92-4b25-8e36-0106480d525e,Tourane (W),2nd,single,automatic,True,79,-24,-62,80,66,127,,"survey, updated",,public,annotations/d381f1c3-5d92-4b25-8e36-0106480d525e.json
+d3f0348b-4a89-44db-8dea-07ffa755134f,Ban Soukhouma,2nd,single,automatic,False,,,,28,9,,,"survey, updated",,draft,annotations/d3f0348b-4a89-44db-8dea-07ffa755134f.json
+d454fe24-da36-4cd9-be43-2c22925f3d17,Poulo - Canton (W),1st,double,automatic,True,64,57,-22,29,16,112,,none read,,public,annotations/d454fe24-da36-4cd9-be43-2c22925f3d17.json
+d4d4bb88-f2ac-42c8-856a-c048c781b1b6,Phnom Leach (W),2nd,single,automatic,False,,,,52,23,374,False,sketch,1945-1950,public,annotations/d4d4bb88-f2ac-42c8-856a-c048c781b1b6.json
+d5048941-9e76-4054-9b8a-7dac86e679db,Khong (W),1st,double,automatic,True,225,84,-100,42,21,144,,survey,,public,annotations/d5048941-9e76-4054-9b8a-7dac86e679db.json
+d5139795-2c78-4159-a376-0ef11f1c0f46,Trapéang Chong (E),2nd,single,with operator input,False,,,,40,14,672,True,"survey, updated",,public,annotations/d5139795-2c78-4159-a376-0ef11f1c0f46.json
+d51c7031-b35a-4f11-8085-66bbcb4aed54,Pho Bình Gia (W),1st,double,automatic,True,137,-8,84,54,31,,,survey,,public,annotations/d51c7031-b35a-4f11-8085-66bbcb4aed54.json
+d53fd730-3d18-413d-b711-c1a21bb74e32,Chamnop (E),2nd,single,automatic,True,545,-306,-365,52,38,852,,sketch,1945-1950,public,annotations/d53fd730-3d18-413d-b711-c1a21bb74e32.json
+d5482d05-911f-46dd-b02d-c0f85dae5abd,Ban Tur (W),2nd,single,automatic,True,278,-274,25,59,43,,,sketch,both,public,annotations/d5482d05-911f-46dd-b02d-c0f85dae5abd.json
+d56304d8-2f43-4943-8827-2bef96277ff3,Ban - Tur (E),1st,double,automatic,True,163,-77,-53,61,51,148,,none read,,public,annotations/d56304d8-2f43-4943-8827-2bef96277ff3.json
+d60287ef-6904-49ab-8ec6-e24a648d25cb,Pak-Hin-Boun (E),1st,double,automatic,True,246,285,-861,35,22,738,,none read,,public,annotations/d60287ef-6904-49ab-8ec6-e24a648d25cb.json
+d6a87608-2a5a-4fe5-a6b2-f67ecfc66bf9,Russey Chrum (W),2nd,single,automatic,True,576,-647,51,62,58,4733,,sketch,1945-1950,public,annotations/d6a87608-2a5a-4fe5-a6b2-f67ecfc66bf9.json
+d7561735-d521-4aa7-ba74-de5b3e992789,Bac-Kan (E),2nd,double,automatic,True,70,57,20,59,45,220,,survey,,public,annotations/d7561735-d521-4aa7-ba74-de5b3e992789.json
+d7a35019-ec33-4418-8733-334ee1e4d313,Ninh Binh (E),2nd,single,automatic,True,53,2,1,25,13,164,,survey,,public,annotations/d7a35019-ec33-4418-8733-334ee1e4d313.json
+d7e6d96e-d46a-4f93-b2f7-7dfdd949e67d,Phu - Nho-Quan (W),1st,double,automatic,True,77,-26,60,37,30,140,,survey,,public,annotations/d7e6d96e-d46a-4f93-b2f7-7dfdd949e67d.json
+d86e53a5-038b-4586-ba36-457d236f221a,Cap St. Jacques (W),1st,double,automatic,True,81,-52,-66,80,76,130,,survey,,public,annotations/d86e53a5-038b-4586-ba36-457d236f221a.json
+d8d61cd1-216a-4d0c-a3d2-7461eca8741e,Nam Dinh (E),2nd,single,automatic,True,47,22,32,83,82,,,survey,,public,annotations/d8d61cd1-216a-4d0c-a3d2-7461eca8741e.json
+d968da88-9c90-46bb-8376-b410f1bfc9fd,Cheo Reo (W),2nd,single,automatic,True,253,46,-168,59,39,92,,sketch,1945-1950,public,annotations/d968da88-9c90-46bb-8376-b410f1bfc9fd.json
+da274467-2985-43b4-a0ae-dc6f2b64ef4a,Qui Nhon (W),2nd,single,automatic,True,226,-61,-187,85,81,,,mosaic,both,public,annotations/da274467-2985-43b4-a0ae-dc6f2b64ef4a.json
+db0171f6-564e-4d7c-94a6-cde0f8b4198f,Ban-Calan (E),2nd,double,automatic,True,188,20,40,31,18,,,survey,,public,annotations/db0171f6-564e-4d7c-94a6-cde0f8b4198f.json
+db37ae35-e0ed-4dab-8449-070e79955de7,Phnom - Penh (E),1st,double,automatic,True,132,-37,-76,36,19,507,,none read,,public,annotations/db37ae35-e0ed-4dab-8449-070e79955de7.json
+dc9a16f6-91da-4b95-91c6-1357d4a4bca9,Bong - Son (E),1st,double,automatic,True,211,147,-60,23,18,,,none read,,public,annotations/dc9a16f6-91da-4b95-91c6-1357d4a4bca9.json
+dcc604ec-7a19-4b8f-b850-88e2dd360c6b,Borikhane (W),2nd,single,automatic,True,107,35,-190,79,73,1104,,sketch,1952-1954,public,annotations/dcc604ec-7a19-4b8f-b850-88e2dd360c6b.json
+dcfb2452-b976-4092-bddb-8c9e04300db3,Tu Lê (E),2nd,double,automatic,True,86,71,60,83,81,,,survey,,public,annotations/dcfb2452-b976-4092-bddb-8c9e04300db3.json
+dd3e54c5-a7af-46fe-8e51-9bd79be31b98,Phsar Oudong (E),2nd,double,with operator input,False,,,,38,17,217,True,"survey, updated",,public,annotations/dd3e54c5-a7af-46fe-8e51-9bd79be31b98.json
+dd424aed-fd34-4882-a2b7-6953ec6d82d9,Ban-Calan (W),2nd,double,with operator input,True,199,-51,158,19,13,306,,survey,,public,annotations/dd424aed-fd34-4882-a2b7-6953ec6d82d9.json
+dd513b9b-d4de-439e-9a49-694827a647f6,Bao-Lac (W),2nd,double,automatic,True,128,76,7,61,44,,,survey,,public,annotations/dd513b9b-d4de-439e-9a49-694827a647f6.json
+de1e5390-1eaf-4ebf-b247-ab7d290ab54d,Hon -Vat,1st,double,automatic,False,,,,1,0,,,none read,,public,annotations/de1e5390-1eaf-4ebf-b247-ab7d290ab54d.json
+dea7e283-8eff-4c6a-b9f2-9f23b1373be6,Dalat (W),1st,double,automatic,True,123,60,-98,73,56,,,survey,,public,annotations/dea7e283-8eff-4c6a-b9f2-9f23b1373be6.json
+df533792-d419-4d30-bb4a-3db7f2778992,Kon Plong (W),2nd,single,automatic,True,309,239,117,75,74,158,,"survey, updated",,public,annotations/df533792-d419-4d30-bb4a-3db7f2778992.json
+dfc05a73-6f27-4b97-91c7-72c7d543d9af,Battambang (W),1st,double,automatic,True,123,112,422,52,35,247,,survey,,public,annotations/dfc05a73-6f27-4b97-91c7-72c7d543d9af.json
+dfe53d27-d8d1-4410-b107-941e5fa19061,Hai Phong (W),2nd,single,automatic,True,144,103,56,61,52,262,,survey,,public,annotations/dfe53d27-d8d1-4410-b107-941e5fa19061.json
+e0555f42-2f14-4075-b0d5-b0e68ce81a1e,Saigon (E),2nd,double,automatic,True,144,-78,-77,64,50,56,,"survey, updated",,public,annotations/e0555f42-2f14-4075-b0d5-b0e68ce81a1e.json
+e0aee830-25aa-4530-bf11-a8b8528f9b02,Kompong Trabeck (W),2nd,single,automatic,True,100,-106,-48,53,40,59,,sketch,1945-1950,public,annotations/e0aee830-25aa-4530-bf11-a8b8528f9b02.json
+e13bcdfc-b852-4349-8119-f988ff6e44ec,Phnom Deck (E),2nd,double,automatic,False,,,,36,6,75,True,survey,,public,annotations/e13bcdfc-b852-4349-8119-f988ff6e44ec.json
+e178b85b-4722-461c-b006-7a11b541dc58,Ba -Xa (E),1st,double,automatic,True,77,58,110,13,11,,,none read,,public,annotations/e178b85b-4722-461c-b006-7a11b541dc58.json
+e19c409d-e2bb-469e-8c6c-ed7c8d3fcf3f,Dô-Son (W),2nd,double,automatic,True,35,-9,-28,12,8,,,survey,,public,annotations/e19c409d-e2bb-469e-8c6c-ed7c8d3fcf3f.json
+e19e7743-f209-4947-a2d1-d40c3a11948d,Muong Song Khone (W),2nd,double,automatic,True,137,-37,68,56,35,,,survey,,public,annotations/e19e7743-f209-4947-a2d1-d40c3a11948d.json
+e2c531ea-7b66-49be-aac6-5de2b085baf6,Gia Ray (E),1st,double,automatic,True,122,-44,-85,57,54,158,,none read,,public,annotations/e2c531ea-7b66-49be-aac6-5de2b085baf6.json
+e31a3d7e-ae24-478b-bd53-8b166b9ef834,Ha- Giang (E),1st,double,automatic,True,110,29,56,75,72,193,,none read,,public,annotations/e31a3d7e-ae24-478b-bd53-8b166b9ef834.json
+e43f0089-a1bf-4fc1-a8db-1defaeb24e9a,Mimot (E),2nd,double,automatic,True,112,147,-812,50,29,,,"survey, updated",,public,annotations/e43f0089-a1bf-4fc1-a8db-1defaeb24e9a.json
+e4bde047-eb08-4db5-a7b2-c91464f63073,Attopeu (E),2nd,single,automatic,True,1185,-1074,-413,80,73,1044,,sketch,both,public,annotations/e4bde047-eb08-4db5-a7b2-c91464f63073.json
+e60aef9c-381a-4e1e-863f-a5a4704ba6cb,Borikhane (E),1st,double,automatic,True,116,-32,-30,33,29,1227,,survey,,public,annotations/e60aef9c-381a-4e1e-863f-a5a4704ba6cb.json
+e6ee3683-83a9-4497-b95e-7b38a0dc5c12,Muong Phine (W),2nd,double,automatic,True,88,28,9,57,44,,,survey,,public,annotations/e6ee3683-83a9-4497-b95e-7b38a0dc5c12.json
+e7c9b604-d451-484b-af6d-10cbc3a95f9c,Viêt Trì (W),2nd,single,automatic,True,85,-36,68,56,46,157,,survey,,public,annotations/e7c9b604-d451-484b-af6d-10cbc3a95f9c.json
+e7cc411f-63a5-46c8-81da-719ec613014b,Muong Ou Tay (E),2nd,double,automatic,True,92,25,-11,58,50,,,survey,,public,annotations/e7cc411f-63a5-46c8-81da-719ec613014b.json
+e7e21eb1-9ef8-4b7e-aa7b-990d84047f67,Can - Tho (W),1st,double,automatic,True,75,-628,-524,43,32,,,none read,,public,annotations/e7e21eb1-9ef8-4b7e-aa7b-990d84047f67.json
+e89efc64-76cd-4eff-84c3-d92b12819c60,Muong May (E),2nd,single,automatic,True,79,35,3,88,88,123,,sketch,1952-1954,public,annotations/e89efc64-76cd-4eff-84c3-d92b12819c60.json
+e8b02c15-5e15-4bc5-bf99-b5d4e2c008e2,Nha Trang (E),2nd,single,automatic,True,161,-38,-114,93,89,128,,"survey, updated",,public,annotations/e8b02c15-5e15-4bc5-bf99-b5d4e2c008e2.json
+ea1c8a7d-775c-49bc-9896-5040f07ac4c6,Paksane (W),2nd,single,with operator input,True,185,-102,4,50,47,127,,sketch,1952-1954,public,annotations/ea1c8a7d-775c-49bc-9896-5040f07ac4c6.json
+ea85aa42-f1b3-44e9-99ed-4dc5879d967f,Klong Klun,2nd,single,automatic,False,,,,28,8,,,sketch,1945-1950,draft,annotations/ea85aa42-f1b3-44e9-99ed-4dc5879d967f.json
+eaf942d9-470c-4adf-b12c-6597df607a16,Mahaxay (W),1st,double,automatic,True,78,573,517,44,32,278,,survey,,public,annotations/eaf942d9-470c-4adf-b12c-6597df607a16.json
+ec38e660-4e32-4a88-abc8-aaf4d591b34f,Khê Kiên (W),2nd,single,automatic,True,108,0,-55,91,90,,,sketch,1952-1954,public,annotations/ec38e660-4e32-4a88-abc8-aaf4d591b34f.json
+edb34855-cc39-4b9b-83cd-113f5aafb505,Vientiane Ban Keun (E),2nd,single,automatic,True,122,-28,-15,97,88,225,,sketch,1952-1954,public,annotations/edb34855-cc39-4b9b-83cd-113f5aafb505.json
+edd8be90-fa2d-422f-aa46-cbc1f6c657ac,Phan Thiet (E),2nd,single,automatic,True,173,57,-126,28,16,,,"survey, updated",,public,annotations/edd8be90-fa2d-422f-aa46-cbc1f6c657ac.json
+ef0c22d1-720b-4f0e-9f42-814b700131c3,Mahaxay (E),2nd,single,automatic,True,50,18,9,74,66,53,,sketch,1952-1954,public,annotations/ef0c22d1-720b-4f0e-9f42-814b700131c3.json
+ef26c8fc-32b2-49ab-b1ed-ddbf8e7378dc,Phong Thô (E),2nd,double,automatic,True,137,-16,71,29,21,463,,survey,,public,annotations/ef26c8fc-32b2-49ab-b1ed-ddbf8e7378dc.json
+efb843b4-2230-4f0f-924c-7be00abdb335,Quang Tri (E),1st,double,automatic,True,78,-165,344,61,45,,,none read,,public,annotations/efb843b4-2230-4f0f-924c-7be00abdb335.json
+efe53260-9710-4513-b4af-8485e9c64f72,Pak - Song (W),1st,double,automatic,True,158,44,-113,46,28,,,survey,,public,annotations/efe53260-9710-4513-b4af-8485e9c64f72.json
+efee6216-8b35-4068-9d60-3a822ce1c649,Ya Li (E),2nd,single,automatic,True,417,334,-87,89,87,552,,sketch,1945-1950,public,annotations/efee6216-8b35-4068-9d60-3a822ce1c649.json
+f00e68db-12b5-4005-85ab-055a8973e066,Kompong Som (W),2nd,single,automatic,True,1316,-87,-1275,59,45,1864,,sketch,1945-1950,draft,annotations/f00e68db-12b5-4005-85ab-055a8973e066.json
+f02210c2-f72d-46a9-9784-6b88c38ba536,Vinh (E),1st,double,automatic,True,53,-531,-386,50,29,136,,none read,,public,annotations/f02210c2-f72d-46a9-9784-6b88c38ba536.json
+f0c155b7-7fb0-46c9-8224-70260a45e494,Son Tây (E),2nd,single,automatic,True,77,24,44,81,78,74,,survey,,public,annotations/f0c155b7-7fb0-46c9-8224-70260a45e494.json
+f1730eb8-f52f-483d-a00c-dc1d9e29e648,Bong Son (W),2nd,single,automatic,True,109,0,23,72,65,178,,sketch,1945-1950,public,annotations/f1730eb8-f52f-483d-a00c-dc1d9e29e648.json
+f19d7c4c-c0f5-4974-999a-78a1769ab739,Ream (W),2nd,single,automatic,False,,,,26,6,1440,False,sketch,1945-1950,public,annotations/f19d7c4c-c0f5-4974-999a-78a1769ab739.json
+f3406ea3-521d-4bb9-a252-d2b2d18b2315,Van Gia (W),2nd,single,automatic,True,106,31,-60,81,76,95,,sketch,both,public,annotations/f3406ea3-521d-4bb9-a252-d2b2d18b2315.json
+f352f638-c8e5-4480-ba1b-2bf81043b1d5,Ha Tinh (W),2nd,single,automatic,True,53,27,-5,62,56,,,survey,,public,annotations/f352f638-c8e5-4480-ba1b-2bf81043b1d5.json
+f364df16-c729-43cd-ad9c-85703085a684,Battambang (E),1st,double,automatic,True,57,403,-753,35,25,128,,survey,,public,annotations/f364df16-c729-43cd-ad9c-85703085a684.json
+f38da67e-97fa-4049-9f0d-cac08ad81203,Són - La (W),1st,double,automatic,True,81,-6,23,28,24,161,,survey,,public,annotations/f38da67e-97fa-4049-9f0d-cac08ad81203.json
+f41b75cf-e555-47e4-bc7e-c0299db15622,Long - Xuyën (E),1st,double,automatic,True,78,-296,-244,62,45,128,,none read,,public,annotations/f41b75cf-e555-47e4-bc7e-c0299db15622.json
+f4201ba5-30de-46e8-8ae6-b109b9dc6f41,Kompong Thom (W),2nd,double,automatic,True,219,-448,220,57,36,,,"survey, updated",,public,annotations/f4201ba5-30de-46e8-8ae6-b109b9dc6f41.json
+f5f8e3ca-c814-4385-a0db-56fec17db2b0,Cheo Reo (E),2nd,single,automatic,True,179,-117,-151,54,38,189,,sketch,1945-1950,public,annotations/f5f8e3ca-c814-4385-a0db-56fec17db2b0.json
+f615ed7e-c125-4768-9820-9ec44dccddec,Ban Tur (E),2nd,single,automatic,True,133,-15,-54,64,47,207,,"survey, updated",,public,annotations/f615ed7e-c125-4768-9820-9ec44dccddec.json
+f69076ab-fb15-4497-a411-d60d6cbb6b05,Són-La (E),2nd,double,automatic,True,97,49,32,51,37,,,survey,,public,annotations/f69076ab-fb15-4497-a411-d60d6cbb6b05.json
+f6dad58d-cd7e-4ed5-9a2a-896cfd299d4e,Hai -Phong (W),1st,double,automatic,True,145,1,126,70,56,278,,survey,,public,annotations/f6dad58d-cd7e-4ed5-9a2a-896cfd299d4e.json
+f7100a99-105f-4327-bafc-0ba1e36b6ce2,Tchépone (E),1st,double,automatic,True,113,-434,611,35,28,363,,none read,,public,annotations/f7100a99-105f-4327-bafc-0ba1e36b6ce2.json
+f7aeeae2-162a-4f1f-96f7-ba6a62b82d44,Son Tây (W),2nd,single,automatic,True,96,-2,61,76,69,132,,survey,,public,annotations/f7aeeae2-162a-4f1f-96f7-ba6a62b82d44.json
+f819c248-7cf7-4fb8-9c70-eecce06b1e2e,Hanoi (E),2nd,single,automatic,True,70,37,5,73,64,,,survey,,public,annotations/f819c248-7cf7-4fb8-9c70-eecce06b1e2e.json
+f834ac44-b644-48e6-90fe-d20032e45e60,Kralanh (E),1st,double,with operator input,False,,,,28,8,220,True,none read,,public,annotations/f834ac44-b644-48e6-90fe-d20032e45e60.json
+f889bb60-3c3c-4b0e-b14b-69754e1afa15,An Khê (E),2nd,single,automatic,True,95,114,-28,66,59,84,,"survey, updated",,public,annotations/f889bb60-3c3c-4b0e-b14b-69754e1afa15.json
+f8c55f03-0aa0-47ef-8c68-badf98156649,Chong Kal (W),2nd,single,automatic,False,,,,29,10,,,sketch,1945-1950,public,annotations/f8c55f03-0aa0-47ef-8c68-badf98156649.json
+f9425582-3d97-4b2c-a2fe-8993b9c09f6a,Dong-Hoi (E),1st,double,automatic,False,,,,7,1,,,none read,,public,annotations/f9425582-3d97-4b2c-a2fe-8993b9c09f6a.json
+f96d1436-5762-4120-8c52-c41234dc3ddc,Chamnop (W),2nd,single,automatic,True,1237,-865,-663,72,66,1047,,sketch,1945-1950,public,annotations/f96d1436-5762-4120-8c52-c41234dc3ddc.json
+f982ae5a-f622-4919-8bba-5cbc25d384c9,Ma-Li-Po,1st,double,with operator input,True,99,98,10,24,16,841,,survey,,public,annotations/f982ae5a-f622-4919-8bba-5cbc25d384c9.json
+f9dd1cd4-018d-4b59-acfa-7d5536ceb55c,Ban Ko Kieng (W),2nd,single,automatic,True,146,118,28,95,94,222,,sketch,1952-1954,public,annotations/f9dd1cd4-018d-4b59-acfa-7d5536ceb55c.json
+f9fc556b-8311-4e0a-8f72-fd5801b13ef1,Quan-Ba (E),2nd,double,automatic,True,123,87,22,38,19,,,survey,,public,annotations/f9fc556b-8311-4e0a-8f72-fd5801b13ef1.json
+fa43ed0f-d887-4564-a23e-9550cd87d25b,Phong Thô (W),2nd,double,automatic,True,138,65,107,9,6,,,survey,,public,annotations/fa43ed0f-d887-4564-a23e-9550cd87d25b.json
+facf1520-9fbd-481c-914a-a7f55428972c,Borikhane (E),2nd,single,automatic,True,85,-67,63,89,88,143,,sketch,1952-1954,public,annotations/facf1520-9fbd-481c-914a-a7f55428972c.json
+fadb82f8-32f1-4c82-93d2-2cffac7a3168,Mon-Cay (W),2nd,double,automatic,True,77,-4,19,58,49,100,,survey,,public,annotations/fadb82f8-32f1-4c82-93d2-2cffac7a3168.json
+fb316eef-cc4c-4962-be72-998e45f7daa0,Hanoi (E),1st,double,automatic,True,39,-13,14,92,92,96,,none read,,public,annotations/fb316eef-cc4c-4962-be72-998e45f7daa0.json
+fb91658a-b6f7-4b7a-80d5-c8db7d66a811,Kompong - Chhnang (E),1st,double,automatic,True,58,564,40,46,33,,,none read,,public,annotations/fb91658a-b6f7-4b7a-80d5-c8db7d66a811.json
+fbb1f2cc-31e8-4d10-926a-d5de49d105ad,Quang Tri (E),2nd,single,automatic,True,73,28,-66,69,65,160,,survey,,public,annotations/fbb1f2cc-31e8-4d10-926a-d5de49d105ad.json
+fbe07d12-2977-48bd-a332-b40b159b7145,Xuyên- Moc (E),1st,double,automatic,True,184,909,-754,23,13,,,none read,,public,annotations/fbe07d12-2977-48bd-a332-b40b159b7145.json
+fbe9e63d-1b00-44b4-b88f-50f67a3c5871,Pa-Kha (W),2nd,double,automatic,True,115,59,10,43,28,136,,survey,,public,annotations/fbe9e63d-1b00-44b4-b88f-50f67a3c5871.json
+fcc45374-c84d-4901-89c8-bd7cc938791d,Djiring (E),2nd,single,automatic,True,135,-6,-123,64,45,201,,"survey, updated",,public,annotations/fcc45374-c84d-4901-89c8-bd7cc938791d.json
+fdbf4d00-3080-47b9-ad55-e7ab7f8cadc9,Siem Réap (E),2nd,single,with operator input,True,162,91,-110,51,32,,,"survey, updated",,public,annotations/fdbf4d00-3080-47b9-ad55-e7ab7f8cadc9.json
+fe09ee69-a37a-48ae-a5f0-aac6df3212c3,Xieng - Thouang (E),1st,double,with operator input,True,199,-359,-578,50,31,,,none read,,public,annotations/fe09ee69-a37a-48ae-a5f0-aac6df3212c3.json
+fe62430e-0ba8-42e0-950c-59bb75a83cb8,Vinh (W),1st,double,automatic,True,43,-149,-389,53,38,72,,survey,,public,annotations/fe62430e-0ba8-42e0-950c-59bb75a83cb8.json
+ff489df1-78c9-40cd-a0b9-bbb5ac956310,Lang Son (W),2nd,double,automatic,False,,,,40,18,205,True,"survey, updated",,public,annotations/ff489df1-78c9-40cd-a0b9-bbb5ac956310.json

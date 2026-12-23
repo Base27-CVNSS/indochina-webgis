@@ -1,0 +1,115 @@
+{
+ "about": "Looked at by Claude on 20 Dec 2026, one reader, after the results were known (docs/research/edge-styles.md). 16 odd sheets, and 6 the line count could not call.",
+ "sheets": {
+  "08d92d98-fbff-4e65-9e43-71d2613c8826": {
+   "type": "odd",
+   "name": "Phu - Gia",
+   "edition": "1st"
+  },
+  "17a0da3d-fd2f-4cb9-8ad1-e374d0081e17": {
+   "type": "odd",
+   "name": "Vang - Vieng (W)",
+   "edition": "1st"
+  },
+  "46410e03-6e71-4943-bdf7-da01063b9cd4": {
+   "type": "odd",
+   "name": "Ban Sot (E)",
+   "edition": "1st"
+  },
+  "a5e4cf58-266f-4f43-bcc3-a6e9b517fc53": {
+   "type": "odd",
+   "name": "Haut - Donnaï",
+   "edition": "1st"
+  },
+  "cca5f602-655c-4528-a48c-8fd4b81b58ba": {
+   "type": "odd",
+   "name": "Cam - Link (E)",
+   "edition": "1st"
+  },
+  "d1704060-65df-4738-ad09-d4b95fa0ae84": {
+   "type": "odd",
+   "name": "Vientiane Ban Keun",
+   "edition": "1st"
+  },
+  "1eda9df3-4ee3-4555-92a8-47c50b447fc3": {
+   "type": "odd",
+   "name": "Phnom Leach",
+   "edition": "2nd"
+  },
+  "3736d5e0-7447-44d8-949b-b5364366ce2c": {
+   "type": "odd",
+   "name": "Tourakom (W)",
+   "edition": "2nd"
+  },
+  "4d75074e-7c2e-4bd6-8014-4c3ee5a2f463": {
+   "type": "odd",
+   "name": "Pailin (W)",
+   "edition": "2nd"
+  },
+  "60b8180d-71de-4402-b994-d44b6e4a2c85": {
+   "type": "odd",
+   "name": "Poste du Lac",
+   "edition": "2nd"
+  },
+  "8de9e954-dc8d-468f-8dca-bae49e0ef081": {
+   "type": "odd",
+   "name": "Cam Ranh (E)",
+   "edition": "2nd"
+  },
+  "99adde4f-9d56-4a66-b186-6c8e81b63d39": {
+   "type": "odd",
+   "name": "Vinh (E)",
+   "edition": "2nd"
+  },
+  "a2115438-ffb3-4251-9bf7-5e71ff8a14bd": {
+   "type": "odd",
+   "name": "Ron (W)",
+   "edition": "2nd"
+  },
+  "a43b9aba-bbd2-4157-a2af-f6e1adaaa015": {
+   "type": "odd",
+   "name": "Vang Vieng (W)",
+   "edition": "2nd"
+  },
+  "c4963daf-5b8a-4448-a1d2-8fbebfafcbed": {
+   "type": "odd",
+   "name": "Luân Châu",
+   "edition": "2nd"
+  },
+  "e13bcdfc-b852-4349-8119-f988ff6e44ec": {
+   "type": "odd",
+   "name": "Phnom Deck (E)",
+   "edition": "2nd"
+  },
+  "3a6fb0d4-3f91-4977-acd7-7f9889c840fe": {
+   "type": "single",
+   "name": "Gia Ray (W)",
+   "edition": "2nd"
+  },
+  "5e1ca3a9-4e94-4ec4-976a-86c13ad12b27": {
+   "type": "single",
+   "name": "Kratié (E)",
+   "edition": "2nd"
+  },
+  "65366fa5-092a-4225-a576-69e83bf4c647": {
+   "type": "double",
+   "name": "Phu Diên Châu (E)",
+   "edition": "2nd"
+  },
+  "85967c9c-9bb7-4acb-9688-2eaf3d93216b": {
+   "type": "double",
+   "name": "Sam-Neua (E)",
+   "edition": "2nd"
+  },
+  "9326f1f0-2190-4068-9ded-772bb5a8c832": {
+   "type": "double",
+   "name": "Savannakhet",
+   "edition": "2nd"
+  },
+  "da274467-2985-43b4-a0ae-dc6f2b64ef4a": {
+   "type": "single",
+   "name": "Qui Nhon (W)",
+   "edition": "2nd"
+  }
+ }
+}

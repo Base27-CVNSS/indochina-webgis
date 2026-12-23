@@ -1,0 +1,55 @@
+{
+ "about": "Reference (2026-12-16-corpus-o) corners and frames put right by Tuệ's blind check of 21 Dec, after the full run's score (docs/research/reference-check-2026-12-21.md). On top of reference-corner-fixes.json. For scoring only: no module may read it.",
+ "sheets": {
+  "446bed8d-1934-4d8d-a13b-aa7849bab45a": {
+   "SW": {
+    "click": [
+     252,
+     6402.5
+    ],
+    "was": [
+     278.9967205560191,
+     6404.506694879745
+    ]
+   },
+   "NW": {
+    "click": [
+     243,
+     504.5
+    ],
+    "was": [
+     256.74802649373265,
+     503.24853066988186
+    ]
+   }
+  },
+  "a3bf28bc-65ae-47db-9902-56dcc49e0f3a": {
+   "NE": {
+    "click": [
+     4799,
+     628.5
+    ],
+    "was": [
+     4784.503320567609,
+     627.9944284606324
+    ]
+   }
+  },
+  "c657b26a-a144-492f-8c91-4b573e8955c9": {
+   "frame_km": {
+    "read": [
+     300.0,
+     337.5,
+     -654.5,
+     -600.0
+    ],
+    "was": [
+     300.0,
+     337.5,
+     -650.0,
+     -600.0
+    ]
+   }
+  }
+ }
+}

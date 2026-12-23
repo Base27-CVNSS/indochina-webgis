@@ -1,0 +1,834 @@
+[
+ {
+  "name": "Qui - Nhon",
+  "corner": "NW",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/97cfe43a-7e91-4e8f-ac45-3d8559286c5b.NW.jpg",
+  "i": 0,
+  "file": "c000.jpg"
+ },
+ {
+  "name": "Phan -Thiet (E)",
+  "corner": "NW",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/56264af3-3248-4382-83a4-62b753501e49.NW.jpg",
+  "i": 1,
+  "file": "c001.jpg"
+ },
+ {
+  "name": "Poulo-Gambir",
+  "corner": "NW",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/5b2d3c2f-3e04-4783-95f9-0fd0144415a1.NW.jpg",
+  "i": 2,
+  "file": "c002.jpg"
+ },
+ {
+  "name": "Cap Pak - Loung",
+  "corner": "NW",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/45d39f7a-750d-4f09-a002-b26fcad50eef.NW.jpg",
+  "i": 3,
+  "file": "c003.jpg"
+ },
+ {
+  "name": "Keng-Kabao",
+  "corner": "NE",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/7fe5e2ef-4fb6-41b9-be17-1cd97e53805c.NE.jpg",
+  "i": 4,
+  "file": "c004.jpg"
+ },
+ {
+  "name": "Ya Li",
+  "corner": "SW",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/03d09a78-2197-4762-ac79-f0c85962eba1.SW.jpg",
+  "i": 5,
+  "file": "c005.jpg"
+ },
+ {
+  "name": "Hon-Gio",
+  "corner": "NE",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/14d25f66-bc76-4f3d-8812-5c4df694deac.NE.jpg",
+  "i": 6,
+  "file": "c006.jpg"
+ },
+ {
+  "name": "Keng-Kabao",
+  "corner": "SW",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/7fe5e2ef-4fb6-41b9-be17-1cd97e53805c.SW.jpg",
+  "i": 7,
+  "file": "c007.jpg"
+ },
+ {
+  "name": "Ha-Lang",
+  "corner": "NW",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/74b3514d-0f39-4adf-b99d-45b293035646.NW.jpg",
+  "i": 8,
+  "file": "c008.jpg"
+ },
+ {
+  "name": "Cap Pak - Loung",
+  "corner": "SE",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/45d39f7a-750d-4f09-a002-b26fcad50eef.SE.jpg",
+  "i": 9,
+  "file": "c009.jpg"
+ },
+ {
+  "name": "Ban-Poung",
+  "corner": "SE",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/26ab0e48-cd8c-4ab7-ad30-dc91cae40670.SE.jpg",
+  "i": 10,
+  "file": "c010.jpg"
+ },
+ {
+  "name": "Tuy -Hoa",
+  "corner": "NW",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/365cd561-0a3f-47a3-ae11-58f311ccbdb2.NW.jpg",
+  "i": 11,
+  "file": "c011.jpg"
+ },
+ {
+  "name": "Thakhek",
+  "corner": "SW",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/0bde07b3-291c-4a51-9425-3610862a4b06.SW.jpg",
+  "i": 12,
+  "file": "c012.jpg"
+ },
+ {
+  "name": "Soukhouma",
+  "corner": "NW",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/495ef497-0785-409f-bdaf-f09e22ca89b1.NW.jpg",
+  "i": 13,
+  "file": "c013.jpg"
+ },
+ {
+  "name": "Bô - Kham",
+  "corner": "NE",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/c5a6776f-79d6-47a2-81d6-fc5897f2bd8e.NE.jpg",
+  "i": 14,
+  "file": "c014.jpg"
+ },
+ {
+  "name": "Ban-Poung",
+  "corner": "NW",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/26ab0e48-cd8c-4ab7-ad30-dc91cae40670.NW.jpg",
+  "i": 15,
+  "file": "c015.jpg"
+ },
+ {
+  "name": "Ya Li",
+  "corner": "SE",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/03d09a78-2197-4762-ac79-f0c85962eba1.SE.jpg",
+  "i": 16,
+  "file": "c016.jpg"
+ },
+ {
+  "name": "Tuy -Hoa",
+  "corner": "NE",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/365cd561-0a3f-47a3-ae11-58f311ccbdb2.NE.jpg",
+  "i": 17,
+  "file": "c017.jpg"
+ },
+ {
+  "name": "Thakhek",
+  "corner": "NW",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/0bde07b3-291c-4a51-9425-3610862a4b06.NW.jpg",
+  "i": 18,
+  "file": "c018.jpg"
+ },
+ {
+  "name": "Quang Ngai",
+  "corner": "SW",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/49717028-2032-437e-a57e-c2732d6855a1.SW.jpg",
+  "i": 19,
+  "file": "c019.jpg"
+ },
+ {
+  "name": "Ma-Li-Po",
+  "corner": "SW",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/f982ae5a-f622-4919-8bba-5cbc25d384c9.SW.jpg",
+  "i": 20,
+  "file": "c020.jpg"
+ },
+ {
+  "name": "Poulo-Gambir",
+  "corner": "SE",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/5b2d3c2f-3e04-4783-95f9-0fd0144415a1.SE.jpg",
+  "i": 21,
+  "file": "c021.jpg"
+ },
+ {
+  "name": "Dalat (E)",
+  "corner": "SE",
+  "kind": "filler",
+  "expect": [
+   300.0,
+   -600
+  ],
+  "src": "work/indochine-100k/km-cells-325/bottom/crops/1acdba18-814c-431e-be1d-2dd78b26529d.SE.jpg",
+  "i": 22,
+  "file": "c022.jpg"
+ },
+ {
+  "name": "Van Trinh",
+  "corner": "SE",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/d13824cc-ee41-49e8-bb2c-df77dcb32465.SE.jpg",
+  "i": 23,
+  "file": "c023.jpg"
+ },
+ {
+  "name": "Keng-Kabao",
+  "corner": "SE",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/7fe5e2ef-4fb6-41b9-be17-1cd97e53805c.SE.jpg",
+  "i": 24,
+  "file": "c024.jpg"
+ },
+ {
+  "name": "Poulo-Gambir",
+  "corner": "SW",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/5b2d3c2f-3e04-4783-95f9-0fd0144415a1.SW.jpg",
+  "i": 25,
+  "file": "c025.jpg"
+ },
+ {
+  "name": "Keng-Kabao",
+  "corner": "NW",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/7fe5e2ef-4fb6-41b9-be17-1cd97e53805c.NW.jpg",
+  "i": 26,
+  "file": "c026.jpg"
+ },
+ {
+  "name": "Cua - Sot",
+  "corner": "NE",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/0cd26d16-2a68-4706-bc25-cd37cff90409.NE.jpg",
+  "i": 27,
+  "file": "c027.jpg"
+ },
+ {
+  "name": "Hué (W)",
+  "corner": "SW",
+  "kind": "filler",
+  "expect": [
+   150.0,
+   -100
+  ],
+  "src": "work/indochine-100k/km-cells-325/bottom/crops/0b2a324d-9e75-439a-8554-2ece9c30ea0b.SW.jpg",
+  "i": 28,
+  "file": "c028.jpg"
+ },
+ {
+  "name": "Thakhek",
+  "corner": "SE",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/0bde07b3-291c-4a51-9425-3610862a4b06.SE.jpg",
+  "i": 29,
+  "file": "c029.jpg"
+ },
+ {
+  "name": "Paksé",
+  "corner": "NE",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/3a559e64-809b-4cad-a027-6142eca2270c.NE.jpg",
+  "i": 30,
+  "file": "c030.jpg"
+ },
+ {
+  "name": "Quang Ngai",
+  "corner": "NE",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/49717028-2032-437e-a57e-c2732d6855a1.NE.jpg",
+  "i": 31,
+  "file": "c031.jpg"
+ },
+ {
+  "name": "Qui - Nhon",
+  "corner": "SE",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/97cfe43a-7e91-4e8f-ac45-3d8559286c5b.SE.jpg",
+  "i": 32,
+  "file": "c032.jpg"
+ },
+ {
+  "name": "Soukhouma",
+  "corner": "SW",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/495ef497-0785-409f-bdaf-f09e22ca89b1.SW.jpg",
+  "i": 33,
+  "file": "c033.jpg"
+ },
+ {
+  "name": "Phu - Gia",
+  "corner": "NW",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/08d92d98-fbff-4e65-9e43-71d2613c8826.NW.jpg",
+  "i": 34,
+  "file": "c034.jpg"
+ },
+ {
+  "name": "Savannakhet",
+  "corner": "SW",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/75554cca-2864-463e-9a2e-5a436fa49af9.SW.jpg",
+  "i": 35,
+  "file": "c035.jpg"
+ },
+ {
+  "name": "Ha-Lang",
+  "corner": "SW",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/74b3514d-0f39-4adf-b99d-45b293035646.SW.jpg",
+  "i": 36,
+  "file": "c036.jpg"
+ },
+ {
+  "name": "Ya Li",
+  "corner": "NE",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/03d09a78-2197-4762-ac79-f0c85962eba1.NE.jpg",
+  "i": 37,
+  "file": "c037.jpg"
+ },
+ {
+  "name": "Soukhouma",
+  "corner": "SE",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/495ef497-0785-409f-bdaf-f09e22ca89b1.SE.jpg",
+  "i": 38,
+  "file": "c038.jpg"
+ },
+ {
+  "name": "Phan - Thiet (W)",
+  "corner": "SE",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/a04bb796-19e4-4130-a47f-411400f5e085.SE.jpg",
+  "i": 39,
+  "file": "c039.jpg"
+ },
+ {
+  "name": "Quang Ngai",
+  "corner": "SE",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/49717028-2032-437e-a57e-c2732d6855a1.SE.jpg",
+  "i": 40,
+  "file": "c040.jpg"
+ },
+ {
+  "name": "Vientiane Ban Keun",
+  "corner": "NW",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/d1704060-65df-4738-ad09-d4b95fa0ae84.NW.jpg",
+  "i": 41,
+  "file": "c041.jpg"
+ },
+ {
+  "name": "Ha-Lang",
+  "corner": "NE",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/74b3514d-0f39-4adf-b99d-45b293035646.NE.jpg",
+  "i": 42,
+  "file": "c042.jpg"
+ },
+ {
+  "name": "Phu - Gia",
+  "corner": "SE",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/08d92d98-fbff-4e65-9e43-71d2613c8826.SE.jpg",
+  "i": 43,
+  "file": "c043.jpg"
+ },
+ {
+  "name": "Soukhouma",
+  "corner": "NE",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/495ef497-0785-409f-bdaf-f09e22ca89b1.NE.jpg",
+  "i": 44,
+  "file": "c044.jpg"
+ },
+ {
+  "name": "Hon -Vat",
+  "corner": "NE",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/de1e5390-1eaf-4ebf-b247-ab7d290ab54d.NE.jpg",
+  "i": 45,
+  "file": "c045.jpg"
+ },
+ {
+  "name": "Ma-Li-Po",
+  "corner": "NE",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/f982ae5a-f622-4919-8bba-5cbc25d384c9.NE.jpg",
+  "i": 46,
+  "file": "c046.jpg"
+ },
+ {
+  "name": "Ban-Poung",
+  "corner": "NE",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/26ab0e48-cd8c-4ab7-ad30-dc91cae40670.NE.jpg",
+  "i": 47,
+  "file": "c047.jpg"
+ },
+ {
+  "name": "Poulo-Gambir",
+  "corner": "NE",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/5b2d3c2f-3e04-4783-95f9-0fd0144415a1.NE.jpg",
+  "i": 48,
+  "file": "c048.jpg"
+ },
+ {
+  "name": "Bô - Kham",
+  "corner": "NW",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/c5a6776f-79d6-47a2-81d6-fc5897f2bd8e.NW.jpg",
+  "i": 49,
+  "file": "c049.jpg"
+ },
+ {
+  "name": "Phan - Thiet (W)",
+  "corner": "NW",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/a04bb796-19e4-4130-a47f-411400f5e085.NW.jpg",
+  "i": 50,
+  "file": "c050.jpg"
+ },
+ {
+  "name": "Tuy -Hoa",
+  "corner": "SW",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/365cd561-0a3f-47a3-ae11-58f311ccbdb2.SW.jpg",
+  "i": 51,
+  "file": "c051.jpg"
+ },
+ {
+  "name": "Cap Pak - Loung",
+  "corner": "SW",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/45d39f7a-750d-4f09-a002-b26fcad50eef.SW.jpg",
+  "i": 52,
+  "file": "c052.jpg"
+ },
+ {
+  "name": "Lao - Kay (W)",
+  "corner": "NW",
+  "kind": "filler",
+  "expect": [
+   -225.0,
+   600
+  ],
+  "src": "work/indochine-100k/km-cells-325/crops/c8137f51-b9be-41d9-9e46-bdf79c278cb2.NW.jpg",
+  "i": 53,
+  "file": "c053.jpg"
+ },
+ {
+  "name": "Ma-Li-Po",
+  "corner": "SE",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/f982ae5a-f622-4919-8bba-5cbc25d384c9.SE.jpg",
+  "i": 54,
+  "file": "c054.jpg"
+ },
+ {
+  "name": "Qui - Nhon",
+  "corner": "SW",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/97cfe43a-7e91-4e8f-ac45-3d8559286c5b.SW.jpg",
+  "i": 55,
+  "file": "c055.jpg"
+ },
+ {
+  "name": "Savannakhet",
+  "corner": "NE",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/75554cca-2864-463e-9a2e-5a436fa49af9.NE.jpg",
+  "i": 56,
+  "file": "c056.jpg"
+ },
+ {
+  "name": "Bac - Ninh (W)",
+  "corner": "NW",
+  "kind": "filler",
+  "expect": [
+   0.0,
+   500
+  ],
+  "src": "work/indochine-100k/km-cells-325/crops/31831ade-c90c-4486-a6d0-eea57fc3515f.NW.jpg",
+  "i": 57,
+  "file": "c057.jpg"
+ },
+ {
+  "name": "Qui - Nhon",
+  "corner": "NE",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/97cfe43a-7e91-4e8f-ac45-3d8559286c5b.NE.jpg",
+  "i": 58,
+  "file": "c058.jpg"
+ },
+ {
+  "name": "Pha-Lane (W)",
+  "corner": "NW",
+  "kind": "filler",
+  "expect": [
+   -75.0,
+   0
+  ],
+  "src": "work/indochine-100k/km-cells-325/crops/13c46626-ec75-4dbc-a117-fbb9fa85565e.NW.jpg",
+  "i": 59,
+  "file": "c059.jpg"
+ },
+ {
+  "name": "Van Trinh",
+  "corner": "SW",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/d13824cc-ee41-49e8-bb2c-df77dcb32465.SW.jpg",
+  "i": 60,
+  "file": "c060.jpg"
+ },
+ {
+  "name": "Phan -Thiet (E)",
+  "corner": "SW",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/56264af3-3248-4382-83a4-62b753501e49.SW.jpg",
+  "i": 61,
+  "file": "c061.jpg"
+ },
+ {
+  "name": "Paksé",
+  "corner": "SW",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/3a559e64-809b-4cad-a027-6142eca2270c.SW.jpg",
+  "i": 62,
+  "file": "c062.jpg"
+ },
+ {
+  "name": "Phan -Thiet (E)",
+  "corner": "NE",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/56264af3-3248-4382-83a4-62b753501e49.NE.jpg",
+  "i": 63,
+  "file": "c063.jpg"
+ },
+ {
+  "name": "Phan -Thiet (E)",
+  "corner": "SE",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/56264af3-3248-4382-83a4-62b753501e49.SE.jpg",
+  "i": 64,
+  "file": "c064.jpg"
+ },
+ {
+  "name": "Ha-Lang",
+  "corner": "SE",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/74b3514d-0f39-4adf-b99d-45b293035646.SE.jpg",
+  "i": 65,
+  "file": "c065.jpg"
+ },
+ {
+  "name": "Ma-Li-Po",
+  "corner": "NW",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/f982ae5a-f622-4919-8bba-5cbc25d384c9.NW.jpg",
+  "i": 66,
+  "file": "c066.jpg"
+ },
+ {
+  "name": "Cua - Sot",
+  "corner": "SW",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/0cd26d16-2a68-4706-bc25-cd37cff90409.SW.jpg",
+  "i": 67,
+  "file": "c067.jpg"
+ },
+ {
+  "name": "Phu - Gia",
+  "corner": "SW",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/08d92d98-fbff-4e65-9e43-71d2613c8826.SW.jpg",
+  "i": 68,
+  "file": "c068.jpg"
+ },
+ {
+  "name": "Savannakhet",
+  "corner": "NW",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/75554cca-2864-463e-9a2e-5a436fa49af9.NW.jpg",
+  "i": 69,
+  "file": "c069.jpg"
+ },
+ {
+  "name": "Vientiane Ban Keun",
+  "corner": "SW",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/d1704060-65df-4738-ad09-d4b95fa0ae84.SW.jpg",
+  "i": 70,
+  "file": "c070.jpg"
+ },
+ {
+  "name": "Nha - Trang (W)",
+  "corner": "NW",
+  "kind": "filler",
+  "expect": [
+   300.0,
+   -500
+  ],
+  "src": "work/indochine-100k/km-cells-325/crops/a04a2c88-6847-4483-8694-752082101a2e.NW.jpg",
+  "i": 71,
+  "file": "c071.jpg"
+ },
+ {
+  "name": "Hon -Vat",
+  "corner": "SE",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/de1e5390-1eaf-4ebf-b247-ab7d290ab54d.SE.jpg",
+  "i": 72,
+  "file": "c072.jpg"
+ },
+ {
+  "name": "Phan - Thiet (W)",
+  "corner": "SW",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/a04bb796-19e4-4130-a47f-411400f5e085.SW.jpg",
+  "i": 73,
+  "file": "c073.jpg"
+ },
+ {
+  "name": "Hon-Gio",
+  "corner": "SE",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/14d25f66-bc76-4f3d-8812-5c4df694deac.SE.jpg",
+  "i": 74,
+  "file": "c074.jpg"
+ },
+ {
+  "name": "Phu - Gia",
+  "corner": "NE",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/08d92d98-fbff-4e65-9e43-71d2613c8826.NE.jpg",
+  "i": 75,
+  "file": "c075.jpg"
+ },
+ {
+  "name": "Paksé",
+  "corner": "SE",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/3a559e64-809b-4cad-a027-6142eca2270c.SE.jpg",
+  "i": 76,
+  "file": "c076.jpg"
+ },
+ {
+  "name": "Bô - Kham",
+  "corner": "SE",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/c5a6776f-79d6-47a2-81d6-fc5897f2bd8e.SE.jpg",
+  "i": 77,
+  "file": "c077.jpg"
+ },
+ {
+  "name": "Paksé",
+  "corner": "NW",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/3a559e64-809b-4cad-a027-6142eca2270c.NW.jpg",
+  "i": 78,
+  "file": "c078.jpg"
+ },
+ {
+  "name": "Cam- Ranh (W)",
+  "corner": "NW",
+  "kind": "filler",
+  "expect": [
+   300.0,
+   -550
+  ],
+  "src": "work/indochine-100k/km-cells-325/crops/0823467d-5f04-44d7-8e90-b0dd7d8f804a.NW.jpg",
+  "i": 79,
+  "file": "c079.jpg"
+ },
+ {
+  "name": "Ya Li",
+  "corner": "NW",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/03d09a78-2197-4762-ac79-f0c85962eba1.NW.jpg",
+  "i": 80,
+  "file": "c080.jpg"
+ },
+ {
+  "name": "Tuy -Hoa",
+  "corner": "SE",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/365cd561-0a3f-47a3-ae11-58f311ccbdb2.SE.jpg",
+  "i": 81,
+  "file": "c081.jpg"
+ },
+ {
+  "name": "Quang Ngai",
+  "corner": "NW",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/49717028-2032-437e-a57e-c2732d6855a1.NW.jpg",
+  "i": 82,
+  "file": "c082.jpg"
+ },
+ {
+  "name": "Phan - Thiet (W)",
+  "corner": "NE",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/a04bb796-19e4-4130-a47f-411400f5e085.NE.jpg",
+  "i": 83,
+  "file": "c083.jpg"
+ },
+ {
+  "name": "Cua - Sot",
+  "corner": "SE",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/0cd26d16-2a68-4706-bc25-cd37cff90409.SE.jpg",
+  "i": 84,
+  "file": "c084.jpg"
+ },
+ {
+  "name": "Van Trinh",
+  "corner": "NW",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/d13824cc-ee41-49e8-bb2c-df77dcb32465.NW.jpg",
+  "i": 85,
+  "file": "c085.jpg"
+ },
+ {
+  "name": "Thakhek",
+  "corner": "NE",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/0bde07b3-291c-4a51-9425-3610862a4b06.NE.jpg",
+  "i": 86,
+  "file": "c086.jpg"
+ },
+ {
+  "name": "Hon-Gio",
+  "corner": "NW",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/14d25f66-bc76-4f3d-8812-5c4df694deac.NW.jpg",
+  "i": 87,
+  "file": "c087.jpg"
+ },
+ {
+  "name": "Vientiane Ban Keun",
+  "corner": "NE",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/d1704060-65df-4738-ad09-d4b95fa0ae84.NE.jpg",
+  "i": 88,
+  "file": "c088.jpg"
+ },
+ {
+  "name": "Hon-Gio",
+  "corner": "SW",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/14d25f66-bc76-4f3d-8812-5c4df694deac.SW.jpg",
+  "i": 89,
+  "file": "c089.jpg"
+ },
+ {
+  "name": "Bô - Kham",
+  "corner": "SW",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/c5a6776f-79d6-47a2-81d6-fc5897f2bd8e.SW.jpg",
+  "i": 90,
+  "file": "c090.jpg"
+ },
+ {
+  "name": "Van Trinh",
+  "corner": "NE",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/d13824cc-ee41-49e8-bb2c-df77dcb32465.NE.jpg",
+  "i": 91,
+  "file": "c091.jpg"
+ },
+ {
+  "name": "Savannakhet",
+  "corner": "SE",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/75554cca-2864-463e-9a2e-5a436fa49af9.SE.jpg",
+  "i": 92,
+  "file": "c092.jpg"
+ },
+ {
+  "name": "Vientiane Ban Keun",
+  "corner": "SE",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/d1704060-65df-4738-ad09-d4b95fa0ae84.SE.jpg",
+  "i": 93,
+  "file": "c093.jpg"
+ },
+ {
+  "name": "Ban-Poung",
+  "corner": "SW",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/26ab0e48-cd8c-4ab7-ad30-dc91cae40670.SW.jpg",
+  "i": 94,
+  "file": "c094.jpg"
+ },
+ {
+  "name": "Hon -Vat",
+  "corner": "SW",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/de1e5390-1eaf-4ebf-b247-ab7d290ab54d.SW.jpg",
+  "i": 95,
+  "file": "c095.jpg"
+ },
+ {
+  "name": "Cua - Sot",
+  "corner": "NW",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/0cd26d16-2a68-4706-bc25-cd37cff90409.NW.jpg",
+  "i": 96,
+  "file": "c096.jpg"
+ },
+ {
+  "name": "Hon -Vat",
+  "corner": "NW",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/de1e5390-1eaf-4ebf-b247-ab7d290ab54d.NW.jpg",
+  "i": 97,
+  "file": "c097.jpg"
+ },
+ {
+  "name": "Cap Pak - Loung",
+  "corner": "NE",
+  "kind": "sample",
+  "src": "work/indochine-100k/km-type-odd-325/src/45d39f7a-750d-4f09-a002-b26fcad50eef.NE.jpg",
+  "i": 98,
+  "file": "c098.jpg"
+ },
+ {
+  "name": "Cap St. Jacques (W)",
+  "corner": "NW",
+  "kind": "filler",
+  "expect": [
+   75.0,
+   -700
+  ],
+  "src": "work/indochine-100k/km-cells-325/crops/d86e53a5-038b-4586-ba36-457d236f221a.NW.jpg",
+  "i": 99,
+  "file": "c099.jpg"
+ }
+]

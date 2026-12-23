@@ -1,0 +1,168 @@
+{
+ "run": "modules-2026-12-23-a",
+ "sheets": {
+  "double": 305,
+  "odd": 1,
+  "single": 227
+ },
+ "cells": {
+  "catalogue, double": {
+   "to a person": 2759,
+   "right cell kept": 1511
+  },
+  "catalogue, odd": {
+   "right cell kept": 14
+  },
+  "catalogue, single": {
+   "right cell kept": 2783,
+   "to a person": 395
+  },
+  "print, double": {
+   "to a person": 4257,
+   "taken": 13
+  },
+  "print, odd": {
+   "to a person": 13,
+   "taken": 1
+  },
+  "print, single": {
+   "to a person": 3164,
+   "right cell kept": 14
+  }
+ },
+ "taken": [
+  [
+   "print",
+   "double",
+   "Ya Li",
+   37.5,
+   0
+  ],
+  [
+   "print",
+   "odd",
+   "Phu - Gia",
+   -37.5,
+   0
+  ],
+  [
+   "print",
+   "double",
+   "Cua - Sot",
+   0,
+   -50
+  ],
+  [
+   "print",
+   "double",
+   "Tuy -Hoa",
+   -37.5,
+   0
+  ],
+  [
+   "print",
+   "double",
+   "Paksé",
+   37.5,
+   0
+  ],
+  [
+   "print",
+   "double",
+   "Savannakhet",
+   -37.5,
+   0
+  ],
+  [
+   "print",
+   "double",
+   "Savannakhet",
+   75,
+   0
+  ],
+  [
+   "print",
+   "double",
+   "Keng-Kabao",
+   -37.5,
+   0
+  ],
+  [
+   "print",
+   "double",
+   "Qui - Nhon",
+   -37.5,
+   0
+  ],
+  [
+   "print",
+   "double",
+   "Qui - Nhon",
+   37.5,
+   0
+  ],
+  [
+   "print",
+   "double",
+   "Bô - Kham",
+   -37.5,
+   0
+  ],
+  [
+   "print",
+   "double",
+   "Bô - Kham",
+   37.5,
+   0
+  ],
+  [
+   "print",
+   "double",
+   "Van Trinh",
+   0,
+   -50
+  ],
+  [
+   "print",
+   "double",
+   "Hon -Vat",
+   0,
+   50
+  ]
+ ],
+ "sheets that take one": 11,
+ "corners 60 px": {
+  "double": {
+   "unmoved, stopped": 0,
+   "moved": 4880,
+   "caught": 4880
+  },
+  "odd": {
+   "unmoved, stopped": 0,
+   "moved": 16,
+   "caught": 16
+  },
+  "single": {
+   "unmoved, stopped": 0,
+   "moved": 3632,
+   "caught": 3632
+  }
+ },
+ "wrong size": {
+  "double": {
+   "tries": 1525,
+   "caught": 1525,
+   "caught by scale": 1525
+  },
+  "odd": {
+   "tries": 5,
+   "caught": 5,
+   "caught by scale": 5
+  },
+  "single": {
+   "tries": 1135,
+   "caught": 1135,
+   "caught by scale": 1135
+  }
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "about": "Records left out of the paper because another record holds the same sheet. Found by comparing every two records of one edition on one frame (23 Dec 2026); My-Tho (E), whose file is that of My-Tho (W), never entered the lists.",
+ "sheets": {
+  "9c974b0b-bad6-4116-970d-625f2ce7d44a": {
+   "name": "Ke-Bang (W)",
+   "same_as": "a94ca672-522c-41db-af6b-079062652a28",
+   "why": "a second paper copy of Ke-Bang (E), printing of October 1912, cataloged as the western half"
+  }
+ }
+}

@@ -1,0 +1,99 @@
+{
+ "sheet": "46410e03-6e71-4943-bdf7-da01063b9cd4",
+ "module": "type",
+ "answer": {
+  "type": "odd",
+  "open": [
+   "left",
+   "right"
+  ],
+  "broken": [],
+  "size": {
+   "group": null,
+   "ratio": null,
+   "km": null
+  },
+  "places": [
+   0,
+   0,
+   0,
+   3,
+   0,
+   0,
+   1,
+   0
+  ],
+  "sides": {
+   "T": {
+    "outer": 0.056,
+    "broken": 0.062
+   },
+   "B": null,
+   "L": {
+    "outer": 0.0,
+    "broken": 0.023
+   },
+   "R": {
+    "outer": 0.0,
+    "broken": 0.0
+   }
+  },
+  "cuts": {
+   "T": {
+    "box": [
+     473,
+     204,
+     4336,
+     411
+    ],
+    "width": 2168,
+    "tiles": "2bf8426331670a7b8d029cd15ed7e753ace2086df29d64d13b91e550e36a061e"
+   },
+   "L": {
+    "box": [
+     177,
+     500,
+     4677,
+     5784
+    ],
+    "width": 2338,
+    "tiles": "c0444456bd010b28d31e6f6a16a9237d5ae152ed68b2cc70dc51e2474a53662b"
+   },
+   "R": {
+    "box": [
+     4731,
+     555,
+     275,
+     5726
+    ],
+    "width": 137,
+    "tiles": "93355154adba2b5e13f69653fb79e68f01fab4d971f2f9703cae6201a04b2393"
+   }
+  }
+ },
+ "declined": null,
+ "settings": {
+  "double_from": 3,
+  "odd_below": 6,
+  "outer": 0.5,
+  "broken": 0.05
+ },
+ "needs": {
+  "cut/46410e03-6e71-4943-bdf7-da01063b9cd4": "9e0c776321fa09e51ba710d58462ff41cffcb698c396a91771adf35124a1b6ac"
+ },
+ "reads": {},
+ "code": {
+  "REPO/work/core/vma_core/__init__.py": "78d31ed31eeb09ee2413a0083acf8e0192e14529578715a8cb5073a881d8e719",
+  "REPO/work/core/vma_core/iiif.py": "717830c2753f46a80693dad86a992f09caf8929dbe8951bf99b8ab8421c5d3ed",
+  "REPO/work/core/vma_core/paths.py": "aec6d4b4c118e4c738a674d61b5a9194abaf434a357832d8e2eb8f7ef498cb3c",
+  "REPO/work/placement/vma_place/cut.py": "b08bc79ac7f1a7804b3b446e96aa95c3cf8b5d039f8213bf95f1a92c2fc5bdaf",
+  "REPO/work/placement/vma_place/sheet_type.py": "2835ee64deaa5eda57766385478cecc30808e69631b2d8aefc2dfcacb90f8e4c",
+  "REPO/work/placement/vma_place/tiles.py": "efb5514e692589dd09f77357366b7a020370425a4572ff498cfaa26af422b07f"
+ },
+ "python": {
+  "version": "3.14.7",
+  "numpy": "2.5.3",
+  "PIL": "12.0.0"
+ },
+ "seconds": 0.91
+}

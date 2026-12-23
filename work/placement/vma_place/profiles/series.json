@@ -1,0 +1,12 @@
+{
+ "about": "What is true of the whole printed series, whatever the sheet: units, cell, projection, and how far the survey's origin lies off the modern one (docs/research/terrain-coast-561.md). Another series needs its own file.",
+ "paris_deg": 2.3372291667,
+ "grade_deg": 0.9,
+ "cell_km": [37.5, 50.0],
+ "first_column_km": 25.0,
+ "projection": {"proj": "bonne", "lat_1": 17.1, "lon_0_grades_from_paris": 115, "ellps": "clrk80ign"},
+ "false_origin_km": [700.0, 1000.0],
+ "shift_m": [514.0, -27.0],
+ "published_shift_m": [505.0, -13.0],
+ "shifts": "shift_m is the working value inside a run (the tick check compares with an offset measured under it, so it cancels); published_shift_m is applied by final.py after the run and comes from all measured sheets (docs/research/final-measure-2026-12-23.md)"
+}

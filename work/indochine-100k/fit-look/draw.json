@@ -1,0 +1,832 @@
+{
+ "spots": [
+  {
+   "ed": "1st",
+   "sheet": "eaf942d9-470c-4adf-b12c-6597df607a16",
+   "name": "Mahaxay (W)",
+   "click": [
+    654,
+    -55
+   ],
+   "rivers": null,
+   "hills": null,
+   "kind": "open",
+   "pixel": [
+    3848.3,
+    5224.0
+   ],
+   "red_lines": 1
+  },
+  {
+   "ed": "1st",
+   "sheet": "20ca3c18-d5a2-4f81-a94a-740599acd864",
+   "name": "Bac - Ninh (E)",
+   "click": [
+    1515,
+    7940
+   ],
+   "rivers": [
+    0.0,
+    30.0
+   ],
+   "hills": null,
+   "kind": "open",
+   "pixel": [
+    1524.0,
+    6034.0
+   ],
+   "red_lines": 5
+  },
+  {
+   "ed": "2nd",
+   "sheet": "3f1b49b5-cf33-4e79-9c75-737c5ddf0e59",
+   "name": "Chhuk (W)",
+   "click": [
+    13,
+    -82
+   ],
+   "rivers": [
+    -60.0,
+    -120.0
+   ],
+   "hills": [
+    -120.0,
+    -210.0
+   ],
+   "kind": "in place",
+   "pixel": [
+    3178.5,
+    1412.0
+   ],
+   "red_lines": 13
+  },
+  {
+   "ed": "2nd",
+   "sheet": "69c78109-7163-4434-bd24-1662e7b15a49",
+   "name": "Tây Ninh (E)",
+   "click": [
+    -610,
+    -1719
+   ],
+   "rivers": null,
+   "hills": [
+    5280.0,
+    5520.0
+   ],
+   "kind": "open",
+   "pixel": [
+    4343.0,
+    3412.0
+   ],
+   "red_lines": 3
+  },
+  {
+   "ed": "2nd",
+   "sheet": "7e292f27-1cd0-404a-ae59-5258900d5d54",
+   "name": "Thanh-Ba (E)",
+   "click": [
+    156,
+    193
+   ],
+   "rivers": [
+    150.0,
+    150.0
+   ],
+   "hills": [
+    60.0,
+    0.0
+   ],
+   "kind": "in place",
+   "pixel": [
+    1407.4,
+    5016.0
+   ],
+   "red_lines": 4
+  },
+  {
+   "ed": "1st",
+   "sheet": "74b3514d-0f39-4adf-b99d-45b293035646",
+   "name": "Ha-Lang",
+   "click": [
+    638,
+    805
+   ],
+   "rivers": [
+    60.0,
+    0.0
+   ],
+   "hills": null,
+   "kind": "open",
+   "pixel": [
+    2304.6,
+    4476.0
+   ],
+   "red_lines": 2
+  },
+  {
+   "ed": "1st",
+   "sheet": "c612a2a9-691c-4ba1-9520-0f38d3bfaf57",
+   "name": "Tu - Lê (E)",
+   "click": [
+    46,
+    154
+   ],
+   "rivers": [
+    -30.0,
+    30.0
+   ],
+   "hills": [
+    180.0,
+    210.0
+   ],
+   "kind": "in place",
+   "pixel": [
+    2801.8,
+    2562.0
+   ],
+   "red_lines": 5
+  },
+  {
+   "ed": "1st",
+   "sheet": "5a9491f7-0a8e-46d1-bde5-69ce046335bc",
+   "name": "Tchépone (W)",
+   "click": [
+    113,
+    -656
+   ],
+   "rivers": [
+    60.0,
+    -60.0
+   ],
+   "hills": null,
+   "kind": "open",
+   "pixel": [
+    3758.5,
+    4158.0
+   ],
+   "red_lines": 7
+  },
+  {
+   "ed": "2nd",
+   "sheet": "543d4a4b-49f2-4648-80a8-1464284136cb",
+   "name": "Ban Keng Say (E)",
+   "click": [
+    -1167,
+    -83
+   ],
+   "rivers": [
+    -1200.0,
+    -60.0
+   ],
+   "hills": [
+    -1230.0,
+    -60.0
+   ],
+   "kind": "off",
+   "pixel": [
+    2990.7,
+    4974.0
+   ],
+   "red_lines": 3
+  },
+  {
+   "ed": "2nd",
+   "sheet": "5185e960-ddb1-4f98-9cba-f9198e91840e",
+   "name": "Poste Deshayes (W)",
+   "click": [
+    -1856,
+    967
+   ],
+   "rivers": [
+    -1800.0,
+    990.0
+   ],
+   "hills": [
+    -1830.0,
+    1020.0
+   ],
+   "kind": "off",
+   "pixel": [
+    1107.0,
+    1910.0
+   ],
+   "red_lines": 1
+  },
+  {
+   "ed": "2nd",
+   "sheet": "9ac129b4-5037-407d-9f21-293766435fd4",
+   "name": "Plei Ku (W)",
+   "click": [
+    -107,
+    -618
+   ],
+   "rivers": [
+    -60.0,
+    -600.0
+   ],
+   "hills": [
+    -120.0,
+    -630.0
+   ],
+   "kind": "off",
+   "pixel": [
+    4083.6,
+    1436.3
+   ],
+   "red_lines": 8
+  },
+  {
+   "ed": "2nd",
+   "sheet": "79ee184d-f9cc-435f-a5c9-23896d14930d",
+   "name": "Banteai Srei (E)",
+   "click": [
+    -894,
+    1331
+   ],
+   "rivers": [
+    -30.0,
+    120.0
+   ],
+   "hills": [
+    -2370.0,
+    -1830.0
+   ],
+   "kind": "open",
+   "pixel": [
+    4016.3,
+    6125.0
+   ],
+   "red_lines": 3
+  },
+  {
+   "ed": "2nd",
+   "sheet": "826a2182-bc32-4fa7-babe-59c784ec1440",
+   "name": "Muong-Phine (E)",
+   "click": [
+    -239,
+    -630
+   ],
+   "rivers": [
+    -30.0,
+    0.0
+   ],
+   "hills": null,
+   "kind": "open",
+   "pixel": [
+    2259.0,
+    3058.0
+   ],
+   "red_lines": 10
+  },
+  {
+   "ed": "2nd",
+   "sheet": "bcb3c495-d935-4ba7-b505-7ba8fbdd2fd4",
+   "name": "Poste Deshayes (E)",
+   "click": [
+    -5014,
+    29
+   ],
+   "rivers": [
+    -4980.0,
+    60.0
+   ],
+   "hills": [
+    -4920.0,
+    150.0
+   ],
+   "kind": "off",
+   "pixel": [
+    1896.6,
+    3158.0
+   ],
+   "red_lines": 1
+  },
+  {
+   "ed": "2nd",
+   "sheet": "facf1520-9fbd-481c-914a-a7f55428972c",
+   "name": "Borikhane (E)",
+   "click": [
+    249,
+    -44
+   ],
+   "rivers": [
+    30.0,
+    30.0
+   ],
+   "hills": [
+    0.0,
+    60.0
+   ],
+   "kind": "in place",
+   "pixel": [
+    2798.3,
+    2304.0
+   ],
+   "red_lines": 4
+  },
+  {
+   "ed": "2nd",
+   "sheet": "4981483e-68b0-485a-a7d5-d319b15b3147",
+   "name": "Gia Ray (E)",
+   "click": [
+    -1203,
+    -384
+   ],
+   "rivers": [
+    -60.0,
+    30.0
+   ],
+   "hills": [
+    -720.0,
+    -1230.0
+   ],
+   "kind": "open",
+   "pixel": [
+    4273.1,
+    5472.0
+   ],
+   "red_lines": 6
+  },
+  {
+   "ed": "1st",
+   "sheet": "f41b75cf-e555-47e4-bc7e-c0299db15622",
+   "name": "Long - Xuyën (E)",
+   "click": [
+    -97,
+    -134
+   ],
+   "rivers": [
+    0.0,
+    -60.0
+   ],
+   "hills": [
+    -90.0,
+    -60.0
+   ],
+   "kind": "in place",
+   "pixel": [
+    1138.4,
+    3622.0
+   ],
+   "red_lines": 28
+  },
+  {
+   "ed": "2nd",
+   "sheet": "43cc3dd1-6e1a-4419-9602-8271d589b47a",
+   "name": "Chong Kal (E)",
+   "click": [
+    255,
+    -555
+   ],
+   "rivers": [
+    300.0,
+    -660.0
+   ],
+   "hills": [
+    300.0,
+    -690.0
+   ],
+   "kind": "off",
+   "pixel": [
+    3770.6,
+    7238.0
+   ],
+   "red_lines": 2
+  },
+  {
+   "ed": "1st",
+   "sheet": "8ccbd5b2-d31a-4e13-acd8-effd8d3303b8",
+   "name": "Mahaxay (E)",
+   "click": [
+    1027,
+    -1910
+   ],
+   "rivers": [
+    0.0,
+    0.0
+   ],
+   "hills": [
+    4200.0,
+    4740.0
+   ],
+   "kind": "open",
+   "pixel": [
+    3714.0,
+    2218.4
+   ],
+   "red_lines": 3
+  },
+  {
+   "ed": "1st",
+   "sheet": "88670b1a-5d5f-4e6c-9eff-1173772aae76",
+   "name": "Thanh-Ba (W)",
+   "click": [
+    -3974,
+    1806
+   ],
+   "rivers": [
+    0.0,
+    0.0
+   ],
+   "hills": [
+    -3210.0,
+    4920.0
+   ],
+   "kind": "open",
+   "pixel": [
+    3128.0,
+    1316.0
+   ],
+   "red_lines": 21
+  },
+  {
+   "ed": "2nd",
+   "sheet": "8e4520ca-5fd9-457b-9647-8a1f374d68ea",
+   "name": "Sam Teu (W)",
+   "click": [
+    -14,
+    -99
+   ],
+   "rivers": [
+    -30.0,
+    -30.0
+   ],
+   "hills": [
+    -30.0,
+    -30.0
+   ],
+   "kind": "in place",
+   "pixel": [
+    2521.1,
+    3616.0
+   ],
+   "red_lines": 5
+  },
+  {
+   "ed": "1st",
+   "sheet": "21d9bfd5-4a1f-4773-a9c7-a047138e0f10",
+   "name": "Tam - Ky (W)",
+   "click": [
+    8,
+    -136
+   ],
+   "rivers": [
+    -30.0,
+    -30.0
+   ],
+   "hills": [
+    -150.0,
+    120.0
+   ],
+   "kind": "in place",
+   "pixel": [
+    1840.7,
+    2904.0
+   ],
+   "red_lines": 45
+  },
+  {
+   "ed": "2nd",
+   "sheet": "03d7e00d-4057-4585-a0da-dedccbb0a5cc",
+   "name": "Attopeu (W)",
+   "click": [
+    -774,
+    235
+   ],
+   "rivers": [
+    -690.0,
+    300.0
+   ],
+   "hills": [
+    -750.0,
+    300.0
+   ],
+   "kind": "off",
+   "pixel": [
+    1082.3,
+    5892.0
+   ],
+   "red_lines": 3
+  },
+  {
+   "ed": "1st",
+   "sheet": "14b5e9c9-cfba-4764-881c-f5a6027138c6",
+   "name": "Kon - tum (E)",
+   "click": [
+    -973,
+    -443
+   ],
+   "rivers": [
+    -870.0,
+    -390.0
+   ],
+   "hills": [
+    150.0,
+    -240.0
+   ],
+   "kind": "open",
+   "pixel": [
+    1953.3,
+    5133.0
+   ],
+   "red_lines": 1
+  },
+  {
+   "ed": "2nd",
+   "sheet": "3d0a6cca-5ca3-4ceb-9334-5374d4d2afb4",
+   "name": "Phan Rang (W)",
+   "click": [
+    821,
+    -810
+   ],
+   "rivers": [
+    -120.0,
+    -120.0
+   ],
+   "hills": null,
+   "kind": "open",
+   "pixel": [
+    890.2,
+    2866.0
+   ],
+   "red_lines": 4
+  },
+  {
+   "ed": "2nd",
+   "sheet": "cf74a1ab-79c2-4c98-9007-20225ffa35f9",
+   "name": "Pak Hin Boun (E)",
+   "click": [
+    -75,
+    66
+   ],
+   "rivers": [
+    0.0,
+    30.0
+   ],
+   "hills": [
+    -120.0,
+    0.0
+   ],
+   "kind": "in place",
+   "pixel": [
+    598.2,
+    1052.0
+   ],
+   "red_lines": 6
+  },
+  {
+   "ed": "2nd",
+   "sheet": "f96d1436-5762-4120-8c52-c41234dc3ddc",
+   "name": "Chamnop (W)",
+   "click": [
+    -918,
+    -508
+   ],
+   "rivers": [
+    -990.0,
+    -510.0
+   ],
+   "hills": [
+    -1050.0,
+    -600.0
+   ],
+   "kind": "off",
+   "pixel": [
+    2189.2,
+    930.0
+   ],
+   "red_lines": 6
+  },
+  {
+   "ed": "2nd",
+   "sheet": "9038fcc1-e05b-4217-92a5-1942e2b0da80",
+   "name": "Lovéa (E)",
+   "click": [
+    -36,
+    -52
+   ],
+   "rivers": [
+    0.0,
+    -180.0
+   ],
+   "hills": [
+    -60.0,
+    -90.0
+   ],
+   "kind": "in place",
+   "pixel": [
+    2470.1,
+    2042.0
+   ],
+   "red_lines": 6
+  },
+  {
+   "ed": "1st",
+   "sheet": "0823467d-5f04-44d7-8e90-b0dd7d8f804a",
+   "name": "Cam- Ranh (W)",
+   "click": [
+    632,
+    486
+   ],
+   "rivers": [
+    -60.0,
+    -120.0
+   ],
+   "hills": null,
+   "kind": "open",
+   "pixel": [
+    3840.6,
+    5032.0
+   ],
+   "red_lines": 2
+  },
+  {
+   "ed": "2nd",
+   "sheet": "d7561735-d521-4aa7-ba74-de5b3e992789",
+   "name": "Bac-Kan (E)",
+   "click": [
+    -866,
+    -161
+   ],
+   "rivers": [
+    0.0,
+    -30.0
+   ],
+   "hills": null,
+   "kind": "open",
+   "pixel": [
+    4703.1,
+    5484.0
+   ],
+   "red_lines": 5
+  },
+  {
+   "ed": "2nd",
+   "sheet": "e4bde047-eb08-4db5-a7b2-c91464f63073",
+   "name": "Attopeu (E)",
+   "click": [
+    -1081,
+    -544
+   ],
+   "rivers": [
+    -1200.0,
+    -420.0
+   ],
+   "hills": [
+    -1170.0,
+    -360.0
+   ],
+   "kind": "off",
+   "pixel": [
+    800.0,
+    4532.0
+   ],
+   "red_lines": 6
+  },
+  {
+   "ed": "2nd",
+   "sheet": "2705faf5-537d-4786-90a6-c278779d03ac",
+   "name": "Ban Song Kon (W)",
+   "click": [
+    597,
+    571
+   ],
+   "rivers": [
+    180.0,
+    450.0
+   ],
+   "hills": [
+    540.0,
+    570.0
+   ],
+   "kind": "off",
+   "pixel": [
+    3345.0,
+    5592.0
+   ],
+   "red_lines": 3
+  },
+  {
+   "ed": "1st",
+   "sheet": "f7100a99-105f-4327-bafc-0ba1e36b6ce2",
+   "name": "Tchépone (E)",
+   "click": [
+    -636,
+    34
+   ],
+   "rivers": [
+    -60.0,
+    -60.0
+   ],
+   "hills": null,
+   "kind": "open",
+   "pixel": [
+    3805.5,
+    5157.0
+   ],
+   "red_lines": 19
+  },
+  {
+   "ed": "1st",
+   "sheet": "e60aef9c-381a-4e1e-863f-a5a4704ba6cb",
+   "name": "Borikhane (E)",
+   "click": [
+    3838,
+    499
+   ],
+   "rivers": [
+    -120.0,
+    -120.0
+   ],
+   "hills": null,
+   "kind": "open",
+   "pixel": [
+    1958.8,
+    3768.0
+   ],
+   "red_lines": 3
+  },
+  {
+   "ed": "2nd",
+   "sheet": "4e70153f-d765-4966-a794-e5d86c8fa6d8",
+   "name": "Muong Soui (W)",
+   "click": [
+    -1167,
+    -399
+   ],
+   "rivers": [
+    5580.0,
+    6000.0
+   ],
+   "hills": null,
+   "kind": "open",
+   "pixel": [
+    4554.9,
+    6360.0
+   ],
+   "red_lines": 7
+  },
+  {
+   "ed": "1st",
+   "sheet": "97cfe43a-7e91-4e8f-ac45-3d8559286c5b",
+   "name": "Qui - Nhon",
+   "click": [
+    1830,
+    442
+   ],
+   "rivers": null,
+   "hills": [
+    -5070.0,
+    -5970.0
+   ],
+   "kind": "open",
+   "pixel": [
+    1066.5,
+    2156.0
+   ],
+   "red_lines": 1
+  }
+ ],
+ "order": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  7,
+  12,
+  14,
+  1
+ ]
+}

@@ -1,0 +1,152 @@
+{
+ "sheet": "5785a841-b48b-45cd-a1bc-cb377b13e29b",
+ "module": "cut",
+ "answer": {
+  "scan": [
+   5050,
+   7438
+  ],
+  "rough": {
+   "NW": [
+    328.1092224121094,
+    660.2515258789062
+   ],
+   "NE": [
+    4765.21337890625,
+    648.0023803710938
+   ],
+   "SE": [
+    4762.16259765625,
+    6928.17333984375
+   ],
+   "SW": [
+    331.6406555175781,
+    6929.9072265625
+   ]
+  },
+  "cuts": {
+   "window_NW": {
+    "box": [
+     28,
+     360,
+     600,
+     600
+    ],
+    "width": 600,
+    "tiles": "bf23b0b5898a4bfcefaa3a5fce3197fb447979d0cd6a81f3b060770337185d08"
+   },
+   "window_NE": {
+    "box": [
+     4450,
+     348,
+     600,
+     600
+    ],
+    "width": 600,
+    "tiles": "b16f8ccbb5552d9616bf2a4f38e8fb32b0551fc858bf52454ad521ce49d473dd"
+   },
+   "window_SE": {
+    "box": [
+     4450,
+     6628,
+     600,
+     600
+    ],
+    "width": 600,
+    "tiles": "5fd818cb835412c2ef3f145ec33da715e7bd59706c7879f6bffeeadb2f10c8f4"
+   },
+   "window_SW": {
+    "box": [
+     32,
+     6630,
+     600,
+     600
+    ],
+    "width": 600,
+    "tiles": "f92dfaee19bdd45e85098a84528b0cb2fd23b088985e0889af6dccc02e2d2521"
+   },
+   "margin": {
+    "box": [
+     0,
+     0,
+     5050,
+     798
+    ],
+    "width": 2400,
+    "tiles": "8de9d32cbcc604dee6b9fe585983c41b461aad0b5550fdae8f9706c4442d1b09"
+   },
+   "edge_L": {
+    "box": [
+     139,
+     0,
+     490,
+     7438
+    ],
+    "width": 490,
+    "tiles": "931cb663c34380ba351ec0973b304c236558d8d3df517e81b0641503c294e492"
+   },
+   "edge_R": {
+    "box": [
+     4463,
+     0,
+     490,
+     7438
+    ],
+    "width": 490,
+    "tiles": "da985bbafbde732d997f5da0267aff75157a61bf0f2741f1f0d9d6b3fa8e8714"
+   },
+   "edge_T": {
+    "box": [
+     0,
+     464,
+     5050,
+     490
+    ],
+    "width": 5050,
+    "tiles": "94586e529e34a07f67d833bd1ba9ee1149af9565a5bc538cb6db274b2bbc36ed"
+   },
+   "edge_B": {
+    "box": [
+     0,
+     6629,
+     5050,
+     490
+    ],
+    "width": 5050,
+    "tiles": "97a70d27fcbc05c73ae6a0692dff79003c2283f61fe72cf94096bf00c5be959e"
+   }
+  }
+ },
+ "declined": null,
+ "settings": {
+  "rough": "work/placement/runs/modules-2026-12-23-a/rough-corners.json",
+  "window_px": 600,
+  "margin_px": 500,
+  "margin_width": 2400,
+  "edge_px": [
+   190,
+   300
+  ],
+  "parts": [
+   "window",
+   "margin",
+   "edge"
+  ]
+ },
+ "needs": {},
+ "reads": {
+  "REPO/work/placement/runs/modules-2026-12-23-a/rough-corners.json": "6f53ee6d9e0dacc85b3fa8726c7e8b563671b8c157fb8ec5f29c8180470e8a11"
+ },
+ "code": {
+  "REPO/work/core/vma_core/__init__.py": "78d31ed31eeb09ee2413a0083acf8e0192e14529578715a8cb5073a881d8e719",
+  "REPO/work/core/vma_core/iiif.py": "717830c2753f46a80693dad86a992f09caf8929dbe8951bf99b8ab8421c5d3ed",
+  "REPO/work/core/vma_core/paths.py": "aec6d4b4c118e4c738a674d61b5a9194abaf434a357832d8e2eb8f7ef498cb3c",
+  "REPO/work/placement/vma_place/cut.py": "b08bc79ac7f1a7804b3b446e96aa95c3cf8b5d039f8213bf95f1a92c2fc5bdaf",
+  "REPO/work/placement/vma_place/tiles.py": "efb5514e692589dd09f77357366b7a020370425a4572ff498cfaa26af422b07f"
+ },
+ "python": {
+  "version": "3.14.7",
+  "PIL": "12.0.0"
+ },
+ "seconds": 0.17
+}

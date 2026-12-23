@@ -1,0 +1,525 @@
+{
+ "about": "Edge types by Tuệ, 20 Dec 2026, blind, scripts/placement/type_check.py; part: doubtful (chosen) or random (gives the rate)",
+ "sheets": {
+  "f6dad58d-cd7e-4ed5-9a2a-896cfd299d4e": {
+   "edge": "double",
+   "module": "double",
+   "part": "random"
+  },
+  "51288411-20dc-4e5c-b0a0-db91ed754018": {
+   "edge": "single",
+   "module": "single",
+   "part": "random"
+  },
+  "0576d9eb-38d0-4ca0-bae6-fa4a4bfb2fea": {
+   "edge": "double",
+   "module": "double",
+   "part": "random"
+  },
+  "cca5f602-655c-4528-a48c-8fd4b81b58ba": {
+   "edge": "double",
+   "module": "double",
+   "part": "doubtful"
+  },
+  "3f10ed47-25e7-47e0-b831-58f284ec6c1f": {
+   "edge": "single",
+   "module": "single",
+   "part": "random"
+  },
+  "8be2ff16-7f75-4f7c-aa18-56da5f04f88b": {
+   "edge": "double",
+   "module": "double",
+   "part": "random"
+  },
+  "910f8bed-20da-4633-9130-65bb73f1dafe": {
+   "edge": "double",
+   "module": "double",
+   "part": "random"
+  },
+  "3b1e9a6f-3d4e-4b69-95fd-f765a5461dba": {
+   "edge": "double",
+   "module": "double",
+   "part": "random"
+  },
+  "b3b427b3-26d3-4646-9159-f6d09f6a54b1": {
+   "edge": "single",
+   "module": "single",
+   "part": "doubtful"
+  },
+  "bd2fc4d2-b2a9-4a45-9d81-28ae7b98488f": {
+   "edge": "double",
+   "module": "double",
+   "part": "doubtful"
+  },
+  "75554cca-2864-463e-9a2e-5a436fa49af9": {
+   "edge": "double",
+   "module": "double",
+   "part": "doubtful"
+  },
+  "99adde4f-9d56-4a66-b186-6c8e81b63d39": {
+   "edge": "single",
+   "module": "single",
+   "part": "doubtful"
+  },
+  "16ab1934-7b4f-4d4a-8ba3-98b07e679ee9": {
+   "edge": "double",
+   "module": "double",
+   "part": "doubtful"
+  },
+  "b12f0296-9d70-4ec2-83fd-90fb57fba38a": {
+   "edge": "double",
+   "module": "double",
+   "part": "random"
+  },
+  "54ad3ca5-27f6-48b4-8e3d-cd20c993c268": {
+   "edge": "double",
+   "module": "double",
+   "part": "random"
+  },
+  "74b3514d-0f39-4adf-b99d-45b293035646": {
+   "edge": "double",
+   "module": "double",
+   "part": "random"
+  },
+  "1e5b6160-ca9a-457a-aa6a-20cd31797b47": {
+   "edge": "double",
+   "module": "double",
+   "part": "random"
+  },
+  "97cfe43a-7e91-4e8f-ac45-3d8559286c5b": {
+   "edge": "double",
+   "module": "double",
+   "part": "random"
+  },
+  "10c5ebee-97b0-4dd8-a7f1-482442a60b9f": {
+   "edge": "single",
+   "module": "single",
+   "part": "random"
+  },
+  "8a876d4c-7193-461b-b60d-851df9542a1f": {
+   "edge": "single",
+   "module": "single",
+   "part": "doubtful"
+  },
+  "e60aef9c-381a-4e1e-863f-a5a4704ba6cb": {
+   "edge": "double",
+   "module": "double",
+   "part": "doubtful"
+  },
+  "7e18a262-cd46-4be7-841e-2667c097970a": {
+   "edge": "double",
+   "module": "double",
+   "part": "doubtful"
+  },
+  "b0cc3cba-df54-42d8-80f0-5d9be95560ef": {
+   "edge": "single",
+   "module": "single",
+   "part": "random"
+  },
+  "0bde07b3-291c-4a51-9425-3610862a4b06": {
+   "edge": "double",
+   "module": "double",
+   "part": "doubtful"
+  },
+  "dd3e54c5-a7af-46fe-8e51-9bd79be31b98": {
+   "edge": "double",
+   "module": "double",
+   "part": "doubtful"
+  },
+  "edb34855-cc39-4b9b-83cd-113f5aafb505": {
+   "edge": "single",
+   "module": "single",
+   "part": "doubtful"
+  },
+  "a2115438-ffb3-4251-9bf7-5e71ff8a14bd": {
+   "edge": "double",
+   "module": "double",
+   "part": "doubtful"
+  },
+  "6ef896bf-d4cf-4202-b402-7693d70154bc": {
+   "edge": "double",
+   "module": "double",
+   "part": "random"
+  },
+  "7b61f45a-fca6-4244-b4f2-5a9cf79e556c": {
+   "edge": "single",
+   "module": "single",
+   "part": "random"
+  },
+  "38518ffe-3e88-4469-a162-abd10c4a4b32": {
+   "edge": "single",
+   "module": "single",
+   "part": "random"
+  },
+  "461cd1aa-41a7-4731-a51d-97bdd11cd2ae": {
+   "edge": "double",
+   "module": "double",
+   "part": "doubtful"
+  },
+  "01d5110b-9f84-4e80-9d29-d92ec940db38": {
+   "edge": "single",
+   "module": "single",
+   "part": "doubtful"
+  },
+  "c4963daf-5b8a-4448-a1d2-8fbebfafcbed": {
+   "edge": "single",
+   "module": "single",
+   "part": "doubtful"
+  },
+  "03d09a78-2197-4762-ac79-f0c85962eba1": {
+   "edge": "double",
+   "module": "double",
+   "part": "doubtful"
+  },
+  "446bed8d-1934-4d8d-a13b-aa7849bab45a": {
+   "edge": "double",
+   "module": "double",
+   "part": "random"
+  },
+  "2af5a166-10ab-4aad-88c2-6a173e358be9": {
+   "edge": "double",
+   "module": "double",
+   "part": "random"
+  },
+  "5a859801-db39-4998-969a-d86e3ea5c63e": {
+   "edge": "single",
+   "module": "single",
+   "part": "doubtful"
+  },
+  "ef0c22d1-720b-4f0e-9f42-814b700131c3": {
+   "edge": "single",
+   "module": "single",
+   "part": "random"
+  },
+  "611af307-111a-4198-b954-ed364ea4df57": {
+   "edge": "single",
+   "module": "single",
+   "part": "doubtful"
+  },
+  "a2104ba5-a3d6-491b-b877-a91b56902a84": {
+   "edge": "double",
+   "module": "double",
+   "part": "doubtful"
+  },
+  "49717028-2032-437e-a57e-c2732d6855a1": {
+   "edge": "double",
+   "module": "double",
+   "part": "doubtful"
+  },
+  "7597af1f-8154-4e68-bb65-6ca187412857": {
+   "edge": "double",
+   "module": "double",
+   "part": "random"
+  },
+  "99bfdd1e-a6c2-48f7-bee4-6af18dfc860d": {
+   "edge": "single",
+   "module": "single",
+   "part": "random"
+  },
+  "ea1c8a7d-775c-49bc-9896-5040f07ac4c6": {
+   "edge": "single",
+   "module": "single",
+   "part": "doubtful"
+  },
+  "97d155e5-ebb5-4402-8c4d-4fdb5fe8ccd6": {
+   "edge": "single",
+   "module": "single",
+   "part": "random"
+  },
+  "8cee7a7c-9dac-44b6-8d56-0ac9999f3ec7": {
+   "edge": "single",
+   "module": "single",
+   "part": "doubtful"
+  },
+  "df533792-d419-4d30-bb4a-3db7f2778992": {
+   "edge": "single",
+   "module": "single",
+   "part": "random"
+  },
+  "60bc0dd7-fec5-4736-94b1-f26bcb233562": {
+   "edge": "double",
+   "module": "double",
+   "part": "random"
+  },
+  "4020fa6b-0087-4512-8cae-862d95070785": {
+   "edge": "single",
+   "module": "single",
+   "part": "random"
+  },
+  "3a6fb0d4-3f91-4977-acd7-7f9889c840fe": {
+   "edge": "single",
+   "module": "single",
+   "part": "doubtful"
+  },
+  "7ec6dcc4-ba07-4fb3-87ff-78ae548fcf17": {
+   "edge": "single",
+   "module": "single",
+   "part": "random"
+  },
+  "dfc05a73-6f27-4b97-91c7-72c7d543d9af": {
+   "edge": "double",
+   "module": "double",
+   "part": "random"
+  },
+  "9f4f3b60-0538-4605-a126-ec9dfe94a5b6": {
+   "edge": "single",
+   "module": "single",
+   "part": "random"
+  },
+  "c5a6776f-79d6-47a2-81d6-fc5897f2bd8e": {
+   "edge": "double",
+   "module": "double",
+   "part": "random"
+  },
+  "705f1ee9-7898-4567-934a-c98f4adb0c1e": {
+   "edge": "double",
+   "module": "double",
+   "part": "random"
+  },
+  "a43b9aba-bbd2-4157-a2af-f6e1adaaa015": {
+   "edge": "double",
+   "module": "double",
+   "part": "doubtful"
+  },
+  "827cfedf-312e-43de-9448-607462f4de31": {
+   "edge": "single",
+   "module": "single",
+   "part": "random"
+  },
+  "338188ee-186e-49c7-9857-338c7bd2c9fa": {
+   "edge": "single",
+   "module": "single",
+   "part": "random"
+  },
+  "17a0da3d-fd2f-4cb9-8ad1-e374d0081e17": {
+   "edge": "double",
+   "module": "double",
+   "part": "doubtful"
+  },
+  "e8b02c15-5e15-4bc5-bf99-b5d4e2c008e2": {
+   "edge": "single",
+   "module": "single",
+   "part": "random"
+  },
+  "0c79071c-f21a-42cd-aeb6-f316bbae0779": {
+   "edge": "single",
+   "module": "single",
+   "part": "random"
+  },
+  "d968da88-9c90-46bb-8376-b410f1bfc9fd": {
+   "edge": "single",
+   "module": "single",
+   "part": "doubtful"
+  },
+  "b80a4119-2480-4aa6-937b-96b2f33894f2": {
+   "edge": "double",
+   "module": "double",
+   "part": "random"
+  },
+  "3d8d139e-7609-4d57-94dc-733e35032ae6": {
+   "edge": "single",
+   "module": "single",
+   "part": "doubtful"
+  },
+  "452e84c2-e679-4075-b281-bbe4aea41154": {
+   "edge": "single",
+   "module": "single",
+   "part": "doubtful"
+  },
+  "f0c155b7-7fb0-46c9-8224-70260a45e494": {
+   "edge": "single",
+   "module": "single",
+   "part": "random"
+  },
+  "46d9171d-1447-4465-a315-89d8671a1462": {
+   "edge": "single",
+   "module": "single",
+   "part": "random"
+  },
+  "634d132b-6b8e-47b2-87e2-37a3e3495c63": {
+   "edge": "single",
+   "module": "single",
+   "part": "random"
+  },
+  "130371ca-84f2-4cdf-b327-682e6b039426": {
+   "edge": "odd",
+   "module": "odd",
+   "part": "doubtful"
+  },
+  "bf9b52c4-b626-4171-87c0-c1e538fdccbe": {
+   "edge": "single",
+   "module": "single",
+   "part": "random"
+  },
+  "83de267b-a570-4534-b7ae-407998aea3e3": {
+   "edge": "single",
+   "module": "single",
+   "part": "random"
+  },
+  "14d25f66-bc76-4f3d-8812-5c4df694deac": {
+   "edge": "double",
+   "module": "double",
+   "part": "random"
+  },
+  "488d9453-88ba-4c6d-ade4-b221e95d735e": {
+   "edge": "double",
+   "module": "double",
+   "part": "random"
+  },
+  "facf1520-9fbd-481c-914a-a7f55428972c": {
+   "edge": "single",
+   "module": "single",
+   "part": "random"
+  },
+  "7525950b-3475-4a08-a33e-db09654e4e25": {
+   "edge": "single",
+   "module": "single",
+   "part": "random"
+  },
+  "5621306f-dcbe-4580-a51f-54c9cbcb30f3": {
+   "edge": "single",
+   "module": "single",
+   "part": "random"
+  },
+  "d1704060-65df-4738-ad09-d4b95fa0ae84": {
+   "edge": "odd",
+   "module": "single",
+   "part": "doubtful"
+  },
+  "d09fc5ba-d87e-4504-bb1d-e16c133cf4f7": {
+   "edge": "double",
+   "module": "double",
+   "part": "doubtful"
+  },
+  "a5e4cf58-266f-4f43-bcc3-a6e9b517fc53": {
+   "edge": "odd",
+   "module": "double",
+   "part": "doubtful"
+  },
+  "59ccd22b-c179-467c-8e60-619554a72c13": {
+   "edge": "single",
+   "module": "single",
+   "part": "random"
+  },
+  "04f35f4f-b19a-4992-bfc7-d1da75a9ddba": {
+   "edge": "single",
+   "module": "single",
+   "part": "random"
+  },
+  "56264af3-3248-4382-83a4-62b753501e49": {
+   "edge": "double",
+   "module": "double",
+   "part": "doubtful"
+  },
+  "da274467-2985-43b4-a0ae-dc6f2b64ef4a": {
+   "edge": "single",
+   "module": "single",
+   "part": "doubtful"
+  },
+  "42fcdb33-d461-4285-af3d-dd07f49b236f": {
+   "edge": "double",
+   "module": "double",
+   "part": "random"
+  },
+  "4f54f188-d50c-4c11-8f4f-11fbe4529ac0": {
+   "edge": "single",
+   "module": "single",
+   "part": "random"
+  },
+  "85967c9c-9bb7-4acb-9688-2eaf3d93216b": {
+   "edge": "double",
+   "module": "double",
+   "part": "doubtful"
+  },
+  "7d1e6918-25a0-481b-b798-04b8df15aa57": {
+   "edge": "single",
+   "module": "single",
+   "part": "random"
+  },
+  "46410e03-6e71-4943-bdf7-da01063b9cd4": {
+   "edge": "odd",
+   "module": "odd",
+   "part": "doubtful"
+  },
+  "711f723c-dd45-4852-b337-5b95d4c3400d": {
+   "edge": "double",
+   "module": "double",
+   "part": "random"
+  },
+  "6b089c23-934a-46c1-b78e-c327543fa11d": {
+   "edge": "double",
+   "module": "double",
+   "part": "doubtful"
+  },
+  "d6a87608-2a5a-4fe5-a6b2-f67ecfc66bf9": {
+   "edge": "single",
+   "module": "single",
+   "part": "random"
+  },
+  "8fb1e1bf-e61d-4f82-8525-6456f18bd9ac": {
+   "edge": "double",
+   "module": "double",
+   "part": "random"
+  },
+  "08d92d98-fbff-4e65-9e43-71d2613c8826": {
+   "edge": "odd",
+   "module": "double",
+   "part": "doubtful"
+  },
+  "ef26c8fc-32b2-49ab-b1ed-ddbf8e7378dc": {
+   "edge": "double",
+   "module": "double",
+   "part": "random"
+  },
+  "8de9e954-dc8d-468f-8dca-bae49e0ef081": {
+   "edge": "single",
+   "module": "single",
+   "part": "doubtful"
+  },
+  "a6664e2e-d9ae-4061-b290-a2685a1dea45": {
+   "edge": "single",
+   "module": "single",
+   "part": "doubtful"
+  },
+  "b32de2dc-e2ec-4ca4-8769-24c111fb8b9c": {
+   "edge": "single",
+   "module": "single",
+   "part": "random"
+  },
+  "59b5f224-ca82-426e-b0f0-14eb09e9d91f": {
+   "edge": "single",
+   "module": "single",
+   "part": "random"
+  },
+  "0c592559-86c5-4c4e-994a-6c255a614f60": {
+   "edge": "double",
+   "module": "double",
+   "part": "doubtful"
+  },
+  "6bd7a6dd-5863-44d0-9cf1-21940df72f24": {
+   "edge": "single",
+   "module": "single",
+   "part": "doubtful"
+  },
+  "28566824-7c09-45cd-8a6f-69a03d7d2b90": {
+   "edge": "double",
+   "module": "double",
+   "part": "random"
+  },
+  "38305a6d-b86f-41af-8f5d-b4b8f7f6d9df": {
+   "edge": "single",
+   "module": "single",
+   "part": "random"
+  },
+  "7fe5e2ef-4fb6-41b9-be17-1cd97e53805c": {
+   "edge": "double",
+   "module": "double",
+   "part": "doubtful"
+  },
+  "0d026129-f521-48eb-8cd9-b86a1a256fa3": {
+   "edge": "single",
+   "module": "single",
+   "part": "random"
+  }
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "about": "Settings of every module. 'all' holds for every sheet; a type's own value wins over it; the edition file (1st.json, 2nd.json) only says which sheets, which data and which parts exist. A type has a value here only when a test showed it needs one.",
+ "all": {
+  "cut": {"rough": "W/corner-finder/folds/rough-corners.json", "window_px": 600, "margin_px": 500, "margin_width": 2400, "edge_px": [190, 300]},
+  "type": {"double_from": 3, "odd_below": 6, "outer": 0.5, "broken": 0.05},
+  "net_corners": {"on": false, "folds": "W/corner-finder/folds/rough-corners.json"},
+  "corners": {"finder": "lines"},
+  "strips": {"out_px": 230, "in_px": 20, "over_px": 60},
+  "ticks": {"step": 0.1, "inset": 0.01, "tau": 3.0, "gate": -1.0},
+  "corner_km": {"on": false},
+  "km_box": {"on": false},
+  "box_numbers": {"on": false},
+  "own_print": {"on": false, "cells": "REPO/work/placement/inputs/catalogue-cells-1st.json", "shape": 0.9997, "px_per_km": 117.9, "sides": 0.0045, "skew": 0.01, "cut_px": 40},
+  "place": {"printed_shape": 0.01, "by_shape": true},
+  "decide": {"sides": 0.0045, "skew": 0.01, "shape": 0.02, "cut_px": 40, "ruler_km": 0.2, "tick_tries": 2, "tick_check": true, "record_km": 0.5, "tick_out_deg": 0.1, "box_px": 12},
+  "judge": {"titles": "REPO/work/placement/inputs/title-places.json", "title_km": 4, "sides": 0.0045, "skew": 0.01, "cut_px": 40, "ruler_km": 0.2, "box_px": 12, "pixel_shape": 0.9997, "tall": 117.9, "neighbours": false, "snap_km": 0.5, "scan_groups": "RUN/scan-groups.json", "scale_tol": 0.05, "scale_xy": 0.02, "line_km": [0.3, 2.5]},
+  "verdict": {"titles": "REPO/work/placement/inputs/title-places.json", "title_km": 4, "sides": 0.0045, "skew": 0.01, "cut_px": 40, "ruler_km": 0.2, "box_px": 12, "pixel_shape": 0.9997, "tall": 117.9, "neighbours": true, "snap_km": 0.5, "scan_groups": "RUN/scan-groups.json", "scale_tol": 0.05, "scale_xy": 0.02, "line_km": [0.3, 2.5]}
+ },
+ "types": {"single": {}, "double": {"net_corners": {"on": true}, "corners": {"finder": "network"}, "corner_km": {"on": true}, "km_box": {"on": true}, "box_numbers": {"on": true}, "own_print": {"on": true}}, "odd": {}}
+}

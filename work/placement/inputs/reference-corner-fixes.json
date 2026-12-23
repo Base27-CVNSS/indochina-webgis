@@ -1,0 +1,75 @@
+{
+ "about": "Corners of the reference run 2026-12-16-corpus-o put right by blind clicks (docs/research/blind-clicks-reference.md). The place clicked, not any finder's answer. For scoring only: no module may read it.",
+ "sheets": {
+  "14d25f66-bc76-4f3d-8812-5c4df694deac": {
+   "NW": {
+    "click": [
+     322,
+     598
+    ],
+    "was": [
+     322.74871726366223,
+     621.0002116360206
+    ]
+   }
+  },
+  "d51c7031-b35a-4f11-8085-66bbcb4aed54": {
+   "SE": {
+    "click": [
+     4731,
+     6557
+    ],
+    "was": [
+     4701.999785197517,
+     6558.999913304865
+    ]
+   }
+  },
+  "41fbee2b-35bd-4791-8e97-06ed8213387d": {
+   "NE": {
+    "click": [
+     4746.5,
+     563.5
+    ],
+    "was": [
+     4740.751393491977,
+     613.2078465368497
+    ]
+   }
+  },
+  "73beda89-8d01-491f-ae5e-db14163cb7a7": {
+   "NE": {
+    "click": [
+     4864.5,
+     654.5
+    ],
+    "was": [
+     4863.004362435209,
+     639.2483393408559
+    ]
+   },
+   "SW": {
+    "click": [
+     325.5,
+     6718.5
+    ],
+    "was": [
+     308.00533816720474,
+     6735.000004112377
+    ]
+   }
+  },
+  "e60aef9c-381a-4e1e-863f-a5a4704ba6cb": {
+   "NE": {
+    "click": [
+     4734.5,
+     581
+    ],
+    "was": [
+     4735.000299455708,
+     602.252378085737
+    ]
+   }
+  }
+ }
+}

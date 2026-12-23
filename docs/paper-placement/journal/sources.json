@@ -1,0 +1,243 @@
+{
+ "single edge": {
+  "south, earlier": {
+   "records": 58,
+   "both_periods": 7,
+   "revised": 0,
+   "automatic": [
+    42,
+    26,
+    962
+   ],
+   "points": [
+    53,
+    37,
+    1103
+   ]
+  },
+  "south, survey": {
+   "records": 29,
+   "both_periods": 3,
+   "revised": 26,
+   "automatic": [
+    18,
+    0,
+    138
+   ],
+   "points": [
+    17,
+    2,
+    219
+   ]
+  },
+  "elsewhere, earlier": {
+   "records": 26,
+   "both_periods": 12,
+   "revised": 0,
+   "automatic": [
+    26,
+    3,
+    230
+   ],
+   "points": [
+    20,
+    5,
+    255
+   ]
+  },
+  "elsewhere, later": {
+   "records": 50,
+   "both_periods": 0,
+   "revised": 0,
+   "automatic": [
+    49,
+    0,
+    90
+   ],
+   "points": [
+    45,
+    4,
+    132
+   ]
+  },
+  "elsewhere, survey": {
+   "records": 71,
+   "both_periods": 5,
+   "revised": 39,
+   "automatic": [
+    66,
+    0,
+    107
+   ],
+   "points": [
+    41,
+    2,
+    157
+   ]
+  },
+  "elsewhere, none": {
+   "records": 1,
+   "both_periods": 0,
+   "revised": 0,
+   "automatic": [
+    0,
+    0,
+    null
+   ],
+   "points": [
+    1,
+    1,
+    1123
+   ]
+  }
+ },
+ "relief, over 250 m from the shift": {
+  "south, earlier": [
+   9,
+   7
+  ],
+  "elsewhere, earlier": [
+   15,
+   3
+  ],
+  "south, later": [
+   0,
+   0
+  ],
+  "elsewhere, later": [
+   34,
+   1
+  ],
+  "south, undated": [
+   0,
+   0
+  ],
+  "elsewhere, undated": [
+   0,
+   0
+  ],
+  "south, survey": [
+   4,
+   0
+  ],
+  "elsewhere, survey": [
+   63,
+   2
+  ],
+  "south, none": [
+   0,
+   0
+  ],
+  "elsewhere, none": [
+   0,
+   0
+  ]
+ },
+ "south, survey, all edges, automatic": [
+  60,
+  0,
+  124
+ ],
+ "p, points, earlier v survey": {
+  "south": 3.6266831458696525e-05,
+  "elsewhere": 0.03296108898239757
+ },
+ "p, relief, earlier v rest": 2.218655721741302e-06,
+ "hand only": {
+  "single": {
+   "settled": [
+    11,
+    2,
+    267
+   ],
+   "not settled": [
+    13,
+    8,
+    1123
+   ],
+   "typical, automatic and settled": 135
+  },
+  "double": {
+   "settled": [
+    35,
+    0,
+    172
+   ],
+   "not settled": [
+    22,
+    8,
+    504
+   ],
+   "typical, automatic and settled": 109
+  },
+  "odd": {
+   "settled": [
+    1,
+    0,
+    146
+   ],
+   "not settled": [
+    2,
+    1,
+    4905
+   ],
+   "typical, automatic and settled": 94
+  },
+  "all": {
+   "settled": [
+    47,
+    2,
+    188
+   ],
+   "not settled": [
+    37,
+    17,
+    557
+   ],
+   "typical, automatic and settled": 116
+  }
+ },
+ "not settled": [
+  "03d09a78-2197-4762-ac79-f0c85962eba1",
+  "0576d9eb-38d0-4ca0-bae6-fa4a4bfb2fea",
+  "269eb049-dbfa-4679-b1af-a2fe58bdffa0",
+  "26ab0e48-cd8c-4ab7-ad30-dc91cae40670",
+  "27325a7c-b4b1-46aa-9361-249a7a383ce4",
+  "28566824-7c09-45cd-8a6f-69a03d7d2b90",
+  "34d187dc-8046-4d01-998c-1276f54697bc",
+  "365cd561-0a3f-47a3-ae11-58f311ccbdb2",
+  "38305a6d-b86f-41af-8f5d-b4b8f7f6d9df",
+  "435063e2-5b8d-4a42-a8cd-d2b1e176592c",
+  "46410e03-6e71-4943-bdf7-da01063b9cd4",
+  "495ef497-0785-409f-bdaf-f09e22ca89b1",
+  "4d762955-14f8-4209-9e6e-7bd2e4cdcc1b",
+  "4e7cac73-256c-4231-8ed4-bd9057c137a6",
+  "59b5f224-ca82-426e-b0f0-14eb09e9d91f",
+  "5ae08c9c-2e97-4ea6-b5ef-6fc239be936d",
+  "5e00f655-6cd5-4383-9db6-11fc42d5f8fc",
+  "5f804e82-2ad6-4924-bf00-fee91291cc60",
+  "6bdd9ab8-22dd-460d-b511-0a29d5dd843f",
+  "6ef896bf-d4cf-4202-b402-7693d70154bc",
+  "86b44aba-9b6a-4d94-9d75-fca0ce3ef389",
+  "8c05c8f8-eb60-471e-a1ff-9e1ed694d6d9",
+  "8d33887c-7e7f-49dc-8c67-a1280bef9bb4",
+  "964a6bcc-c839-4bc4-a6e7-b2e8e4f7dd05",
+  "9931b535-4baa-4cfe-b9e1-eb45ce77d6e5",
+  "a5e4cf58-266f-4f43-bcc3-a6e9b517fc53",
+  "aa072191-861f-43a8-a1f3-c77baf5acc59",
+  "adcbef30-0861-4e37-a945-8c90d428b7e0",
+  "ae3c2983-9710-416b-82e6-7448c1414c78",
+  "b32de2dc-e2ec-4ca4-8769-24c111fb8b9c",
+  "bb1a2d57-a049-4bd8-9cc4-f5f04f0872db",
+  "c4963daf-5b8a-4448-a1d2-8fbebfafcbed",
+  "c5a6776f-79d6-47a2-81d6-fc5897f2bd8e",
+  "c92d6c6c-3998-490a-b0aa-6a7ff036d3d7",
+  "cf029676-c4d9-4552-ba71-720c530b702b",
+  "d4d4bb88-f2ac-42c8-856a-c048c781b1b6",
+  "f19d7c4c-c0f5-4974-999a-78a1769ab739"
+ ],
+ "settled over 600": [
+  "Banteai Srei (W)",
+  "Trapéang Chong (E)"
+ ]
+}

@@ -1,0 +1,25 @@
+120 sheets: {'placed': 103, 'placed now': 93, 'gained': 17, 'lost': 7}
+how: {'print and catalogue': 103}
+stops: {'S23 no number read': 3, 'S23 print and catalogue differ': 1, 'S10 opposite sides': 7, 'S23 numbers do not make a frame of this shape': 6, 'S3 corner declined': 2}
+RIGHT FAIL: 82 of 83 within 100 m, median 11 m; over: [(101, 'Bac-Ninh (W)', '8fcd3ac5')]
+SAFE met: 0 wrong of 720 planted cells
+ENOUGH met: 103 placed, 93 needed
+as a second route: 15 more (5 needed); another frame than now: []
+gained:
+  ('Muong Phalane (E)', '09a93bb7', 'print and catalogue', 'None m', ['S12', 'S20'], "2 m from the catalogue's place")
+  ('Bac-Kan (W)', '287d7a08', 'print and catalogue', '5 m', ['S20', 'S21'], "5 m from the catalogue's place")
+  ('Tuyên-Quang (W)', '2af5a166', "print and catalogue, one number left out: ('SE', False, 929.0)", 'None m', ['S12', 'S20'], "3 m from the catalogue's place")
+  ('Tourakom (W)', '3736d5e0', 'print and catalogue', 'None m', ['S12', 'S20'], "3 m from the catalogue's place")
+  ('Luc-An-Chau (E)', '488d9453', 'print and catalogue', 'None m', ['S12', 'S20'], "3 m from the catalogue's place")
+  ('Dong-Hoi (W)', '50689317', 'print and catalogue', '10 m', ['S20'], "8 m from the catalogue's place")
+  ('Lang Son (E)', '5300b1fc', 'print and catalogue', 'None m', ['S20'], "8 m from the catalogue's place")
+  ('Dong-Hoi (E)', '5f804e82', 'print and catalogue', 'None m', ['S12', 'S20'], "8 m from the catalogue's place")
+  ('Són La (W)', '6783fbf2', 'print and catalogue', '14 m', ['S20'], "4 m from the catalogue's place")
+  ('Muong-Phine (E)', '826a2182', 'print and catalogue', '14 m', ['S20'], "6 m from the catalogue's place")
+  ('Muong-Vène (W)', '83501380', 'print and catalogue', '9 m', ['S20'], "3 m from the catalogue's place")
+  ('Tuyên-Quang (E)', '8777bf20', 'print and catalogue', 'None m', ['S12', 'S20'], "4 m from the catalogue's place")
+  ('Bac-Ninh (W)', '8fcd3ac5', 'print and catalogue', '101 m', ['S20', 'S21'], "5 m from the catalogue's place")
+  ('Hà Giang (E)', 'b6db55fe', 'print and catalogue', '14 m', ['S20'], "3 m from the catalogue's place")
+  ('Thanh-Ba (W)', 'c6e8df0d', 'print and catalogue', 'None m', ['S20'], "3 m from the catalogue's place")
+  ('Bac-Ninh (E)', 'd09fc5ba', 'print and catalogue', '18 m', ['S20'], "5 m from the catalogue's place")
+  ('Dô-Son (W)', 'e19c409d', 'print and catalogue', 'None m', ['S12', 'S20'], "7 m from the catalogue's place")

@@ -1,0 +1,169 @@
+{
+ "B_too_few_only": {
+  "n": 19,
+  "with_ref": 17,
+  "right": 16,
+  "wrong": 1,
+  "wrong_sheets": {
+   "Mahaxay (W)": 1924
+  },
+  "no_ref": 2
+ },
+ "B_outside_only": {
+  "n": 14,
+  "with_ref": 12,
+  "right": 2,
+  "wrong": 10,
+  "wrong_sheets": {
+   "Mu Gia (E)": 1908,
+   "Ron (E)": 2138,
+   "Tang Phloch (W)": 25425,
+   "Plei Ku (W)": 2181,
+   "Pak Hin Boun (W)": 1915,
+   "Tang Phloch (E)": 25410,
+   "Mu Gia (W)": 1990,
+   "Ban-Poung (E)": 1734,
+   "Pak Hin Boun (E)": 1880,
+   "Mahaxay (E)": 1837
+  },
+  "no_ref": 2
+ },
+ "B_outside_any": {
+  "n": 27,
+  "with_ref": 21,
+  "right": 4,
+  "wrong": 17,
+  "wrong_sheets": {
+   "Mu Gia (E)": 1908,
+   "Phnom Leach": 1372,
+   "Than-Poun (W)": 295,
+   "Mon-Cay (E)": 134,
+   "Poste du Lac": 1161,
+   "Ron (E)": 2138,
+   "Pursat (E)": 587,
+   "Thanh-Ba (E)": 123,
+   "Tang Phloch (W)": 25425,
+   "Plei Ku (W)": 2181,
+   "Pak Hin Boun (W)": 1915,
+   "Tang Phloch (E)": 25410,
+   "Mu Gia (W)": 1990,
+   "Ban-Poung (E)": 1734,
+   "Luân Châu": 2254,
+   "Pak Hin Boun (E)": 1880,
+   "Mahaxay (E)": 1837
+  },
+  "no_ref": 6
+ },
+ "A_s3_only": {
+  "n": 14,
+  "with_ref": 12,
+  "right": 7,
+  "wrong": 5,
+  "wrong_sheets": {
+   "Pailin (E)": 115,
+   "Pailin (W)": 134,
+   "Dong-Van (E)": 116,
+   "Than-Poun (E)": 121,
+   "Pho Bình Gia (W)": 109
+  },
+  "no_ref": 2
+ },
+ "A_s3_with_other": {
+  "n": 27,
+  "with_ref": 17,
+  "right": 4,
+  "wrong": 13,
+  "wrong_sheets": {
+   "Kampot (E)": 221,
+   "Muong-Tè (W)": 110,
+   "Phnom Leach": 1372,
+   "Than-Poun (W)": 295,
+   "Mon-Cay (E)": 134,
+   "Pursat (E)": 587,
+   "Thanh-Ba (E)": 123,
+   "Ron (W)": 1627,
+   "Dong-Van (W)": 229,
+   "Luân Châu": 2254,
+   "Trapéang Chong (E)": 735,
+   "Ban-Calan (W)": 112,
+   "Phnom Deck (E)": 641
+  },
+  "no_ref": 10
+ },
+ "A_hide_one": {
+  "offset_m": [
+   -699486.3381736043,
+   -1000027.1251598678
+  ],
+  "n": 1016,
+  "sheets": 254,
+  "within_100": 1007,
+  "share": 0.9911417322834646,
+  "median_m": 31.94667127216683,
+  "p95_m": 77.07926496034925,
+  "worst": [
+   [
+    108,
+    "Muong Het (E)",
+    "SW"
+   ],
+   [
+    105,
+    "Muong Het (E)",
+    "NW"
+   ],
+   [
+    105,
+    "Muong Het (E)",
+    "NE"
+   ],
+   [
+    104,
+    "Pha Bo (E)",
+    "NE"
+   ],
+   [
+    104,
+    "Lao-Bao (E)",
+    "SE"
+   ]
+  ]
+ },
+ "C_s10_2nd": {
+  "n": 27,
+  "with_ref": 13,
+  "right": 2,
+  "wrong": 11,
+  "wrong_sheets": {
+   "Kampot (E)": 221,
+   "Phnom Leach": 1372,
+   "Than-Poun (W)": 295,
+   "Mon-Cay (E)": 134,
+   "Poste du Lac": 1161,
+   "Pursat (E)": 587,
+   "Ron (W)": 1627,
+   "Dong-Van (W)": 229,
+   "Luân Châu": 2254,
+   "Trapéang Chong (E)": 735,
+   "Phnom Deck (E)": 641
+  },
+  "no_ref": 14
+ },
+ "C_s10_1st": {
+  "n": 11,
+  "with_ref": 4,
+  "right": 2,
+  "wrong": 2,
+  "wrong_sheets": {
+   "Stung - Treng (W)": [
+    1664.3,
+    34.0
+   ],
+   "Hanoi (W)": [
+    3548.6,
+    75.9
+   ]
+  },
+  "no_ref": 7
+ }
+}

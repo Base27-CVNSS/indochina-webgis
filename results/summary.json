@@ -1,0 +1,85 @@
+{
+ "run": "modules-2026-12-23-a",
+ "records": 579,
+ "measured": 472,
+ "placed_and_measured": 447,
+ "shift": [
+  505.0,
+  -13.0
+ ],
+ "shift_95": [
+  [
+   497.0,
+   -24.0
+  ],
+  [
+   516.0,
+   -3.0
+  ]
+ ],
+ "shift_mean": [
+  570.0,
+  -36.0
+ ],
+ "shift_by": {
+  "1st": [
+   503.9,
+   -4.2
+  ],
+  "2nd": [
+   507.1,
+   -20.2
+  ],
+  "single": [
+   519.4,
+   -9.2
+  ],
+  "double": [
+   499.2,
+   -16.9
+  ]
+ },
+ "displacement_left": {
+  "none": 519,
+  "survey 1931": 167,
+  "flag tower": 92,
+  "earlier value": 95,
+  "used": 91
+ },
+ "median_error": 111.7546839400188,
+ "median_error_95": [
+  107.1,
+  120.3
+ ],
+ "up_to_200": 389,
+ "up_to_600": 441,
+ "over_600": 31,
+ "printed_origin": {
+  "median": 513.5172830587107,
+  "p5_95": [
+   422.0,
+   1192.0
+  ],
+  "up_to_625": 415
+ },
+ "closer_after": 464,
+ "held_out_half": {
+  "median": 112.99444378121902,
+  "p5_95": [
+   106.6,
+   120.1
+  ]
+ },
+ "rivers_v_relief": {
+  "sheets": 411,
+  "median": 91.2414379544733
+ },
+ "planted": {
+  "cases": 120,
+  "measured": 116,
+  "within_150": 115,
+  "median": 14.291250786044913,
+  "p90": 33.278410202416445,
+  "largest": 419.95044561643186
+ }
+}

@@ -1,0 +1,151 @@
+edition	sheet	category	reference_run	reference_how	signals
+2nd	Anlong Veng (E)	D ticks/catalogue disagree (hard core)	lost	automatic	S7 catalogue mismatch
+2nd	Bac-Kan (W)	B tick check: too few / outside	lost	automatic	S20 ticks vs frame: too few ticks
+2nd	Bac-Ninh (E)	B tick check: too few / outside	lost	automatic	S20 ticks vs frame: too few ticks
+2nd	Bac-Ninh (W)	A corner declined (finder)	lost	automatic	S3 corner declined; S20 ticks vs frame: outside
+2nd	Bai-Thuong (E)	B tick check: too few / outside	lost	automatic	S20 ticks vs frame: outside
+2nd	Bai-Thuong (W)	B tick check: too few / outside	lost	automatic	S20 ticks vs frame: too few ticks
+2nd	Ban Khana (W)	D ticks/catalogue disagree (hard core)	never		S12 ticks vs catalogue; S20 ticks vs frame: too few ticks
+2nd	Ban Mé Thuot (E)	C opposite sides disagree (bad corner)	never		S10 opposite sides
+2nd	Ban-Calan (E)	A corner declined (finder)	never		S3 corner declined; S10 opposite sides; S12 ticks vs catalogue; S20 ticks vs frame: too few ticks
+2nd	Ban-Calan (W)	A corner declined (finder)	lost	automatic	S3 corner declined; S20 ticks vs frame: too few ticks
+2nd	Ban-Poung (E)	B tick check: too few / outside	lost	automatic	S20 ticks vs frame: outside
+2nd	Banteai Srei (E)	D ticks/catalogue disagree (hard core)	never		S7 catalogue mismatch; S12 ticks vs catalogue; S20 ticks vs frame: too few ticks
+2nd	Banteai Srei (W)	D ticks/catalogue disagree (hard core)	never		S12 ticks vs catalogue; S20 ticks vs frame: too few ticks
+2nd	Bao-Lac (W)	B tick check: too few / outside	lost	automatic	S20 ticks vs frame: outside
+2nd	Beng Lovéa (E)	B tick check: too few / outside	lost	automatic	S20 ticks vs frame: too few ticks
+2nd	Bi-Nhi (W)	C opposite sides disagree (bad corner)	never		S10 opposite sides
+2nd	Cam Pha ouest (W)	B tick check: too few / outside	never		S20 ticks vs frame: too few ticks
+2nd	Diên Biên Phu (W)	A corner declined (finder)	lost	automatic	S3 corner declined; S10 opposite sides; S20 ticks vs frame: outside
+2nd	Dong-Hoi (E)	D ticks/catalogue disagree (hard core)	never		S12 ticks vs catalogue
+2nd	Dong-Hoi (W)	B tick check: too few / outside	lost	automatic	S20 ticks vs frame: too few ticks
+2nd	Dong-Van (E)	A corner declined (finder)	lost	automatic	S3 corner declined
+2nd	Dong-Van (W)	A corner declined (finder)	lost	automatic	S3 corner declined; S10 opposite sides
+2nd	Dô-Son (W)	B tick check: too few / outside	never		S20 ticks vs frame: too few ticks
+2nd	Ha-Lang (W)	A corner declined (finder)	never		S3 corner declined; S10 opposite sides
+2nd	Hà Giang (E)	A corner declined (finder)	lost	automatic	S3 corner declined; S20 ticks vs frame: too few ticks
+2nd	Hà Giang (W)	A corner declined (finder)	lost	automatic	S3 corner declined; S10 opposite sides
+2nd	Kampot (E)	A corner declined (finder)	lost	automatic	S3 corner declined; S10 opposite sides
+2nd	Khong (W)	D ticks/catalogue disagree (hard core)	never		S7 catalogue mismatch; S12 ticks vs catalogue; S20 ticks vs frame: too few ticks
+2nd	Kompong Chhnang (E)	B tick check: too few / outside	lost	automatic	S20 ticks vs frame: too few ticks
+2nd	Kompong-Cham (E)	B tick check: too few / outside	lost	automatic	S20 ticks vs frame: too few ticks
+2nd	Kompong-Cham (W)	A corner declined (finder)	never		S3 corner declined; S10 opposite sides; S20 ticks vs frame: outside
+2nd	Kralanh (E)	D ticks/catalogue disagree (hard core)	never		S12 ticks vs catalogue; S20 ticks vs frame: too few ticks
+2nd	Kralanh (W)	D ticks/catalogue disagree (hard core)	never		S7 catalogue mismatch; S10 opposite sides; S12 ticks vs catalogue; S20 ticks vs frame: too few ticks
+2nd	Kratié (E)	B tick check: too few / outside	lost	automatic	S20 ticks vs frame: too few ticks
+2nd	Krau Chmar (E)	B tick check: too few / outside	lost	automatic	S20 ticks vs frame: too few ticks
+2nd	Lang Son (E)	A corner declined (finder)	never		S3 corner declined; S12 ticks vs catalogue; S20 ticks vs frame: outside
+2nd	Lang Son (W)	A corner declined (finder)	lost	automatic	S3 corner declined
+2nd	Lao-Kay (E)	B tick check: too few / outside	lost	automatic	S20 ticks vs frame: too few ticks
+2nd	Lao-Kay (W)	A corner declined (finder)	lost	automatic	S3 corner declined
+2nd	Lovéa (E)	A corner declined (finder)	lost	automatic	S3 corner declined
+2nd	Luc-An-Chau (E)	D ticks/catalogue disagree (hard core)	never		S12 ticks vs catalogue; S20 ticks vs frame: too few ticks
+2nd	Luc-An-Chau (W)	B tick check: too few / outside	lost	automatic	S20 ticks vs frame: too few ticks
+2nd	Luân Châu	A corner declined (finder)	lost	automatic	S3 corner declined; S10 opposite sides; S20 ticks vs frame: outside
+2nd	Mahaxay (E)	B tick check: too few / outside	lost	automatic	S20 ticks vs frame: outside
+2nd	Mahaxay (W)	B tick check: too few / outside	lost	automatic	S20 ticks vs frame: too few ticks
+2nd	Mon-Cay (E)	A corner declined (finder)	lost	automatic	S3 corner declined; S10 opposite sides; S20 ticks vs frame: outside
+2nd	Mu Gia (E)	B tick check: too few / outside	lost	automatic	S20 ticks vs frame: outside
+2nd	Mu Gia (W)	B tick check: too few / outside	lost	automatic	S20 ticks vs frame: outside
+2nd	Muong Phalane (E)	D ticks/catalogue disagree (hard core)	never		S12 ticks vs catalogue; S20 ticks vs frame: too few ticks
+2nd	Muong-Tè (E)	A corner declined (finder)	lost	automatic	S3 corner declined
+2nd	Muong-Tè (W)	A corner declined (finder)	lost	automatic	S3 corner declined; S20 ticks vs frame: too few ticks
+2nd	Muong-Vène (W)	B tick check: too few / outside	lost	automatic	S20 ticks vs frame: too few ticks
+2nd	Pa-Kha (E)	A corner declined (finder)	never		S3 corner declined; S10 opposite sides
+2nd	Pa-Kha (W)	A corner declined (finder)	never		S3 corner declined
+2nd	Pailin (E)	A corner declined (finder)	lost	automatic	S3 corner declined
+2nd	Pailin (W)	A corner declined (finder)	lost	automatic	S3 corner declined
+2nd	Pak Hin Boun (E)	B tick check: too few / outside	lost	automatic	S20 ticks vs frame: outside
+2nd	Pak Hin Boun (W)	B tick check: too few / outside	lost	automatic	S20 ticks vs frame: outside
+2nd	Pak-Seng (W)	B tick check: too few / outside	lost	automatic	S20 ticks vs frame: too few ticks
+2nd	Paksane (W)	A corner declined (finder)	never		S3 corner declined
+2nd	Phnom Deck (E)	A corner declined (finder)	lost	automatic	S3 corner declined; S10 opposite sides
+2nd	Phnom Leach	A corner declined (finder)	lost	automatic	S3 corner declined; S10 opposite sides; S20 ticks vs frame: outside
+2nd	Phnom Penh (E)	B tick check: too few / outside	lost	automatic	S20 ticks vs frame: too few ticks
+2nd	Pho Bình Gia (W)	A corner declined (finder)	lost	automatic	S3 corner declined
+2nd	Phong Thô (E)	A corner declined (finder)	lost	automatic	S3 corner declined
+2nd	Phong Thô (W)	A corner declined (finder)	lost	automatic	S3 corner declined
+2nd	Phong-Saly (W)	A corner declined (finder)	lost	automatic	S3 corner declined
+2nd	Phsar Oudong (E)	A corner declined (finder)	never		S3 corner declined; S20 ticks vs frame: too few ticks
+2nd	Phsar Oudong (W)	A corner declined (finder)	never		S3 corner declined; S10 opposite sides; S20 ticks vs frame: outside
+2nd	Phu Diên Châu (E)	B tick check: too few / outside	never		S20 ticks vs frame: outside
+2nd	Phu Diên Châu (W)	D ticks/catalogue disagree (hard core)	never		S12 ticks vs catalogue; S20 ticks vs frame: too few ticks
+2nd	Plei Ku (W)	B tick check: too few / outside	lost	automatic	S20 ticks vs frame: outside
+2nd	Poste du Lac	C opposite sides disagree (bad corner)	lost	automatic	S10 opposite sides; S20 ticks vs frame: outside
+2nd	Pursat (E)	A corner declined (finder)	lost	automatic	S3 corner declined; S10 opposite sides; S20 ticks vs frame: outside
+2nd	Quan-Ba (E)	A corner declined (finder)	never		S3 corner declined; S10 opposite sides
+2nd	Qui Nhon (W)	B tick check: too few / outside	lost	automatic	S20 ticks vs frame: too few ticks
+2nd	Ron (E)	B tick check: too few / outside	lost	automatic	S20 ticks vs frame: outside
+2nd	Ron (W)	A corner declined (finder)	lost	automatic	S3 corner declined; S10 opposite sides; S11b shape vs record; S20 ticks vs frame: too few ticks
+2nd	Savannakhet	B tick check: too few / outside	never		S20 ticks vs frame: outside
+2nd	Svay-Rieng (E)	D ticks/catalogue disagree (hard core)	never		S12 ticks vs catalogue; S20 ticks vs frame: too few ticks
+2nd	Són-La (E)	B tick check: too few / outside	lost	automatic	S20 ticks vs frame: too few ticks
+2nd	Tang Phloch (E)	B tick check: too few / outside	lost	automatic	S20 ticks vs frame: outside
+2nd	Tang Phloch (W)	B tick check: too few / outside	lost	automatic	S20 ticks vs frame: outside
+2nd	Than-Poun (E)	A corner declined (finder)	lost	automatic	S3 corner declined
+2nd	Than-Poun (W)	A corner declined (finder)	lost	automatic	S3 corner declined; S10 opposite sides; S20 ticks vs frame: outside
+2nd	Thanh-Ba (E)	A corner declined (finder)	lost	automatic	S3 corner declined; S20 ticks vs frame: outside
+2nd	Thanh-Ba (W)	A corner declined (finder)	never		S3 corner declined; S10 opposite sides; S12 ticks vs catalogue
+2nd	Thât Khê (E)	C opposite sides disagree (bad corner)	never		S10 opposite sides
+2nd	Tourakom (W)	A corner declined (finder)	never		S3 corner declined; S10 opposite sides; S20 ticks vs frame: too few ticks
+2nd	Trapéang Chong (E)	A corner declined (finder)	lost	automatic	S3 corner declined; S10 opposite sides
+2nd	Tuyên-Quang (E)	D ticks/catalogue disagree (hard core)	never		S10 opposite sides; S12 ticks vs catalogue; S20 ticks vs frame: too few ticks
+2nd	Tuyên-Quang (W)	D ticks/catalogue disagree (hard core)	never		S12 ticks vs catalogue
+2nd	Vang Vieng (W)	C opposite sides disagree (bad corner)	never		S10 opposite sides; S11b shape vs record; S20 ticks vs frame: outside
+2nd	Ya Li (E)	D ticks/catalogue disagree (hard core)	never		S7 catalogue mismatch; S20 ticks vs frame: too few ticks
+1st	Ban Sot (E)	G cell not read, no frame of its own	never		S15 cell not read; S17 no frame of its own
+1st	Ban-Poung	F typed by a person before (expected loss)	lost	typed frame	S15 cell not read; S17 no frame of its own
+1st	Battambang (E)	G cell not read, no frame of its own	never		S15 print contradicts catalogue cell; S17 no frame of its own
+1st	Battambang (W)	G cell not read, no frame of its own	lost	twin cell	S15 cell not read; S17 no frame of its own
+1st	Bô - Kham	F typed by a person before (expected loss)	lost	typed frame	S15 cell not read; S17 no frame of its own
+1st	Cao - Bang (W)	C opposite sides / shape disagree (bad corner)	never		S11b shape vs record
+1st	Cao -Bang (E)	C opposite sides / shape disagree (bad corner)	never		S11b shape vs record
+1st	Cap Pak - Loung	F typed by a person before (expected loss)	lost	typed frame	S19 print contradicts catalogue cell; S17 no frame of its own
+1st	Cua - Sot	F typed by a person before (expected loss)	lost	typed frame	S15 cell not read; S17 no frame of its own
+1st	Ha-Lang	F typed by a person before (expected loss)	lost	typed frame	S19 print contradicts catalogue cell; S17 no frame of its own
+1st	Hanoi (W)	C opposite sides / shape disagree (bad corner)	lost	automatic	S10 opposite sides; S14 scale vs edition
+1st	Haut - Donnaï	G cell not read, no frame of its own	never		S15 cell not read; S17 no frame of its own
+1st	Hon - Dau (E)	C opposite sides / shape disagree (bad corner)	lost	automatic	S10 opposite sides
+1st	Hon -Vat	F typed by a person before (expected loss)	lost	typed frame	S19 print contradicts catalogue cell; S17 no frame of its own
+1st	Hon-Gio	F typed by a person before (expected loss)	lost	typed frame	S19 print contradicts catalogue cell; S17 no frame of its own
+1st	Keng-Kabao	F typed by a person before (expected loss)	lost	typed frame	S15 cell not read; S17 no frame of its own
+1st	Kralanh (E)	H print contradicts catalogue cell	never		S19 print contradicts catalogue cell; S17 no frame of its own
+1st	Kralanh (W)	G cell not read, no frame of its own	never		S15 cell not read; S17 no frame of its own
+1st	Lang - Son (E)	F typed by a person before (expected loss)	lost	typed cell	S15 cell not read; S17 no frame of its own
+1st	Ma-Li-Po	F typed by a person before (expected loss)	lost	typed frame	S19 print contradicts catalogue cell; S17 no frame of its own
+1st	Mahaxay (E)	G cell not read, no frame of its own	lost	automatic	S15 cell not read; S17 no frame of its own
+1st	Mu-Gia (E)	C opposite sides / shape disagree (bad corner)	never		S10 opposite sides
+1st	Oudong (E)	C opposite sides / shape disagree (bad corner)	never		S15 print contradicts catalogue cell; S17 no frame of its own; S11b shape vs record
+1st	Oudong (W)	C opposite sides / shape disagree (bad corner)	never		S14 scale vs edition
+1st	Paksé	F typed by a person before (expected loss)	lost	typed frame	S15 cell not read; S17 no frame of its own
+1st	Phan - Rang (E)	C opposite sides / shape disagree (bad corner)	never		S11b shape vs record
+1st	Phan - Rang (W)	C opposite sides / shape disagree (bad corner)	never		S11b shape vs record
+1st	Phan - Thiet (W)	C opposite sides / shape disagree (bad corner)	never		S15 odd frame (off-lattice km); S17 no frame of its own; S11b shape vs record
+1st	Phan -Thiet (E)	C opposite sides / shape disagree (bad corner)	never		S15 odd frame (off-lattice km); S17 no frame of its own; S11b shape vs record
+1st	Pho Bình Gia (W)	C opposite sides / shape disagree (bad corner)	never		S10 opposite sides
+1st	Phu - Diên (E)	H print contradicts catalogue cell	never		S19 print contradicts catalogue cell; S17 no frame of its own
+1st	Phu - Diên (W)	H print contradicts catalogue cell	never		S19 print contradicts catalogue cell; S17 no frame of its own
+1st	Phu - Gia	F typed by a person before (expected loss)	lost	typed frame	S15 cell not read; S17 no frame of its own
+1st	Pnom Koulen (E)	H print contradicts catalogue cell	never		S19 print contradicts catalogue cell; S17 no frame of its own
+1st	Poulo-Gambir	F typed by a person before (expected loss)	lost	typed frame	S19 print contradicts catalogue cell; S17 no frame of its own
+1st	Quang Ngai	G cell not read, no frame of its own	never		S15 cell not read; S17 no frame of its own; S10 opposite sides
+1st	Qui - Nhon	F typed by a person before (expected loss)	lost	typed frame	S15 cell not read; S17 no frame of its own
+1st	Ron (W)	G cell not read, no frame of its own	never		S15 cell not read; S17 no frame of its own
+1st	Savannakhet	F typed by a person before (expected loss)	lost	typed frame	S19 print contradicts catalogue cell; S17 no frame of its own
+1st	Soukhouma	F typed by a person before (expected loss)	lost	typed frame	S15 cell not read; S17 no frame of its own
+1st	Stung - Treng (W)	C opposite sides / shape disagree (bad corner)	lost	automatic	S11b shape vs record; S10 opposite sides
+1st	Tchépone (E)	G cell not read, no frame of its own	lost	twin cell	S15 cell not read; S17 no frame of its own
+1st	Tchépone (W)	G cell not read, no frame of its own	lost	twin cell	S15 cell not read; S17 no frame of its own
+1st	Thakhek	G cell not read, no frame of its own	never		S15 cell not read; S17 no frame of its own
+1st	Thanh -Hoa (W)	C opposite sides / shape disagree (bad corner)	lost	automatic	S10 opposite sides
+1st	Thât- Khê (E)	C opposite sides / shape disagree (bad corner)	never		S10 opposite sides
+1st	Tourane (W)	C opposite sides / shape disagree (bad corner)	never		S10 opposite sides
+1st	Tuy -Hoa	F typed by a person before (expected loss)	lost	typed frame	S19 print contradicts catalogue cell; S17 no frame of its own
+1st	Van Trinh	F typed by a person before (expected loss)	lost	typed frame	S15 cell not read; S17 no frame of its own
+1st	Vang - Vieng (E)	H print contradicts catalogue cell	never		S19 print contradicts catalogue cell; S17 no frame of its own
+1st	Vang - Vieng (W)	C opposite sides / shape disagree (bad corner)	never		S15 print contradicts catalogue cell; S17 no frame of its own; S11b shape vs record; S10 opposite sides
+1st	Vientiane Ban Keun	E other	never		S3 fewer than 2 corners
+1st	Viêt - Trì (W)	C opposite sides / shape disagree (bad corner)	never		S10 opposite sides
+1st	Xieng - Khouang (W)	H print contradicts catalogue cell	never		S19 print contradicts catalogue cell; S17 no frame of its own
+1st	Xieng - Thouang (E)	H print contradicts catalogue cell	never		S19 print contradicts catalogue cell; S17 no frame of its own
+1st	Ya Li	F typed by a person before (expected loss)	lost	typed frame	S15 cell not read; S17 no frame of its own

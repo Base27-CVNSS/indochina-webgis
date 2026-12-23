@@ -1,0 +1,557 @@
+edition,sheet,name,group,blind_points,blind_error_m,doubted_points,river_offset_m,evidence
+1st,49d28930-8c4b-4970-8fa0-ccc0e2714599,An - Châu (E),machine,3,155,0,60,blind points
+1st,427427a1-7b44-49c7-96fe-34048cbdd20f,An -Châu (W),machine,0,,0,42,river check
+1st,9843602c-a0d1-41b9-9431-97a4579636a9,Angkor (E),machine,0,,0,106,river check
+1st,8d33887c-7e7f-49dc-8c67-a1280bef9bb4,Angkor (W),machine,3,454,0,,blind points
+1st,e178b85b-4722-461c-b006-7a11b541dc58,Ba -Xa (E),machine,0,,0,21,river check
+1st,58bb9367-2c02-42d5-96ca-498337bb7b5b,Ba -Xa (W),machine,0,,0,,none
+1st,87d9f32c-1c86-476b-af1f-ab62ecde50a2,Bac - Kan (E),machine,0,,0,0,river check
+1st,705f1ee9-7898-4567-934a-c98f4adb0c1e,Bac - Kan (W),machine,3,94,0,60,blind points
+1st,20ca3c18-d5a2-4f81-a94a-740599acd864,Bac - Ninh (E),machine,3,150,1,60,blind points
+1st,31831ade-c90c-4486-a6d0-eea57fc3515f,Bac - Ninh (W),machine,3,287,0,42,blind points
+1st,aa072191-861f-43a8-a1f3-c77baf5acc59,Ban - Mé - Thuot (E),machine,0,,0,121,river check
+1st,5e00f655-6cd5-4383-9db6-11fc42d5f8fc,Ban - Mé - Thuot (W),machine,0,,0,154,river check
+1st,d56304d8-2f43-4943-8827-2bef96277ff3,Ban - Tur (E),machine,3,171,0,85,blind points
+1st,910f8bed-20da-4633-9130-65bb73f1dafe,Ban - Tur (W),machine,3,300,0,60,blind points
+1st,46410e03-6e71-4943-bdf7-da01063b9cd4,Ban Sot (E),not in run,0,,0,,none
+1st,26ab0e48-cd8c-4ab7-ad30-dc91cae40670,Ban-Poung,typed or twin,3,553,0,,blind points
+1st,5ba27947-0a68-4175-b9f3-85a75336e4c0,Bao- Lac (E),machine,0,,0,60,river check
+1st,f364df16-c729-43cd-ad9c-85703085a684,Battambang (E),not in run,2,159,0,,blind points
+1st,dfc05a73-6f27-4b97-91c7-72c7d543d9af,Battambang (W),typed or twin,3,248,0,95,blind points
+1st,dc9a16f6-91da-4b95-91c6-1357d4a4bca9,Bong - Son (E),machine,0,,0,,none
+1st,a60d49f2-da90-4d3a-9bc1-02112f4860ab,Bong - Son (W),machine,0,,0,34,river check
+1st,e60aef9c-381a-4e1e-863f-a5a4704ba6cb,Borikhane (E),typed or twin,3,1212,2,108,blind points
+1st,b16b2c17-4d4d-458f-995c-ecd09d8589ba,Borikhane (W),typed or twin,3,107,0,,blind points
+1st,c5a6776f-79d6-47a2-81d6-fc5897f2bd8e,Bô - Kham,typed or twin,3,866,0,,blind points
+1st,cca5f602-655c-4528-a48c-8fd4b81b58ba,Cam - Link (E),machine,0,,0,134,river check
+1st,0823467d-5f04-44d7-8e90-b0dd7d8f804a,Cam- Ranh (W),machine,3,566,1,95,blind points
+1st,e7e21eb1-9ef8-4b7e-aa7b-990d84047f67,Can - Tho (W),machine,0,,0,95,river check
+1st,43b6937f-a42c-446e-b0a0-c5a79a38a454,Cao - Bang (W),not in run,0,,0,34,river check
+1st,9b425ee7-4a13-49f7-8948-8a2c9fa3b010,Cao -Bang (E),not in run,3,198,0,60,blind points
+1st,45d39f7a-750d-4f09-a002-b26fcad50eef,Cap Pak - Loung,typed or twin,3,194,0,,blind points
+1st,d86e53a5-038b-4586-ba36-457d236f221a,Cap St. Jacques (W),machine,0,,0,108,river check
+1st,84b6d9a2-fd5c-44ed-a2c1-2252261c01e3,Cheo - Reo (E),machine,3,233,0,108,blind points
+1st,c2291893-4d17-4370-a25e-075016f4db68,Cheo - Reo (W),machine,0,,0,54,river check
+1st,0cd26d16-2a68-4706-bc25-cd37cff90409,Cua - Sot,typed or twin,1,,0,,none
+1st,1acdba18-814c-431e-be1d-2dd78b26529d,Dalat (E),machine,0,,0,75,river check
+1st,dea7e283-8eff-4c6a-b9f2-9f23b1373be6,Dalat (W),machine,0,,0,95,river check
+1st,f9425582-3d97-4b2c-a2fe-8993b9c09f6a,Dong-Hoi (E),machine,1,,0,,none
+1st,0d8f077a-916a-49ad-a015-d99f1ddc0d0d,Dong-Hoi (W),machine,0,,0,176,river check
+1st,e2c531ea-7b66-49be-aac6-5de2b085baf6,Gia Ray (E),machine,0,,0,108,river check
+1st,9d2ddd65-c466-4aeb-9576-2c8164120ddf,Gia Ray (W),machine,0,,0,136,river check
+1st,a8d7f718-e5d5-4d1a-8862-dc74231dca44,Ha - Tiên (E),machine,0,,0,60,river check
+1st,e31a3d7e-ae24-478b-bd53-8b166b9ef834,Ha- Giang (E),typed or twin,3,190,0,95,blind points
+1st,b0c0941c-cee2-4641-8717-b0c1014422d0,Ha- Tiên (W),machine,0,,0,,none
+1st,74b3514d-0f39-4adf-b99d-45b293035646,Ha-Lang,typed or twin,3,277,1,76,blind points
+1st,a73229cf-7048-4228-8dbf-2724b5d6358f,Ha-Tinh (E),machine,0,,0,42,river check
+1st,8e6b5e5e-a0ea-417b-a31c-f0d5501969aa,Ha-Tinh (W),machine,0,,0,0,river check
+1st,7e18a262-cd46-4be7-841e-2667c097970a,Hai -Phong (E),machine,0,,0,171,river check
+1st,f6dad58d-cd7e-4ed5-9a2a-896cfd299d4e,Hai -Phong (W),machine,3,294,1,196,blind points
+1st,fb316eef-cc4c-4962-be72-998e45f7daa0,Hanoi (E),machine,3,102,0,0,blind points
+1st,79ec6c29-8051-4afa-9ef0-44c428f79395,Hanoi (W),machine,0,,0,67,river check
+1st,a5e4cf58-266f-4f43-bcc3-a6e9b517fc53,Haut - Donnaï,not in run,0,,0,,none
+1st,a05f4196-8fab-4229-87bc-e2e5d5222c92,Hon - Dau (E),machine,0,,0,,none
+1st,636afdbe-2d0d-4295-8a9f-6ce9ef025034,Hon - Quan (W),machine,0,,0,150,river check
+1st,5ae08c9c-2e97-4ea6-b5ef-6fc239be936d,Hon -Dau (W),machine,0,,0,,none
+1st,de1e5390-1eaf-4ebf-b247-ab7d290ab54d,Hon -Vat,typed or twin,1,,0,,none
+1st,cf029676-c4d9-4552-ba71-720c530b702b,Hon Quan (E),machine,0,,0,81,river check
+1st,14d25f66-bc76-4f3d-8812-5c4df694deac,Hon-Gio,typed or twin,2,70,0,,blind points
+1st,c450a73b-a98a-45c5-9a32-e24f12bb4b7c,Huong Khé (E),typed or twin,3,101,0,42,blind points
+1st,858bcf84-bd8b-4358-94d7-c39644c84276,Hué (E),machine,3,80,0,30,blind points
+1st,0b2a324d-9e75-439a-8554-2ece9c30ea0b,Hué (W),machine,0,,0,81,river check
+1st,6bc2c66d-d86e-4f51-8dae-8eff5e481dcd,Hà - Giang (W),machine,0,,0,,none
+1st,8d96b643-9a73-421c-ae92-67601fd3c4d6,Kam-Keut (W),machine,0,,0,127,river check
+1st,1cc1b0aa-5157-4ef0-af5f-5a991b130647,Ke - Bao (E),machine,0,,0,166,river check
+1st,2bb8c8a2-0a68-46f1-acb5-2d89759c2e7c,Ke - Bao (W),machine,0,,0,75,river check
+1st,a94ca672-522c-41db-af6b-079062652a28,Ke-Bang (E),machine,0,,0,54,river check
+1st,7fe5e2ef-4fb6-41b9-be17-1cd97e53805c,Keng-Kabao,typed or twin,3,116,0,34,blind points
+1st,d5048941-9e76-4054-9b8a-7dac86e679db,Khong (W),typed or twin,3,141,0,,blind points
+1st,fb91658a-b6f7-4b7a-80d5-c8db7d66a811,Kompong - Chhnang (E),machine,0,,0,30,river check
+1st,2ddb90d9-dfd6-4e82-89db-de7ff47a27a6,Kompong -Cham (W),not in run,2,67,0,,blind points
+1st,6d360ba3-fd14-4ee0-9228-1707dd57562b,Kompong Thom (E),machine,3,107,0,75,blind points
+1st,a2104ba5-a3d6-491b-b877-a91b56902a84,Kompong Thom (W),machine,0,,0,54,river check
+1st,60bc0dd7-fec5-4736-94b1-f26bcb233562,Kompong- Sralao (E),machine,0,,0,,none
+1st,78e814df-07ec-4006-85d3-cde3a70d9224,Kompong-Cham (E),machine,0,,0,,none
+1st,14b5e9c9-cfba-4764-881c-f5a6027138c6,Kon - tum (E),machine,2,614,1,,blind points
+1st,42fcdb33-d461-4285-af3d-dd07f49b236f,Kon - tum (W),machine,3,120,0,121,blind points
+1st,f834ac44-b644-48e6-90fe-d20032e45e60,Kralanh (E),not in run,0,,0,,none
+1st,3f82b037-dfbf-41d4-bb81-2b87874238bc,Kralanh (W),not in run,0,,0,,none
+1st,8fb1e1bf-e61d-4f82-8525-6456f18bd9ac,Krau - Chmar (W),machine,2,160,0,134,blind points
+1st,0ce803a8-8dcb-4aca-8b07-9ea60071e97e,Krau- Chmar (E),machine,0,,0,95,river check
+1st,5622d2fc-f2a7-4e47-8ee2-ef9b2009e838,Lai- Châu (W),machine,0,,0,34,river check
+1st,8ef5dcf3-e57f-458e-8185-46496f28bf87,Lai-Châu (E),machine,1,,0,62,river check
+1st,85cce041-aece-449d-9a19-20e4d74ba2aa,Lang - Son (E),typed or twin,3,70,0,42,blind points
+1st,7be8a136-5263-4e8c-9aea-5fdf712de542,Lang Son (W),machine,0,,0,127,river check
+1st,c8af856b-9d1f-4c2c-8054-b638fd28126d,Lao - Kay (E),machine,0,,0,76,river check
+1st,c8137f51-b9be-41d9-9e46-bdf79c278cb2,Lao - Kay (W),machine,0,,0,30,river check
+1st,41b944b2-ab0a-4604-947b-061956f01ee2,Lao -Bao (E),typed or twin,3,118,0,42,blind points
+1st,b9c9f624-e0a3-4e3a-8324-2e7437fcb16d,Lao -Bao (W),machine,3,268,0,67,blind points
+1st,f41b75cf-e555-47e4-bc7e-c0299db15622,Long - Xuyën (E),machine,2,133,0,85,blind points
+1st,40a63c9c-bae3-402e-b932-4f92660b56ff,Long - Xuyën (W),machine,3,397,0,75,blind points
+1st,683dad2d-faea-45f8-a848-aafc9bba2736,Luc- An - Chau (W),machine,0,,0,0,river check
+1st,9cbf096c-4c6a-41f3-a6d1-db27b601545e,Luc- An- Chau (E),machine,0,,0,75,river check
+1st,f982ae5a-f622-4919-8bba-5cbc25d384c9,Ma-Li-Po,typed or twin,3,820,0,127,blind points
+1st,8ccbd5b2-d31a-4e13-acd8-effd8d3303b8,Mahaxay (E),typed or twin,3,143,1,42,blind points
+1st,eaf942d9-470c-4adf-b12c-6597df607a16,Mahaxay (W),typed or twin,3,265,1,67,blind points
+1st,4bb33f0c-ce4a-46b5-b978-d606ac49b772,Mon - Cay (E),typed or twin,3,68,0,47,blind points
+1st,5cbd1eeb-199a-4856-9bbd-9bc5ca90f6a4,Mon - Cay (W),machine,3,127,0,60,blind points
+1st,41fbee2b-35bd-4791-8e97-06ed8213387d,Mu-Gia (E),not in run,0,,0,76,river check
+1st,6a797234-a42a-4534-ba4d-7b8a56f13eff,Mu-Gia (W),machine,0,,0,95,river check
+1st,bc6ee7e5-ae13-4d4d-b370-21a01fd4fa49,Muong - Het (E),machine,0,,0,124,river check
+1st,c5fe64ef-62fb-4e30-a525-166259681009,Muong - May (E),machine,0,,0,,none
+1st,54ad3ca5-27f6-48b4-8e3d-cd20c993c268,Muong - May (W),machine,3,652,0,216,blind points
+1st,2b8d670c-eca2-4c9a-9d0c-13eaa49a4936,Muong -Soui (E),machine,0,,0,175,river check
+1st,8c864114-fa2e-4b03-8195-c8abf44b90bd,Muong -Soui (W),machine,0,,0,128,river check
+1st,6b244862-b9c0-4d3c-af24-89f101c50665,Muong Hun Xieng Hung (W),not in run,2,54,0,64,blind points
+1st,53076632-dd16-4a70-ae0f-2a3878c93d6c,Muong- Phine (E),machine,3,258,0,108,blind points
+1st,b80a4119-2480-4aa6-937b-96b2f33894f2,Muong- Phine (W),typed or twin,3,108,0,67,blind points
+1st,01895e7a-033d-4263-b1b6-f582a1152802,My - Tho (W),machine,3,117,0,124,blind points
+1st,59e9bd38-a561-4701-b001-04c36e35ace6,Nam - Dinh (E),machine,0,,0,91,river check
+1st,4f388ac7-35b6-415e-90af-a0e05475b5be,Nam- Dinh (W),machine,0,,0,34,river check
+1st,a04a2c88-6847-4483-8694-752082101a2e,Nha - Trang (W),machine,3,168,0,85,blind points
+1st,bd2fc4d2-b2a9-4a45-9d81-28ae7b98488f,Oudong (E),not in run,2,56,0,218,blind points
+1st,28566824-7c09-45cd-8a6f-69a03d7d2b90,Oudong (W),not in run,0,,0,,none
+1st,c92d6c6c-3998-490a-b0aa-6a7ff036d3d7,Pa -Kha (E),machine,0,,0,,none
+1st,4891053d-8b36-4842-b705-1b7243c03d5d,Pa -Kha (W),machine,0,,0,95,river check
+1st,efe53260-9710-4513-b4af-8485e9c64f72,Pak - Song (W),machine,0,,0,128,river check
+1st,d60287ef-6904-49ab-8ec6-e24a648d25cb,Pak-Hin-Boun (E),machine,3,783,0,,blind points
+1st,73beda89-8d01-491f-ae5e-db14163cb7a7,Pak-Hin-Boun (W),machine,0,,0,,none
+1st,1e5b6160-ca9a-457a-aa6a-20cd31797b47,Pak-sane (W),machine,0,,0,319,river check
+1st,9f3d7f8f-e3b6-4222-a912-f012bccc9324,Paksane (E),machine,0,,0,,none
+1st,3a559e64-809b-4cad-a027-6142eca2270c,Paksé,typed or twin,3,438,1,42,blind points
+1st,1cc01b6d-fb57-41e9-82be-51b1ff4cf576,Pha-Lane (E),machine,3,56,0,,blind points
+1st,13c46626-ec75-4dbc-a117-fbb9fa85565e,Pha-Lane (W),machine,0,,0,106,river check
+1st,610c3bda-4307-4de1-80e6-5e673b7273f0,Phan - Rang (E),not in run,3,190,0,90,blind points
+1st,c657b26a-a144-492f-8c91-4b573e8955c9,Phan - Rang (W),not in run,0,,0,67,river check
+1st,a04bb796-19e4-4130-a47f-411400f5e085,Phan - Thiet (W),not in run,3,109,0,54,blind points
+1st,56264af3-3248-4382-83a4-62b753501e49,Phan -Thiet (E),not in run,0,,0,124,river check
+1st,c8f3ed4d-ff3d-4096-833e-656e6473a3ec,Phat -Diêm (W),machine,0,,0,62,river check
+1st,446bed8d-1934-4d8d-a13b-aa7849bab45a,Phat-Diêm (E),machine,1,,0,,none
+1st,5a12144b-a171-4d42-9b3e-484b58f72643,Phiafay (W),machine,0,,0,,none
+1st,86b44aba-9b6a-4d94-9d75-fca0ce3ef389,Phnom - Deck (W),machine,3,162,0,,blind points
+1st,db37ae35-e0ed-4dab-8449-070e79955de7,Phnom - Penh (E),machine,3,492,0,,blind points
+1st,8740fc58-5e41-4387-aa9f-66c9e0977644,Phnom -Penh (W),machine,0,,0,,none
+1st,19d4396c-6449-412e-ab17-c253351096f9,Pho Bình Gia (E),machine,0,,0,,none
+1st,d51c7031-b35a-4f11-8085-66bbcb4aed54,Pho Bình Gia (W),not in run,0,,0,170,river check
+1st,bb1a2d57-a049-4bd8-9cc4-f5f04f0872db,Phong - Thô (E),machine,3,516,0,,blind points
+1st,447742a8-a489-43a1-93c9-a4a41d07c10e,Phong - Thô (W),machine,0,,0,,none
+1st,83f3e6e6-405a-464e-a56b-1a1e8144083a,Phong -Saly (E),machine,1,,0,42,river check
+1st,79c1a4a8-a53d-474b-a3fc-9c2d79b95906,Phong -Saly (W),machine,3,268,0,21,blind points
+1st,3c3da051-3c82-451d-9d8f-3eb4d581affc,Phu - Diên (E),not in run,0,,0,21,river check
+1st,03cb6e47-b2a3-4716-a972-907bc9980f11,Phu - Diên (W),not in run,2,194,0,0,blind points
+1st,08d92d98-fbff-4e65-9e43-71d2613c8826,Phu - Gia,typed or twin,1,,0,,none
+1st,137019d6-29f3-48bf-90e2-a270eff533a0,Phu - My (W),machine,0,,0,90,river check
+1st,30ccc9f2-d0de-41fd-803e-7b4f1183d0b5,Phu - Nho-Quan (E),machine,3,42,0,21,blind points
+1st,d7e6d96e-d46a-4f93-b2f7-7dfdd949e67d,Phu - Nho-Quan (W),machine,3,95,0,45,blind points
+1st,487d48ce-4c9b-467f-80a7-e0f99cd03d65,Phu - Tinh - Gia (E),machine,3,57,0,30,blind points
+1st,744055c6-1e8d-4b66-ab98-68ca00bc9050,Phu - Tinh - Gia (W),machine,3,84,0,85,blind points
+1st,bc9767f2-e270-4b33-8a6b-af39a68f3372,Phu My (E),machine,3,131,0,42,blind points
+1st,4860f2ef-c283-4aca-9b9c-c2aba578eacd,Plaine des Jarres (E),typed or twin,3,396,0,182,blind points
+1st,0be89446-1689-4220-bb94-481a253e5937,Plaine des Jarres (W),typed or twin,3,172,0,67,blind points
+1st,9308ff93-2642-4e00-ae30-99ffd5a4522a,Pnom Koulen (E),not in run,2,183,0,,blind points
+1st,062006ba-0ae0-49be-9491-41eb8004baa8,Porong (E),machine,0,,0,,none
+1st,9e1da627-6092-41dc-ab4a-29d6e2612fb9,Porong (W),machine,1,,0,45,river check
+1st,b5f07444-4a4f-44ae-8c95-edd6e5cef875,Poulo - Canton (E),machine,0,,0,,none
+1st,d454fe24-da36-4cd9-be43-2c22925f3d17,Poulo - Canton (W),typed or twin,3,102,0,15,blind points
+1st,5b2d3c2f-3e04-4783-95f9-0fd0144415a1,Poulo-Gambir,typed or twin,2,191,0,,blind points
+1st,a38c46e8-1f07-4805-bbf7-7f04ad9a3b93,Prey - Veng (E),machine,0,,0,67,river check
+1st,0f858548-0542-454d-a8d8-4058492c1879,Prey - Veng (W),machine,0,,0,85,river check
+1st,49717028-2032-437e-a57e-c2732d6855a1,Quang Ngai,not in run,2,53,0,34,blind points
+1st,efb843b4-2230-4f0f-924c-7be00abdb335,Quang Tri (E),machine,0,,0,85,river check
+1st,79a34e70-836d-4691-8eec-3b5371feb925,Quang Tri (W),typed or twin,3,135,0,30,blind points
+1st,97cfe43a-7e91-4e8f-ac45-3d8559286c5b,Qui - Nhon,typed or twin,3,155,1,67,blind points
+1st,34ef3598-8406-4f43-b5cf-42373df0610f,Rach - Gia (W),machine,3,123,0,95,blind points
+1st,987e53c0-e9c0-421f-9794-98a6ab3fb4db,Rach- Gia (E),machine,3,115,0,150,blind points
+1st,711f723c-dd45-4852-b337-5b95d4c3400d,Ron (E),typed or twin,3,139,0,67,blind points
+1st,130371ca-84f2-4cdf-b327-682e6b039426,Ron (W),not in run,2,109,0,54,blind points
+1st,ce907fa2-17df-4fe0-974f-7cc5bb4797cb,Saigon -Thu-Duc (W),machine,3,133,0,127,blind points
+1st,d073eebe-bf59-469c-936f-0159b61ae3ba,Saravane (E),machine,0,,0,15,river check
+1st,185cc073-18a4-42be-826d-c6a02fb17277,Saravane (W),machine,3,266,0,75,blind points
+1st,75554cca-2864-463e-9a2e-5a436fa49af9,Savannakhet,typed or twin,3,168,0,,blind points
+1st,9a3a9b04-7ae9-4bc7-ba8f-016aef670fd6,Sisophon (E),machine,0,,0,75,river check
+1st,75bbffc7-a490-468c-bfd1-3e0f1f4f3ad4,Son - Tây (E),machine,0,,0,90,river check
+1st,3088c85a-4e5d-4adb-a6d9-400525506076,Son - Tây (W),machine,0,,0,62,river check
+1st,a2fd46f9-d765-45e5-92b1-dab46b29ba1e,Song- Khone (E),machine,0,,0,67,river check
+1st,737a720f-65f9-4649-bf14-449237014ba2,Song- Khone (W),machine,0,,0,195,river check
+1st,495ef497-0785-409f-bdaf-f09e22ca89b1,Soukhouma,typed or twin,3,213,0,21,blind points
+1st,6408a404-f8d3-425f-9d4f-1970903e6716,Stung - Treng (W),typed or twin,3,294,0,,blind points
+1st,3258f393-e69d-4621-af29-1191ce88851c,Són - La (E),machine,0,,0,60,river check
+1st,f38da67e-97fa-4049-9f0d-cac08ad81203,Són - La (W),machine,0,,0,45,river check
+1st,076e8bb9-2914-4502-a85f-8eaa6c12f73e,Tam - Ky (E),machine,0,,0,87,river check
+1st,21d9bfd5-4a1f-4773-a9c7-a047138e0f10,Tam - Ky (W),machine,3,135,0,85,blind points
+1st,f7100a99-105f-4327-bafc-0ba1e36b6ce2,Tchépone (E),typed or twin,2,352,1,91,blind points
+1st,5a9491f7-0a8e-46d1-bde5-69ce046335bc,Tchépone (W),typed or twin,2,431,1,34,blind points
+1st,0bde07b3-291c-4a51-9425-3610862a4b06,Thakhek,not in run,2,133,0,60,blind points
+1st,a3bf28bc-65ae-47db-9902-56dcc49e0f3a,Thanh -Hoa (W),machine,0,,0,90,river check
+1st,4113b924-8e24-4614-bfe2-3df752cf61ae,Thanh-Ba (E),machine,3,178,0,95,blind points
+1st,88670b1a-5d5f-4e6c-9eff-1173772aae76,Thanh-Ba (W),machine,3,64,1,67,blind points
+1st,cc43ed9f-86e1-4b7d-a48f-4c10f4259d81,Thanh-Hoa (E),machine,0,,0,67,river check
+1st,3d8d5d6c-4dd3-40a8-bbb7-0e28656d32cd,Thât- Khê (E),not in run,3,168,0,,blind points
+1st,c8d3e7fa-77a8-4f2c-ac41-0ceea7ba6cb3,Thât- Khê (W),machine,0,,0,30,river check
+1st,840d85cc-07b8-4b31-82b0-7e08e61d5c61,Tourane (E),machine,3,293,0,120,blind points
+1st,b3a2b6cf-fc44-4722-98a1-904cae863c8b,Tourane (W),not in run,2,254,0,188,blind points
+1st,09cbc4a5-dae2-41f1-ba3f-097106975994,Trang - Bang (W),machine,3,487,0,,blind points
+1st,3b1e9a6f-3d4e-4b69-95fd-f765a5461dba,Trang- Bang (E),machine,3,85,0,,blind points
+1st,c612a2a9-691c-4ba1-9520-0f38d3bfaf57,Tu - Lê (E),machine,3,63,0,67,blind points
+1st,bd61f95b-c548-4391-98fb-beb4147a84d1,Tu - Lê (W),machine,3,288,0,15,blind points
+1st,365cd561-0a3f-47a3-ae11-58f311ccbdb2,Tuy -Hoa,typed or twin,2,493,0,,blind points
+1st,331d201f-5d94-4635-9739-5dd326a4d496,Tuyên- Quang (E),machine,0,,0,30,river check
+1st,3c89705e-e390-4e29-9716-38282a775633,Tuyên-Quang (W),machine,3,81,0,75,blind points
+1st,28e5d86f-6a84-426b-a944-0f4c27c778eb,Tây - Ninh (E),machine,0,,0,85,river check
+1st,5454a767-0c05-4f9a-8d17-4db899c76569,Tây - Ninh (W),machine,0,,0,120,river check
+1st,a37f34c9-f0a2-4cf0-bc62-8be897a4c2ff,Van - Yên (E),machine,0,,0,30,river check
+1st,1c72e59e-9a04-460b-aabc-5d7a154df3db,Van - Yên (W),machine,0,,0,124,river check
+1st,d13824cc-ee41-49e8-bb2c-df77dcb32465,Van Trinh,typed or twin,2,64,0,,blind points
+1st,adcbef30-0861-4e37-a945-8c90d428b7e0,Vang - Vieng (E),not in run,2,3638,0,,blind points
+1st,17a0da3d-fd2f-4cb9-8ad1-e374d0081e17,Vang - Vieng (W),not in run,2,128,0,,blind points
+1st,d1704060-65df-4738-ad09-d4b95fa0ae84,Vientiane Ban Keun,not in run,0,,0,124,river check
+1st,f02210c2-f72d-46a9-9784-6b88c38ba536,Vinh (E),machine,0,,0,0,river check
+1st,fe62430e-0ba8-42e0-950c-59bb75a83cb8,Vinh (W),machine,0,,0,60,river check
+1st,a563ec9b-5c21-440d-9a2c-09bb33341f0b,Viêt - Trì (W),not in run,2,130,0,134,blind points
+1st,2d9602ee-408c-4cec-8ef2-d7539d42ddfe,Viêt- Trì (E),machine,3,89,0,30,blind points
+1st,7f2e5c30-65b7-44bf-8a4e-f52dc64ffa22,Xieng - Khouang (W),not in run,0,,0,499,river check
+1st,fe09ee69-a37a-48ae-a5f0-aac6df3212c3,Xieng - Thouang (E),not in run,0,,0,96,river check
+1st,fbe07d12-2977-48bd-a332-b40b159b7145,Xuyên- Moc (E),machine,0,,0,218,river check
+1st,4e7cac73-256c-4231-8ed4-bd9057c137a6,Xuyên- Moc (W),machine,3,99,0,105,blind points
+1st,03d09a78-2197-4762-ac79-f0c85962eba1,Ya Li,typed or twin,3,1408,0,,blind points
+1st,30905575-c341-4e31-84d7-68c42d8188f6,Yên - Minh (E),machine,2,222,0,181,blind points
+1st,97641c41-d1d4-406e-8882-2e5a5c4c1cda,Yên - Minh (W),machine,3,146,0,60,blind points
+1st,6e2228cc-8381-438e-ba77-15dd7d9662ba,Yên -Bay (W),machine,0,,0,67,river check
+1st,cbe53ed1-58c4-4123-9670-8a11dde97fc6,Yên-Bay (E),machine,3,69,0,85,blind points
+2nd,62fac952-29ea-4514-8a70-c75053234429,An Diêm (E),passed,0,,0,30,river check
+2nd,0c79071c-f21a-42cd-aeb6-f316bbae0779,An Diêm (W),warned,3,420,1,170,blind points
+2nd,f889bb60-3c3c-4b0e-b14b-69754e1afa15,An Khê (E),passed,3,96,0,75,blind points
+2nd,0549534c-7354-412e-a940-0932e765932f,An Khê (W),passed,3,198,0,0,blind points
+2nd,261c851c-4c2c-4243-8155-9a2dc201dd25,Anlong Veng (E),warned,0,,0,,none
+2nd,e4bde047-eb08-4db5-a7b2-c91464f63073,Attopeu (E),warned,3,1040,0,1148,blind points
+2nd,03d7e00d-4057-4585-a0da-dedccbb0a5cc,Attopeu (W),warned,3,1202,0,,blind points
+2nd,d7561735-d521-4aa7-ba74-de5b3e992789,Bac-Kan (E),passed,3,233,1,60,blind points
+2nd,287d7a08-d14e-4186-a0e3-e31c1456a4e2,Bac-Kan (W),passed,0,,0,42,river check
+2nd,d09fc5ba-d87e-4504-bb1d-e16c133cf4f7,Bac-Ninh (E),passed,0,,0,67,river check
+2nd,8fcd3ac5-7661-4284-9e43-d9dbcd5213fc,Bac-Ninh (W),passed,0,,0,42,river check
+2nd,8be2ff16-7f75-4f7c-aa18-56da5f04f88b,Bai-Thuong (E),passed,0,,0,30,river check
+2nd,8f06c5b2-807b-4501-9f5c-c2bedcde85c1,Bai-Thuong (W),passed,0,,0,42,river check
+2nd,a7902329-39c0-4ce2-939b-fda7dd57f9b8,Ban Don (E),passed,0,,0,90,river check
+2nd,6c598535-81ad-4fe9-8da6-61aa0ba7fe70,Ban Don (W),passed,0,,0,67,river check
+2nd,543d4a4b-49f2-4648-80a8-1464284136cb,Ban Keng Say (E),warned,3,1230,0,,blind points
+2nd,b0cc3cba-df54-42d8-80f0-5d9be95560ef,Ban Ko Kieng (E),warned,3,111,0,,blind points
+2nd,f9dd1cd4-018d-4b59-acfa-7d5536ceb55c,Ban Ko Kieng (W),warned,0,,0,150,river check
+2nd,69914af7-ac7d-41d4-b1ed-517f3a33fee9,Ban Mé Thuot (E),warned,3,264,1,60,blind points
+2nd,7dd84a36-b79a-4d9f-a5c4-c1aa2ffb7a6d,Ban Mé Thuot (W),rest,2,93,0,,blind points
+2nd,97d155e5-ebb5-4402-8c4d-4fdb5fe8ccd6,Ban Nam Bac (E),warned,0,,0,15,river check
+2nd,44176367-f159-472d-a9bd-6bd334a5737a,Ban Nam Bac (W),warned,2,176,0,81,blind points
+2nd,6daf5d5b-f23f-4b55-8e35-5296a07cf9a9,Ban Phone (E),warned,0,,0,,river patches disagree or far
+2nd,07d62603-5fe6-4c34-82eb-c7d5161eae4b,Ban Phone (W),warned,2,2199,0,,blind points
+2nd,59ccd22b-c179-467c-8e60-619554a72c13,Ban Song Kon (E),warned,2,484,0,,blind points
+2nd,2705faf5-537d-4786-90a6-c278779d03ac,Ban Song Kon (W),warned,3,480,0,,blind points
+2nd,10c5ebee-97b0-4dd8-a7f1-482442a60b9f,Ban Sot (E),warned,2,88,0,0,blind points
+2nd,634d132b-6b8e-47b2-87e2-37a3e3495c63,Ban Sot (W),warned,0,,0,85,river check
+2nd,5d96a9d6-db2c-4ce7-a759-acc458718712,Ban Taphane (E),passed,0,,0,67,river check
+2nd,f615ed7e-c125-4768-9820-9ec44dccddec,Ban Tur (E),passed,0,,0,95,river check
+2nd,d5482d05-911f-46dd-b02d-c0f85dae5abd,Ban Tur (W),passed,0,,0,272,river check
+2nd,db0171f6-564e-4d7c-94a6-cde0f8b4198f,Ban-Calan (E),passed,0,,0,30,river check
+2nd,dd424aed-fd34-4882-a2b7-6953ec6d82d9,Ban-Calan (W),passed,3,321,0,108,blind points
+2nd,bb385758-17f8-41bf-b5a9-1ca706a1966b,Ban-Poung (E),warned,0,,0,,none
+2nd,79ee184d-f9cc-435f-a5c9-23896d14930d,Banteai Srei (E),warned,3,1603,1,,blind points
+2nd,583fa8fd-e5d5-4ca8-aa46-43ef3781fca7,Banteai Srei (W),rest,2,2028,0,,blind points
+2nd,4f3addb2-6a27-48f6-a30e-bc848eb4b7ec,Bao-Lac (E),passed,2,247,0,87,blind points
+2nd,dd513b9b-d4de-439e-9a49-694827a647f6,Bao-Lac (W),passed,0,,0,67,river check
+2nd,9f4f3b60-0538-4605-a126-ec9dfe94a5b6,Bassac (W),passed,0,,0,150,river check
+2nd,7c7b90fa-a2ef-4978-8765-75127fc5b0a3,Battambang (E),passed,0,,0,81,river check
+2nd,3d8d139e-7609-4d57-94dc-733e35032ae6,Battambang (W),passed,0,,0,129,river check
+2nd,aa3c4bcb-9070-40dc-8ce0-9bd098429f28,Beng Lovéa (E),passed,0,,0,62,river check
+2nd,6ef896bf-d4cf-4202-b402-7693d70154bc,Beng Lovéa (W),passed,0,,0,95,river check
+2nd,435063e2-5b8d-4a42-a8cd-d2b1e176592c,Bi-Nhi (W),passed,0,,0,188,river check
+2nd,ae657f84-69bf-497a-8fac-0ecb0e95cea5,Blao (E),passed,0,,0,95,river check
+2nd,d1db5882-a158-43d8-8ae8-420b57f13919,Blao (W),warned,3,304,0,223,blind points
+2nd,cbc3475a-6518-49a6-a930-867fdacc6ca0,Bong Son (E),rest,0,,0,,none
+2nd,f1730eb8-f52f-483d-a00c-dc1d9e29e648,Bong Son (W),passed,0,,0,42,river check
+2nd,facf1520-9fbd-481c-914a-a7f55428972c,Borikhane (E),passed,3,131,0,42,blind points
+2nd,dcc604ec-7a19-4b8f-b850-88e2dd360c6b,Borikhane (W),passed,2,1114,0,75,blind points
+2nd,6bdd9ab8-22dd-460d-b511-0a29d5dd843f,Bun-Tai (E),rest,3,415,0,,blind points
+2nd,6bd7a6dd-5863-44d0-9cf1-21940df72f24,Bên Giang (E),passed,0,,0,95,river check
+2nd,54f97629-6c09-4168-ae68-9f60b8644948,Bên Giang (W),warned,2,848,0,,blind points
+2nd,557c1b72-ecbf-4113-8c29-4efb16cea25e,Bô Kham (E),warned,3,110,0,,blind points
+2nd,2d35666c-53d0-43a2-b34c-3e4135e71587,Bô Kham (W),warned,3,791,0,,blind points
+2nd,639ea798-7042-4b9a-8594-a8f9a6887b15,Bô Kheo (E),warned,3,579,0,708,blind points
+2nd,27325a7c-b4b1-46aa-9361-249a7a383ce4,Bô Kheo (W),warned,3,689,0,1324,blind points
+2nd,44aae444-8403-49a7-b5b6-e9657f90f7ad,Cam Pha (E),rest,0,,0,,none
+2nd,c4a6bf0a-278d-4125-9e2e-6e7a155b7e9e,Cam Pha (W),rest,2,171,0,67,blind points
+2nd,8de9e954-dc8d-468f-8dca-bae49e0ef081,Cam Ranh (E),passed,0,,0,67,river check
+2nd,511cc2da-8cf7-40de-8fb9-abca8adb8388,Cam Ranh (W),passed,0,,0,75,river check
+2nd,d53fd730-3d18-413d-b711-c1a21bb74e32,Chamnop (E),warned,2,858,0,,blind points
+2nd,f96d1436-5762-4120-8c52-c41234dc3ddc,Chamnop (W),warned,3,1049,0,,blind points
+2nd,f5f8e3ca-c814-4385-a0db-56fec17db2b0,Cheo Reo (E),passed,0,,0,150,river check
+2nd,d968da88-9c90-46bb-8376-b410f1bfc9fd,Cheo Reo (W),rest,3,107,0,,blind points
+2nd,3a5be1b2-b181-47f7-85f2-179b72954f78,Cheom Ksan (E),warned,3,1547,0,1583,blind points
+2nd,38305a6d-b86f-41af-8f5d-b4b8f7f6d9df,Cheom Ksan (W),warned,0,,0,,none
+2nd,49004e34-a1fe-4d74-bf82-d14c6ee8311b,Chhuk (E),warned,0,,0,76,river check
+2nd,3f1b49b5-cf33-4e79-9c75-737c5ddf0e59,Chhuk (W),warned,3,202,0,162,blind points
+2nd,43cc3dd1-6e1a-4419-9602-8271d589b47a,Chong Kal (E),warned,3,611,0,778,blind points
+2nd,f8c55f03-0aa0-47ef-8c68-badf98156649,Chong Kal (W),warned,0,,0,,river patches disagree or far
+2nd,b3d24e3f-eeb0-47dc-9d81-3456c27794ba,Cua Rao E (E),passed,0,,0,95,river check
+2nd,6e6c2e02-8b2c-49f2-beaa-e3aa09a67dcf,Cua Rao W (W),rest,0,,0,42,river check
+2nd,bce71023-a522-4b30-91ea-d01602e1c50d,Dak Sut (E),passed,0,,0,108,river check
+2nd,02e923e5-efbb-4c55-bd67-962f7fae8e33,Dak Sut (W),warned,2,2749,0,,blind points
+2nd,452e84c2-e679-4075-b281-bbe4aea41154,Dak To (E),passed,0,,0,121,river check
+2nd,87ea4c9f-fb7a-4d9f-9540-1a62f103624e,Dak To (W),warned,3,426,0,404,blind points
+2nd,9b6715c9-6c2d-4446-a0ba-f402ce1fa370,Dalat (E),passed,0,,0,62,river check
+2nd,a4851907-0882-4ab2-9e72-6009ac35f1be,Dalat (W),passed,0,,0,67,river check
+2nd,9d1d3a7d-0d52-4120-9e37-e375ade1581f,Dinh-Lâp (E),passed,0,,0,90,river check
+2nd,ad354af4-724c-4ddf-86a0-3357c4c6a635,Dinh-Lâp (W),passed,0,,0,42,river check
+2nd,8a876d4c-7193-461b-b60d-851df9542a1f,Diên Biên Phu (E),warned,3,82,0,30,blind points
+2nd,ae3c2983-9710-416b-82e6-7448c1414c78,Diên Biên Phu (W),warned,3,835,0,,blind points
+2nd,fcc45374-c84d-4901-89c8-bd7cc938791d,Djiring (E),passed,0,,0,136,river check
+2nd,c2e76617-25b2-46c9-ad2c-6944de3bfee9,Djiring (W),passed,0,,0,95,river check
+2nd,5f804e82-2ad6-4924-bf00-fee91291cc60,Dong-Hoi (E),rest,0,,0,,none
+2nd,50689317-5dbf-46db-ba84-0fa4c0a67213,Dong-Hoi (W),passed,0,,0,30,river check
+2nd,52c814cf-0256-4369-8be6-30e3ba225468,Dong-Van (E),passed,0,,0,166,river check
+2nd,b4943ce2-14f7-40f4-a375-f9f0f5b4da5a,Dong-Van (W),passed,3,267,0,30,blind points
+2nd,e19c409d-e2bb-469e-8c6c-ed7c8d3fcf3f,Dô-Son (W),rest,0,,0,,none
+2nd,4981483e-68b0-485a-a7d5-d319b15b3147,Gia Ray (E),passed,3,1263,2,90,blind points
+2nd,3a6fb0d4-3f91-4977-acd7-7f9889c840fe,Gia Ray (W),passed,3,67,0,134,blind points
+2nd,af1c3c1f-23e3-42ed-b1e7-817294de015e,Ha Tinh (E),passed,0,,0,30,river check
+2nd,f352f638-c8e5-4480-ba1b-2bf81043b1d5,Ha Tinh (W),passed,0,,0,42,river check
+2nd,8289d9a6-6780-4f1e-8ead-7f9f137d6ada,Ha-Lang (W),passed,0,,0,95,river check
+2nd,59b7ab12-6586-4aec-9e3a-55b5fb6624de,Hai Phong (E),passed,3,215,1,42,blind points
+2nd,dfe53d27-d8d1-4410-b107-941e5fa19061,Hai Phong (W),passed,3,264,0,85,blind points
+2nd,f819c248-7cf7-4fb8-9c70-eecce06b1e2e,Hanoi (E),passed,0,,0,67,river check
+2nd,ba67ffe5-1eb4-45fa-b7df-bea82197d78a,Hanoi (W),passed,0,,0,30,river check
+2nd,190264be-7e68-4c88-97be-e6287e832a3f,Haut-Donnaï (E),passed,0,,0,105,river check
+2nd,9f0506bd-e3b6-4f1e-83c8-93015b6db101,Haut-Donnaï (W),passed,3,162,0,134,blind points
+2nd,c46c6f64-8a24-4d88-a68c-ca8cb3ec2009,Haute Sé Kong (E),warned,0,,0,,river patches disagree or far
+2nd,cd6025f9-4e9b-46ab-8554-94053bcb6e97,Haute-Sé Kong (W),warned,0,,0,,river patches disagree or far
+2nd,04fb7b4c-13ed-456f-b4cc-63b5f36db22e,Hon Quan (E),passed,0,,0,15,river check
+2nd,3658780c-ef1b-401a-8447-6dd4b9e8aab1,Hon Quan (W),passed,0,,0,120,river check
+2nd,18cf8ecc-5dc4-410f-8507-14c2dd08151e,Huong Khé (W),warned,0,,0,0,river check
+2nd,b5bdbead-dd62-4a7c-b935-9e237211fcc6,Hué (E),passed,3,126,0,85,blind points
+2nd,be1b968e-262c-412b-93c7-098c4f8d0555,Hué (W),passed,0,,0,42,river check
+2nd,b6db55fe-1f0d-444e-b06f-ebb883e56286,Hà Giang (E),passed,0,,0,90,river check
+2nd,5f5e9dde-4267-4b10-bd05-b8a55ab4c470,Hà Giang (W),passed,0,,0,75,river check
+2nd,9b67946f-3053-440b-9f05-ac07a1fb236b,Hôi Xuân (E),warned,0,,0,67,river check
+2nd,42ac774a-ec13-4f0a-a9dc-0f6f72783d31,Hôi Xuân (W),warned,2,118,0,45,blind points
+2nd,0215f697-358e-4649-959a-5e1da59921a0,Kampot (E),passed,0,,0,67,river check
+2nd,34d187dc-8046-4d01-998c-1276f54697bc,Kas Moul,warned,3,519,0,,blind points
+2nd,c7b7949d-de54-4341-8616-a256dddd5771,Khang Khai (E),warned,0,,0,109,river check
+2nd,38d8877f-64e9-42cf-bb98-8ac90c5d3c8f,Khang Khai (W),passed,0,,0,42,river check
+2nd,5923ac6c-4ca8-4256-8f7a-72405403b80b,Khong (W),rest,3,259,0,,blind points
+2nd,6b40af90-88e3-444c-b8c8-1757809bbdc7,Khê Kiên (E),warned,3,258,0,42,blind points
+2nd,ec38e660-4e32-4a88-abc8-aaf4d591b34f,Khê Kiên (W),passed,0,,0,42,river check
+2nd,4020fa6b-0087-4512-8cae-862d95070785,Ko Mayol (E),warned,2,1207,0,,blind points
+2nd,14279ec8-c75b-449c-ab35-913754fdf5d0,Ko Mayol (W),warned,2,952,0,,blind points
+2nd,84fd3f51-4dda-4e87-8b5f-925b47c7c4a3,Kompong Chhnang (E),passed,0,,0,85,river check
+2nd,03e339a6-e196-41df-a7bc-5f77491634f1,Kompong Chhnang (W),passed,0,,0,234,river check
+2nd,964a6bcc-c839-4bc4-a6e7-b2e8e4f7dd05,Kompong Som (E),warned,3,1508,0,,blind points
+2nd,5621306f-dcbe-4580-a51f-54c9cbcb30f3,Kompong Sralao (E),passed,0,,0,121,river check
+2nd,6d7a282f-d568-4466-b6e2-e00b5b7d531b,Kompong Thom (E),passed,0,,0,60,river check
+2nd,f4201ba5-30de-46e8-8ae6-b109b9dc6f41,Kompong Thom (W),passed,0,,0,85,river check
+2nd,99bfdd1e-a6c2-48f7-bee4-6af18dfc860d,Kompong Trabeck (E),warned,0,,0,,none
+2nd,e0aee830-25aa-4530-bf11-a8b8528f9b02,Kompong Trabeck (W),passed,3,62,0,81,blind points
+2nd,6b089c23-934a-46c1-b78e-c327543fa11d,Kompong-Cham (E),warned,3,67,0,,blind points
+2nd,16ab1934-7b4f-4d4a-8ba3-98b07e679ee9,Kompong-Cham (W),rest,0,,0,,none
+2nd,827cfedf-312e-43de-9448-607462f4de31,Kon Plong (E),warned,2,680,0,390,blind points
+2nd,df533792-d419-4d30-bb4a-3db7f2778992,Kon Plong (W),passed,0,,0,153,river check
+2nd,4d762955-14f8-4209-9e6e-7bd2e4cdcc1b,Kralanh (E),warned,2,1609,0,,blind points
+2nd,5c06d0d8-65c8-453b-8313-c3dc88e0a2d4,Kralanh (W),passed,2,4395,0,129,blind points
+2nd,5e1ca3a9-4e94-4ec4-976a-86c13ad12b27,Kratié (E),warned,3,1380,0,,blind points
+2nd,8e1cc8c5-76bd-4801-8a21-b3e8e61fe802,Kratié (W),warned,3,185,0,,blind points
+2nd,b12f0296-9d70-4ec2-83fd-90fb57fba38a,Krau Chmar (E),passed,0,,0,42,river check
+2nd,a387ff3f-05c4-4d46-8470-079323555c40,Lai Châu (E),passed,0,,0,60,river check
+2nd,ab99db79-58e1-4535-928e-49fe6c7723e8,Lai Châu (W),passed,0,,0,101,river check
+2nd,5300b1fc-7b90-4c8d-a800-5f369bea96ca,Lang Son (E),passed,0,,0,42,river check
+2nd,ff489df1-78c9-40cd-a0b9-bbb5ac956310,Lang Son (W),rest,0,,0,,none
+2nd,b99455b8-0b70-4dee-9457-071f7cf6e73d,Lao-Bao (E),passed,0,,0,62,river check
+2nd,6c42c7e0-bfb6-45ea-a4a7-dbf507f2e229,Lao-Bao (W),passed,0,,0,60,river check
+2nd,3b18064c-ed8d-4a6c-9a23-b32d720a3361,Lao-Kay (E),passed,0,,0,85,river check
+2nd,40648c8e-4104-499b-ab19-1d03882a316a,Lao-Kay (W),passed,0,,0,0,river check
+2nd,9038fcc1-e05b-4217-92a5-1942e2b0da80,Lovéa (E),passed,3,72,0,157,blind points
+2nd,2b289c7e-b8fb-4f91-8718-7baa688f6db4,Luang Prabang (E),passed,3,83,0,67,blind points
+2nd,488d9453-88ba-4c6d-ade4-b221e95d735e,Luc-An-Chau (E),passed,0,,0,45,river check
+2nd,ab592683-7ea2-43e7-bf78-bbcbc8dc1045,Luc-An-Chau (W),passed,3,174,0,54,blind points
+2nd,c4963daf-5b8a-4448-a1d2-8fbebfafcbed,Luân Châu,warned,3,185,0,,blind points
+2nd,b90ff4e3-f256-43f0-9316-52163827f955,Luân Châu (E),warned,3,312,1,67,blind points
+2nd,3b61a7ea-09dc-41cf-9a0c-a29402dfadeb,Luân Châu (W),warned,0,,0,15,river check
+2nd,60a3de16-8bb6-4827-9b1b-d51a50320689,Lôc Ninh (E),passed,0,,0,124,river check
+2nd,a38bfb69-ab45-455b-abe8-9368598edf0e,Lôc Ninh (W),passed,0,,0,150,river check
+2nd,6eca3a2a-3c32-4a95-8fc6-21934716ac48,M?ong Sai (E),warned,0,,0,108,river check
+2nd,ef0c22d1-720b-4f0e-9f42-814b700131c3,Mahaxay (E),warned,3,38,0,60,blind points
+2nd,6a4b42da-c26d-4370-9d62-45e766777ca9,Mahaxay (W),warned,0,,0,95,river check
+2nd,e43f0089-a1bf-4fc1-a8db-1defaeb24e9a,Mimot (E),passed,0,,0,75,river check
+2nd,b2ced5b1-57e4-4406-93ff-9f2d44d25f9f,Mimot (W),passed,0,,0,150,river check
+2nd,559ba082-a861-45a8-bbff-e0285f727bd9,Mon-Cay (E),rest,0,,0,,none
+2nd,fadb82f8-32f1-4c82-93d2-2cffac7a3168,Mon-Cay (W),passed,0,,0,0,river check
+2nd,bee1af1a-b48f-4db1-9243-59772c86f86e,Moung (E),passed,0,,0,67,river check
+2nd,1369db8c-1c56-420f-8e8b-ba8b43b166f3,Moung (W),rest,3,108,0,,blind points
+2nd,00be6ac3-8fd5-4ac7-be8f-18313ba2dd2a,Mu Gia (E),passed,0,,0,60,river check
+2nd,b3b427b3-26d3-4646-9159-f6d09f6a54b1,Mu Gia (W),passed,0,,0,138,river check
+2nd,b88f996a-4c14-4a61-b753-71a8b1a341b6,Muong Het (E),passed,0,,0,150,river check
+2nd,3c0fb979-fbf6-4451-8352-abfd657a0059,Muong Het (W),warned,2,132,0,108,blind points
+2nd,0d026129-f521-48eb-8cd9-b86a1a256fa3,Muong Hun Xieng Hung (E),warned,0,,0,42,river check
+2nd,8a518936-b23a-4f7d-983e-a12288fd2ffa,Muong Hùn Xiêng Hung (W),warned,3,213,0,120,blind points
+2nd,bcf2da50-f093-41aa-b1bf-a3c9e53d8b4e,Muong Khoua (W),warned,3,1412,1,101,blind points
+2nd,e89efc64-76cd-4eff-84c3-d92b12819c60,Muong May (E),warned,0,,0,60,river check
+2nd,0576d9eb-38d0-4ca0-bae6-fa4a4bfb2fea,Muong May (W),rest,3,730,0,,blind points
+2nd,e7cc411f-63a5-46c8-81da-719ec613014b,Muong Ou Tay (E),passed,0,,0,0,river check
+2nd,65559440-3d12-4cfe-9d52-9e872564f3bd,Muong Ou Tay (W),passed,0,,0,90,river check
+2nd,09a93bb7-56f4-4e0a-99df-8bcc69a9a64a,Muong Phalane (E),passed,2,70,0,124,blind points
+2nd,cba8286c-239d-44cb-85f7-a2cbc24abb61,Muong Phalane (W),passed,0,,0,108,river check
+2nd,e6ee3683-83a9-4497-b95e-7b38a0dc5c12,Muong Phine (W),passed,0,,0,42,river check
+2nd,bd52c73f-56ac-4115-a562-cbe7ec3544be,Muong Son (E),warned,3,45,0,45,blind points
+2nd,5dfc24fb-b2c5-43fe-b74a-6d5abb564f62,Muong Son (W),warned,0,,0,64,river check
+2nd,e19e7743-f209-4947-a2d1-d40c3a11948d,Muong Song Khone (W),passed,0,,0,15,river check
+2nd,c18b8494-09c5-43e6-bd9b-18f40696b32e,Muong Soui (E),passed,0,,0,134,river check
+2nd,4e70153f-d765-4966-a794-e5d86c8fa6d8,Muong Soui (W),passed,3,546,1,120,blind points
+2nd,ab1d3f59-f24f-4462-a398-24f53e7a0e66,Muong Vène (E),warned,0,,0,30,river check
+2nd,826a2182-bc32-4fa7-babe-59c784ec1440,Muong-Phine (E),passed,3,194,1,75,blind points
+2nd,96bb8a0d-67c0-4762-9eb6-85c9be8df23c,Muong-Song-Khone (E),passed,0,,0,42,river check
+2nd,1ce2d961-4147-44eb-964c-9a7f64ea48d4,Muong-Tè (E),passed,0,,0,90,river check
+2nd,10e6a00f-2aea-42d1-8c41-370fc0993099,Muong-Tè (W),passed,0,,0,54,river check
+2nd,83501380-a456-4687-a6b7-76f798925a7e,Muong-Vène (W),passed,0,,0,60,river check
+2nd,22209777-98cc-4da9-9f40-68760cdf9870,Mélouprey (E),warned,0,,0,,none
+2nd,39c8bc64-df4e-4231-b2d0-343f818b5442,Mélouprey (W),warned,2,339,0,223,blind points
+2nd,d8d61cd1-216a-4d0c-a3d2-7461eca8741e,Nam Dinh (E),rest,0,,0,30,river check
+2nd,7530d40e-cbb0-4521-b12a-c99acffec27d,Nam Dinh (W),passed,0,,0,30,river check
+2nd,51288411-20dc-4e5c-b0a0-db91ed754018,Napé (E),warned,3,172,0,85,blind points
+2nd,38518ffe-3e88-4469-a162-abd10c4a4b32,Napé (W),warned,0,,0,124,river check
+2nd,e8b02c15-5e15-4bc5-bf99-b5d4e2c008e2,Nha Trang (E),passed,0,,0,95,river check
+2nd,99aa654e-9c50-48b9-86d1-d246ac8520c4,Nha Trang (W),passed,0,,0,42,river check
+2nd,d7a35019-ec33-4418-8733-334ee1e4d313,Ninh Binh (E),rest,2,171,0,,blind points
+2nd,3f740ce8-2041-4f54-a556-4edebc2a1f45,Ninh Binh (W),rest,0,,0,30,river check
+2nd,338188ee-186e-49c7-9857-338c7bd2c9fa,Nong Het (E),warned,2,40,0,0,blind points
+2nd,108624bd-4043-44ef-8177-174ae53e06b1,Nong-Het (W),passed,0,,0,42,river check
+2nd,45e9e857-f40a-494e-904a-3b2ef0bc0d7d,Pa-Kha (E),passed,0,,0,91,river check
+2nd,fbe9e63d-1b00-44b4-b88f-50f67a3c5871,Pa-Kha (W),passed,2,155,0,109,blind points
+2nd,0423bba3-e5ee-4e4b-b4a2-7a10079698a1,Pailin (E),passed,0,,0,175,river check
+2nd,4d75074e-7c2e-4bd6-8014-4c3ee5a2f463,Pailin (W),passed,0,,0,60,river check
+2nd,cf74a1ab-79c2-4c98-9007-20225ffa35f9,Pak Hin Boun (E),warned,3,100,0,30,blind points
+2nd,a14c47f9-37a0-4118-955a-b5adea93cb4e,Pak Hin Boun (W),warned,3,56,0,15,blind points
+2nd,03973ced-e945-4fa1-923b-b66a526eabf8,Pak Seng (E),warned,0,,0,30,river check
+2nd,90b6dcd2-269e-4829-9d22-32e92c5d68ee,Pak-Seng (W),passed,0,,0,30,river check
+2nd,c2e4834c-c81d-4666-a264-42587589851a,Paksane (E),warned,2,79,0,,blind points
+2nd,ea1c8a7d-775c-49bc-9896-5040f07ac4c6,Paksane (W),warned,3,123,0,134,blind points
+2nd,4da1d33d-6b29-4fd7-a846-7e8473a449e4,Pha Bo (E),warned,2,2115,1,127,blind points
+2nd,57f24746-d879-45ae-9ce0-0b69b5e087a4,Pha Bo (W),warned,0,,0,175,river check
+2nd,c19c68a6-5ce8-4b74-86ec-9272f0c98a21,Phan Rang (E),passed,0,,0,42,river check
+2nd,3d0a6cca-5ca3-4ceb-9334-5374d4d2afb4,Phan Rang (W),passed,3,123,1,95,blind points
+2nd,edd8be90-fa2d-422f-aa46-cbc1f6c657ac,Phan Thiet (E),passed,0,,0,134,river check
+2nd,04f35f4f-b19a-4992-bfc7-d1da75a9ddba,Phan Thiet (W),passed,0,,0,109,river check
+2nd,83de267b-a570-4534-b7ae-407998aea3e3,Phiafay (W),passed,0,,0,157,river check
+2nd,e13bcdfc-b852-4349-8119-f988ff6e44ec,Phnom Deck (E),warned,2,83,0,,blind points
+2nd,302ad01e-78c3-4fd4-98e4-552b85e0b570,Phnom Deck (W),passed,0,,0,67,river check
+2nd,1eda9df3-4ee3-4555-92a8-47c50b447fc3,Phnom Leach,rest,0,,0,,none
+2nd,b32de2dc-e2ec-4ca4-8769-24c111fb8b9c,Phnom Leach (E),warned,3,2786,0,,blind points
+2nd,d4d4bb88-f2ac-42c8-856a-c048c781b1b6,Phnom Leach (W),warned,0,,0,,river patches disagree or far
+2nd,c4a278c5-dc5d-4375-879b-2a7bc95f68ad,Phnom Penh (E),warned,3,181,0,,blind points
+2nd,00fecb6f-b40f-4d54-b94b-27fcc0d5921c,Phnom Penh (W),passed,0,,0,30,river check
+2nd,2b6b8fad-f328-4f42-8fe2-21a8bc09d947,Phnom Penh (W),passed,3,289,0,30,blind points
+2nd,00270fcf-9db6-47a3-ab4b-a012a811cbc0,Phnom Tabeng (E),warned,2,695,0,,blind points
+2nd,8b5306bd-a96a-4fd3-8f2e-f84dea6362d7,Phnom Tabeng (W),warned,2,997,0,,blind points
+2nd,a7f065d8-3c46-447c-a7fd-23e9455db6b4,Pho Bình Gia (E),rest,0,,0,,none
+2nd,b4c0df32-632c-48d6-ba19-42e4f49aa409,Pho Bình Gia (W),rest,0,,0,,none
+2nd,ef26c8fc-32b2-49ab-b1ed-ddbf8e7378dc,Phong Thô (E),passed,3,460,1,129,blind points
+2nd,fa43ed0f-d887-4564-a23e-9550cd87d25b,Phong Thô (W),warned,1,,0,,river patches disagree or far
+2nd,7a5fc271-21ee-4053-9438-40a66873e691,Phong-Saly (E),passed,0,,0,60,river check
+2nd,753b93ac-e569-4a49-8018-e089354e2be2,Phong-Saly (W),passed,0,,0,47,river check
+2nd,dd3e54c5-a7af-46fe-8e51-9bd79be31b98,Phsar Oudong (E),rest,0,,0,,none
+2nd,461cd1aa-41a7-4731-a51d-97bdd11cd2ae,Phsar Oudong (W),rest,2,140,0,,blind points
+2nd,65366fa5-092a-4225-a576-69e83bf4c647,Phu Diên Châu (E),passed,2,63,0,54,blind points
+2nd,329da7e0-8e4e-4b24-8928-ccac16a1e345,Phu Diên Châu (W),passed,0,,0,54,river check
+2nd,661ad123-b536-4d20-bd9d-ed80508a6670,Phu Gia,passed,0,,0,34,river check
+2nd,7597af1f-8154-4e68-bb65-6ca187412857,Phu Nho Quan (E),passed,0,,0,42,river check
+2nd,1422e188-1841-4c32-9061-7a43b835ccb5,Phu Nho Quan (W),passed,0,,0,21,river check
+2nd,9ac129b4-5037-407d-9f21-293766435fd4,Plei Ku (W),passed,3,462,0,237,blind points
+2nd,bcb3c495-d935-4ba7-b505-7ba8fbdd2fd4,Poste Deshayes (E),warned,3,2538,0,,blind points
+2nd,5185e960-ddb1-4f98-9cba-f9198e91840e,Poste Deshayes (W),warned,3,2093,0,2054,blind points
+2nd,9931b535-4baa-4cfe-b9e1-eb45ce77d6e5,Poste Maître (E),passed,0,,0,91,river check
+2nd,5c36fcb3-3161-40b7-b3e5-d9762d5a485a,Poste Maître (W),rest,0,,0,,none
+2nd,60b8180d-71de-4402-b994-d44b6e4a2c85,Poste du Lac,passed,0,,0,134,river check
+2nd,7a51e6e8-8e6e-40a8-9c0a-9b3294d9dbe1,Poste du Lac (E),passed,0,,0,151,river check
+2nd,01809df2-d722-42d6-aa62-5c9095b33679,Poste du Lac (W),passed,0,,0,90,river check
+2nd,7525950b-3475-4a08-a33e-db09654e4e25,Prek Preas (E),warned,3,1254,0,,blind points
+2nd,b7195d8d-37e0-43ed-bbf0-bbae860080d5,Prek Preas (W),passed,3,187,0,258,blind points
+2nd,9a1808b9-be9c-4323-9574-9d56bec7b5ca,Prey Veng (E),passed,0,,0,95,river check
+2nd,3a931ab3-d936-4d8b-9b57-67c80c332141,Pursat (W),passed,0,,0,42,river check
+2nd,f9fc556b-8311-4e0a-8f72-fd5801b13ef1,Quan-Ba (E),passed,0,,0,120,river check
+2nd,48584dae-d4e3-4821-82a1-bab588ec3dd2,Quang Ngai,passed,3,140,0,138,blind points
+2nd,fbb1f2cc-31e8-4d10-926a-d5de49d105ad,Quang Tri (E),passed,0,,0,67,river check
+2nd,16e9af6c-2c30-450e-8aaf-3dac8be15f62,Qui Chäu (E),warned,3,170,0,127,blind points
+2nd,0e8e7be8-6d77-43f7-96a4-a53fc1c65368,Qui Chäu (W),warned,0,,0,42,river check
+2nd,ba3f38a6-78ed-49d6-a656-8390961cab3b,Qui Nhon (E),passed,0,,0,134,river check
+2nd,da274467-2985-43b4-a0ae-dc6f2b64ef4a,Qui Nhon (W),passed,0,,0,181,river check
+2nd,f19d7c4c-c0f5-4974-999a-78a1769ab739,Ream (W),warned,2,1427,0,,blind points
+2nd,61272041-c511-4384-91af-f4694954f79c,Ron (E),passed,0,,0,30,river check
+2nd,a2115438-ffb3-4251-9bf7-5e71ff8a14bd,Ron (W),rest,0,,0,21,river check
+2nd,01d5110b-9f84-4e80-9d29-d92ec940db38,Russey Chrum (E),warned,3,315,0,192,blind points
+2nd,d6a87608-2a5a-4fe5-a6b2-f67ecfc66bf9,Russey Chrum (W),warned,3,4736,0,481,blind points
+2nd,e0555f42-2f14-4075-b0d5-b0e68ce81a1e,Saigon (E),passed,0,,0,148,river check
+2nd,9839a452-f7f8-4a10-a865-4e900eaa0788,Saigon (W),passed,3,165,0,108,blind points
+2nd,730b9c0f-734f-471c-93d3-319768a89930,Sam Neua (W),warned,0,,0,42,river check
+2nd,8e4520ca-5fd9-457b-9647-8a1f374d68ea,Sam Teu (W),warned,3,89,0,30,blind points
+2nd,8aecc8d9-3d3e-4fdf-9804-3f7de42ad360,Sambor (E),warned,3,1351,0,,blind points
+2nd,8c05c8f8-eb60-471e-a1ff-9e1ed694d6d9,Sambor (W),warned,0,,0,,river patches disagree or far
+2nd,96773ca7-1f10-4969-93d0-ee8b35a33522,Saravane (E),passed,0,,0,34,river check
+2nd,4f54f188-d50c-4c11-8f4f-11fbe4529ac0,Saravane (W),passed,3,304,0,127,blind points
+2nd,fdbf4d00-3080-47b9-ad55-e7ab7f8cadc9,Siem Réap (E),passed,0,,0,162,river check
+2nd,46d9171d-1447-4465-a315-89d8671a1462,Siem Réap (W),warned,3,277,0,,blind points
+2nd,bf9b52c4-b626-4171-87c0-c1e538fdccbe,Sisophon (E),passed,0,,0,90,river check
+2nd,8fa327fe-fb39-4258-835f-5a2e8ecd635b,Son Ha (E),rest,2,1637,0,,blind points
+2nd,2293e554-3ee6-456f-a841-fde1d2a9580d,Son Ha (W),warned,2,625,0,272,blind points
+2nd,f0c155b7-7fb0-46c9-8224-70260a45e494,Son Tây (E),passed,0,,0,30,river check
+2nd,f7aeeae2-162a-4f1f-96f7-ba6a62b82d44,Son Tây (W),passed,3,124,0,60,blind points
+2nd,70951e24-876e-4b5f-8a7b-1a440ec2fd37,Sop Cop (E),warned,1,,0,90,river check
+2nd,7ec6dcc4-ba07-4fb3-87ff-78ae548fcf17,Sop Cop (W),warned,3,181,0,67,blind points
+2nd,2199b9d8-0d32-4852-913a-9872372d94e7,Sré Khtum (E),warned,2,5652,0,,blind points
+2nd,3f10ed47-25e7-47e0-b831-58f284ec6c1f,Sré Khtum (W),warned,2,3422,0,,blind points
+2nd,9fc52532-7c6f-4367-bb74-b520e08f45bd,Srépok (E),warned,3,3368,0,,blind points
+2nd,756df82a-ee3b-40c9-9e33-7973830c8f85,Srépok (W),warned,3,1760,0,,blind points
+2nd,7b61f45a-fca6-4244-b4f2-5a9cf79e556c,Stung Treng (E),warned,3,1092,0,,blind points
+2nd,59b5f224-ca82-426e-b0f0-14eb09e9d91f,Stung Treng (W),rest,3,295,0,,blind points
+2nd,55a96be2-22a2-47e7-88b3-5013cfdb1498,Svay-Rieng (W),passed,0,,0,60,river check
+2nd,6783fbf2-9ea1-45a1-9d5d-70316c9249ff,Són La (W),passed,0,,0,30,river check
+2nd,f69076ab-fb15-4497-a411-d60d6cbb6b05,Són-La (E),passed,0,,0,67,river check
+2nd,7bf1330c-2cf2-4974-9daa-dded9ed72d00,Söng Cau (E),passed,0,,0,95,river check
+2nd,5e57bfba-6492-454e-ba58-54cb26dbd3e7,Söng Cau (W),passed,0,,0,67,river check
+2nd,0c592559-86c5-4c4e-994a-6c255a614f60,Takeo (E),rest,2,166,0,,blind points
+2nd,22def28f-cd1b-4f6a-9019-63e703ab22d9,Takeo (W),rest,0,,0,,none
+2nd,334fd258-a37e-4a9f-af6b-3b949ca91f7a,Tam Ky (E),passed,0,,0,96,river check
+2nd,0d2bc33e-f09b-4a3f-8263-075611bd265b,Tam Ky (W),passed,0,,0,67,river check
+2nd,a6664e2e-d9ae-4061-b290-a2685a1dea45,Tang Phloch (E),warned,0,,0,,none
+2nd,8cee7a7c-9dac-44b6-8d56-0ac9999f3ec7,Tang Phloch (W),warned,0,,0,,none
+2nd,3fd3527b-a79b-4556-aba3-6aba93d0cc0d,Tchépone (E),passed,0,,0,67,river check
+2nd,1a47d0a9-0b84-4dbc-a9b0-4822d70a4ad9,Tchépone (W),passed,0,,0,91,river check
+2nd,a8039626-c205-4a4d-a136-87acb33c2fc8,Than-Poun (E),rest,2,34,0,,blind points
+2nd,3b2b62bb-5557-477e-888f-bed1fa477fe2,Than-Poun (W),rest,0,,0,,none
+2nd,283ae0d8-dca7-4a2d-a86e-1e56dc08527e,Thanh Hoa (E),passed,3,85,0,30,blind points
+2nd,5a859801-db39-4998-969a-d86e3ea5c63e,Thanh Hoa (W),passed,0,,0,95,river check
+2nd,7e292f27-1cd0-404a-ae59-5258900d5d54,Thanh-Ba (E),passed,3,248,0,67,blind points
+2nd,c6e8df0d-5d66-4675-a9a0-c89c00ea87b2,Thanh-Ba (W),passed,0,,0,0,river check
+2nd,269eb049-dbfa-4679-b1af-a2fe58bdffa0,Thmar Puok,warned,3,1109,0,,blind points
+2nd,bccf5524-8214-4088-8453-2395a08927a4,Thât Khê (E),passed,2,85,0,15,blind points
+2nd,9c3b2401-66f9-4d0c-a86f-8101faa0fc40,Thât Khê (W),passed,0,,0,30,river check
+2nd,40901d43-3ba9-40c5-92e9-e571fae47016,Tourane (E),passed,0,,0,0,river check
+2nd,d381f1c3-5d92-4b25-8e36-0106480d525e,Tourane (W),passed,0,,0,60,river check
+2nd,9e32a541-d9e6-4515-ab83-2976881acd06,Trang Bang (E),passed,0,,0,67,river check
+2nd,8714ef04-fd0b-44be-a324-1fefd2db9976,Trang Bang (W),passed,0,,0,60,river check
+2nd,cdd7b58e-a6b5-421e-be3e-f8e3a2ad4916,Trapeang Kraleng (E),warned,3,144,0,47,blind points
+2nd,15645cbe-4ab5-49bd-b349-0e4914828941,Trapeang Kraleng (W),warned,0,,0,101,river check
+2nd,d5139795-2c78-4159-a376-0ef11f1c0f46,Trapéang Chong (E),passed,0,,0,30,river check
+2nd,5769c604-08a4-4fe6-8a36-983af5053e5a,Trapéang Chong (W),passed,3,217,0,67,blind points
+2nd,611af307-111a-4198-b954-ed364ea4df57,Tri Binh (E),rest,1,,0,,none
+2nd,1f025a9f-ea9e-4816-ad35-edfba60bf518,Tri Binh (W),passed,0,,0,47,river check
+2nd,dcfb2452-b976-4092-bddb-8c9e04300db3,Tu Lê (E),passed,0,,0,60,river check
+2nd,8777bf20-9e4e-4afb-8813-54a400c0c6c3,Tuyên-Quang (E),passed,0,,0,60,river check
+2nd,2af5a166-10ab-4aad-88c2-6a173e358be9,Tuyên-Quang (W),passed,0,,0,67,river check
+2nd,69c78109-7163-4434-bd24-1662e7b15a49,Tây Ninh (E),passed,3,138,1,108,blind points
+2nd,968508c9-868f-4610-bb24-0ad49e9913a9,Tây Ninh (W),passed,0,,0,90,river check
+2nd,c8846603-1059-4d7f-be78-75708191e447,Tô Bông,passed,0,,0,90,river check
+2nd,8be86779-1fe3-4aa6-a942-49ec733795e9,Van Gia (E),passed,0,,0,60,river check
+2nd,f3406ea3-521d-4bb9-a252-d2b2d18b2315,Van Gia (W),passed,3,79,0,95,blind points
+2nd,1f8b34e6-bdc8-4c29-b7fb-bf411f3d0d7f,Van Trinh,rest,0,,0,,none
+2nd,562fd87b-b04a-4d17-a06b-6f5f6b9e68d2,Vang Vieng (E),warned,1,,0,,river patches disagree or far
+2nd,edb34855-cc39-4b9b-83cd-113f5aafb505,Vientiane Ban Keun (E),warned,0,,0,30,river check
+2nd,99adde4f-9d56-4a66-b186-6c8e81b63d39,Vinh (E),passed,0,,0,85,river check
+2nd,4e7b87fc-2f55-4e43-b5a5-9794b664dca3,Vinh (W),passed,0,,0,15,river check
+2nd,55394603-825c-4d62-b8ff-15a2d6bb0291,Viêt Trì (E),passed,0,,0,30,river check
+2nd,e7c9b604-d451-484b-af6d-10cbc3a95f9c,Viêt Trì (W),passed,0,,0,95,river check
+2nd,435e35c6-d44e-446e-8999-a165ed0cbfcb,Xieng Khouang (E),rest,0,,0,42,river check
+2nd,efee6216-8b35-4068-9d60-3a822ce1c649,Ya Li (E),warned,3,559,0,400,blind points
