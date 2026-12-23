@@ -7,6 +7,7 @@ The positions of 579 sheets of the French 1:100,000 map of Indochina, the measur
 ## Start here
 | Path | Holds |
 |---|---|
+| `paper/preprint.pdf` | the paper with its supplement: a preprint, not peer reviewed, submitted to EarthArXiv on 23 December 2026 (CC BY 4.0); added after version 1.0.0, so it is not in the Zenodo files |
 | `results/sheets.csv` | one row per sheet: how it was placed, its measured error, its check points, how it was drawn |
 | `results/annotations/` | the position of each sheet as a Georeference Annotation (opens in Allmaps); the shift of 505 m east and 13 m south is applied |
 | `results/summary.json` | the series: shift, typical error, tests |

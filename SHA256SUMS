@@ -5,7 +5,7 @@ b574a512244f8b90b8ab29ac740bc7f4c379668c3b4682083ed198d15392416c  .tile_cache/oc
 e77cf7151bba740af798b0a363da7d992806ef2cd03a96599c19b543925a3bd8  .tile_cache/ocr/info_d3049e70ecfee1979e956c00cff7286e.json
 8a8260c29bf9e44330de3d67bbf5a9b6e845b9d7db1f3f17ec53c9fa4add615a  CITATION.cff
 af63bdde7671bc860858740a1bee7bcc72eb7b0fa4d6cd3c0acd8576cf667a6b  LICENSE
-b77eab7e18b62e8cbd5d3657f4b90d6eeac2d68adb03e5e8540a14fd9695d152  README.md
+c97aebe2df3cf002d248b94fe9c51b44d43d9923776a7c0820167ec4fa3454d3  README.md
 5fed433373581fa648920435f937d95f2d3c0200e067409c6478dcdf1b853139  basemap/ne_50m_admin_0_countries.zip
 fa137be63730fc55e9b7e566b67c2d8aa7c0160c8248d6a4e4183b749d6b7d89  docs/paper-placement/journal/fig1.py
 f662bef374134871312f0f4146e81e305a59939f42e73e66836aff9df2b4e78f  docs/paper-placement/journal/fig2.py
@@ -239,6 +239,7 @@ d469fa0e44c3efb99f7ec4abc6829e749d4966032aab35e7b5a1e4fa540e2d4d  docs/research/
 6a8f9b9c3e03d7ccc1647a3ea226e86031833d51555594e688c0252ac5019334  docs/research/worker-transfer-561.md
 3034ea67ce7c553b92b60c0885853f0060c3fb4ffe44d62aa490b964ffa24448  main/work/indochine-100k/dem-glo30/all.vrt
 a95ef48f9235ba7b616667e3ded28f115b4f31d04addb5ce4ae324f1b2de140e  main/work/indochine-100k/grid-325/halves.geojson
+5636544976fe6f85a1cf1906b104552dc710f70988b25b1c12766869e98ad7fe  paper/preprint.pdf
 dc86027b8d328326c842040472fb3e8064e8ed03b28b370056c762e817df4114  requirements.txt
 fde7cc75921b6d9e3b9ab30a9af5c47ccde5c5d4a60adaa01243d53e8f2e8a7d  results/annotations/00270fcf-9db6-47a3-ab4b-a012a811cbc0.json
 0d8a95dfee5167b653596a7c62ce2ede1307fffec92fc45f60f07281b7d23047  results/annotations/00be6ac3-8fd5-4ac7-be8f-18313ba2dd2a.json
@@ -1867,6 +1868,7 @@ d98ffe3d54e365d7bfe8bc7d83f311a925358ec88890302b5bbd2abee36c2f81  work/placement
 f3c6e68bc72efc6b173217683f5c08fcfa4f4658e1a18ea07a2ad993886edd85  work/placement/runs/indochine-100k/2026-12-14-corpus-f/indochine-100k-1st/routing.json
 5071452fecb2cad7e318f05f096aa167f78d0cdd4d489af469d88a5db2568457  work/placement/runs/indochine-100k/2026-12-16-corpus-o/indochine-100k-1st/routing.json
 1010a98e07186fb72918c74852f9259923df7786c22e7fef0b562ce4e894dcd5  work/placement/runs/indochine-100k/2026-12-16-corpus-o/indochine-100k-2nd/routing.json
+1e76cab2c29d805a715d75a34ed6c2b97eb84594141ebd1026ea09879171ea3b  work/placement/runs/modules-2026-12-21-a/helped-left/1st/verdict/610c3bda-4307-4de1-80e6-5e673b7273f0.json
 e7f6c08c97c20e2a9bb320ea07d174222a77e085970e3126a412e628c779a414  work/placement/runs/modules-2026-12-21-a/helped/1st/corners/28566824-7c09-45cd-8a6f-69a03d7d2b90.json
 f18136055b5d1b270eb3c33ea1ac4d9a8bd45a1faf13306e3643250f26a8d31a  work/placement/runs/modules-2026-12-21-a/helped/1st/corners/58bb9367-2c02-42d5-96ca-498337bb7b5b.json
 aa0cb258b95095e29bcc46fc4791e764b9c41ef4c6456aea0ca14ee33104ce3c  work/placement/runs/modules-2026-12-21-a/helped/1st/verdict/28566824-7c09-45cd-8a6f-69a03d7d2b90.json
@@ -1889,7 +1891,6 @@ f79069800f23967b92cbd178e3b0284a69cea17758b1960ec12a9e7875848e57  work/placement
 edd8bb92795e16a16884ff5d5f9935be131db29a5a0e5e4cfc5eca191006ace9  work/placement/runs/modules-2026-12-21-a/helped/2nd/verdict/dd3e54c5-a7af-46fe-8e51-9bd79be31b98.json
 ff597969d87a4cede3226f0a70d622dad47b47ee95ec188c2058703cb49931a3  work/placement/runs/modules-2026-12-21-a/helped/2nd/verdict/dd424aed-fd34-4882-a2b7-6953ec6d82d9.json
 1b593657523f420bcd19e14eb534d5b3b77d33df3e14fc5ac7fc69be898ef527  work/placement/runs/modules-2026-12-21-a/helped/2nd/verdict/ea1c8a7d-775c-49bc-9896-5040f07ac4c6.json
-1e76cab2c29d805a715d75a34ed6c2b97eb84594141ebd1026ea09879171ea3b  work/placement/runs/modules-2026-12-21-a/helped-left/1st/verdict/610c3bda-4307-4de1-80e6-5e673b7273f0.json
 97d96950fa5accd23865897b4831f11090778d151907a99ccaa53e9ed24d589e  work/placement/runs/modules-2026-12-21-a/with-help.tsv
 f311f53187e2813f98547dd6e2e680dce1d627b961be2d6646881ffc27da86da  work/placement/runs/modules-2026-12-21-f/typed/1st/corners/6408a404-f8d3-425f-9d4f-1970903e6716.json
 e097beb509714378c2bf4738efc60ad9439dc204fa876e39d6520b2c274babff  work/placement/runs/modules-2026-12-21-f/typed/1st/corners/a5e4cf58-266f-4f43-bcc3-a6e9b517fc53.json
