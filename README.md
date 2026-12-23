@@ -1,6 +1,6 @@
 # Precise but not accurate: Automated georeferencing of the 1:100,000 map series of Indochina and its positional error: data and code
 
-Version 1.0.0. Lê Quang Tuệ, Vietnam Map Archive (<https://maparchive.vn>), ORCID 0009-0006-5863-6011.
+Version 1.0.0. Lê Quang Tuệ, Vietnam Map Archive (<https://maparchive.vn>), ORCID 0009-0006-5863-6011. DOI: <https://doi.org/10.5281/zenodo.25566719>.
 
 The positions of 579 sheets of the French 1:100,000 map of Indochina, the measured error of 472 of them, and the code and records that give the numbers of the paper.
 
@@ -19,7 +19,7 @@ The positions of 579 sheets of the French 1:100,000 map of Indochina, the measur
 Columns of `sheets.csv`: `error_m` is the median length of the supported offsets after the shift; `east_m`, `north_m` their mean; `check_point_error_m` the median at points located by hand, by one person; `check_points_settled` is given for sheets measured by hand only, and is false where the points lie more than 600 m apart. `on_site` is `public` or `draft` at maparchive.vn on 23 December 2026. Names are as cataloged. Errors are relative to OpenStreetMap waterways and Copernicus GLO-30.
 
 ## Rebuild the numbers and figures (about one minute, no download)
-Python 3.14, `pip install -r requirements.txt`. Unpack `scans-reduced.zip` (on Zenodo) over this folder; most figures need it. Then:
+Python 3.14, `pip install -r requirements.txt`. Unpack `scans-reduced.zip` (from <https://doi.org/10.5281/zenodo.25566719>) over this folder; most figures need it. Then:
 
     VMA_MAIN=$PWD/main OLD_MAIN=$PWD/main NATURAL_EARTH=$PWD/basemap/ne_50m_admin_0_countries.zip scripts/placement/paper_numbers.sh
 
@@ -33,4 +33,4 @@ Python 3.14, `pip install -r requirements.txt`. Unpack `scans-reduced.zip` (on Z
 - `main/work/indochine-100k/dem-glo30/all.vrt` (a GeoTIFF, one small window): Copernicus DEM GLO-30, © DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA; all rights reserved.
 - `basemap/`: Natural Earth, public domain.
 
-Built from commit `d2fe16feeda2cacdbfc5fcfcc51ee82a02b021d1` of the working repository. An AI assistant (Claude, Anthropic) wrote the code under the author's direction.
+Built from commit `60120ba3cee8d10f2fade931aed472ef632331fc` of the working repository. An AI assistant (Claude, Anthropic) wrote the code under the author's direction.

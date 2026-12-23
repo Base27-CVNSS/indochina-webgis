@@ -4,7 +4,7 @@ Writes release/indochina-100k/ (for GitHub, and zipped for Zenodo) and release/s
 work/placement/release-files.tsv lists every file that paper_numbers.sh opened (traced on 23 December 2026); code comes from the last commit."""
 import csv, hashlib, json, shutil, subprocess, sys, zipfile
 from pathlib import Path
-REPO = Path.cwd(); OUT = REPO / "release/indochina-100k"; MAIN = Path.home() / "Work/Projects/vma-fresh-run/main"; J = "docs/paper-placement/journal"; PAPER = "--with-paper" in sys.argv; VERSION = "1.0.0"
+REPO = Path.cwd(); OUT = REPO / "release/indochina-100k"; MAIN = Path.home() / "Work/Projects/vma-fresh-run/main"; J = "docs/paper-placement/journal"; PAPER = "--with-paper" in sys.argv; VERSION = "1.0.0"; DOI = "10.5281/zenodo.25566719"
 CODE = ["work/placement/vma_place", "work/placement/score", "work/placement/inputs", "work/placement/models", "work/core", "scripts/placement", "scripts/indochine100k", "scripts/_retired/indochine100k", "docs/research", "LICENSE",
         *(f"{J}/{f}" for f in ("fig1.py", "fig2.py", "fig_checks.py", "fig_map.py", "fig_series.py", "fig_sheets.py", "fig_spread.py", "ground_points.py", "map_scale.py", "region.py", "results_numbers.py", "sources.py"))]
 TEXT = [f"{J}/{f}" for f in ("manuscript.md", "supplement.md", "must-say.tsv", "check_text.py", "build.py", "tables.lua")] + ["docs/paper-placement/review-2026-12-22-r15/checks.py", "docs/paper-placement/review-2026-12-22-r15/checks_supplement.py"]
@@ -37,8 +37,11 @@ def main():
         if p.suffix in (".json", ".py", ".md", ".sh", ".mjs", ".tsv", ".csv", ".txt") and "/Users/" in (t := p.read_text()):
             p.write_text(t.replace(f"{REPO}/", "").replace(f"{Path.home()}/", "~/"))
     results(OUT / "results"); front(git("rev-parse", "HEAD").decode().strip())
-    with zipfile.ZipFile(OUT.parent / "scans-reduced.zip", "w", zipfile.ZIP_STORED) as z:
+    scans, new = OUT.parent / "scans-reduced.zip", OUT.parent / "scans-new.zip"          # the file on Zenodo is replaced only if its content changed
+    with zipfile.ZipFile(new, "w", zipfile.ZIP_STORED) as z:
         z.write(REPO / "LICENSE", "indochina-100k/LICENSE-code"); [z.write(REPO / r, f"indochina-100k/{r}") for r in sorted(set(pics))]
+    if scans.exists() and sha(scans) == sha(new): new.unlink()
+    else: new.replace(scans); print("scans-reduced.zip CHANGED")
     F = sorted(p for p in OUT.rglob("*") if p.is_file()); (OUT / "SHA256SUMS").write_text("".join(f"{sha(p)}  {p.relative_to(OUT)}\n" for p in F))
     print(len(F), "files", round(sum(p.stat().st_size for p in F) / 1e6), "MB;", len(set(pics)), "pictures", round((OUT.parent / "scans-reduced.zip").stat().st_size / 1e6), "MB")
 
@@ -58,7 +61,7 @@ def front(head):
     title = "Precise but not accurate: Automated georeferencing of the 1:100,000 map series of Indochina and its positional error: data and code"
     (OUT / "README.md").write_text(f"""# {title}
 
-Version {VERSION}. Lê Quang Tuệ, Vietnam Map Archive (<https://maparchive.vn>), ORCID 0009-0006-5863-6011.
+Version {VERSION}. Lê Quang Tuệ, Vietnam Map Archive (<https://maparchive.vn>), ORCID 0009-0006-5863-6011. DOI: <https://doi.org/{DOI}>.
 
 The positions of 579 sheets of the French 1:100,000 map of Indochina, the measured error of 472 of them, and the code and records that give the numbers of the paper.
 
@@ -77,7 +80,7 @@ The positions of 579 sheets of the French 1:100,000 map of Indochina, the measur
 Columns of `sheets.csv`: `error_m` is the median length of the supported offsets after the shift; `east_m`, `north_m` their mean; `check_point_error_m` the median at points located by hand, by one person; `check_points_settled` is given for sheets measured by hand only, and is false where the points lie more than 600 m apart. `on_site` is `public` or `draft` at maparchive.vn on 23 December 2026. Names are as cataloged. Errors are relative to OpenStreetMap waterways and Copernicus GLO-30.
 
 ## Rebuild the numbers and figures (about one minute, no download)
-Python 3.14, `pip install -r requirements.txt`. Unpack `scans-reduced.zip` (on Zenodo) over this folder; most figures need it. Then:
+Python 3.14, `pip install -r requirements.txt`. Unpack `scans-reduced.zip` (from <https://doi.org/{DOI}>) over this folder; most figures need it. Then:
 
     VMA_MAIN=$PWD/main OLD_MAIN=$PWD/main NATURAL_EARTH=$PWD/basemap/ne_50m_admin_0_countries.zip scripts/placement/paper_numbers.sh
 
@@ -98,6 +101,8 @@ message: If you use these data or this code, please cite them as below.
 title: "{title}"
 type: dataset
 version: {VERSION}
+doi: {DOI}
+repository-code: https://github.com/lqtue/indochina-100k
 date-released: 2026-12-23
 authors:
   - family-names: Lê

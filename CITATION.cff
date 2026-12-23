@@ -3,6 +3,8 @@ message: If you use these data or this code, please cite them as below.
 title: "Precise but not accurate: Automated georeferencing of the 1:100,000 map series of Indochina and its positional error: data and code"
 type: dataset
 version: 1.0.0
+doi: 10.5281/zenodo.25566719
+repository-code: https://github.com/lqtue/indochina-100k
 date-released: 2026-12-23
 authors:
   - family-names: Lê
