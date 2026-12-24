@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#154943">
+<title>Bản đồ Đông Dương · 1900–1959</title>
+<meta name="description" content="Đối chiếu 579 tờ bản đồ Đông Dương tỷ lệ 1:100.000 của hai ấn bản. Tra cứu bản quét, vị trí và sai số còn lại sau hiệu chỉnh.">
+<link rel="icon" href="atlas/rose.svg">
+<link rel="stylesheet" href="atlas/vendor/leaflet.css">
+<link rel="stylesheet" href="atlas/style.css">
+<script src="atlas/vendor/leaflet.js" defer></script>
+<script src="atlas/geo.js" defer></script>
+<script src="atlas/render.js" defer></script>
+<script src="atlas/app.js" defer></script>
+</head>
+<body>
+<header>
+ <div class="brand"><img src="atlas/rose.svg" alt=""><div><h1>Đông Dương</h1><div>ATLAS LỊCH SỬ <i></i> 1900–1959</div></div></div>
+ <nav aria-label="Điều hướng">
+  <button id="homeNav" class="current" data-icon="map">Bản đồ</button>
+  <button id="catalogNav" data-icon="list">Danh mục</button>
+  <button id="studyNav" data-icon="book">Nghiên cứu</button>
+ </nav>
+ <div class="actions">
+  <button id="about" class="icon" title="Nguồn và giấy phép" aria-label="Nguồn và giấy phép" data-icon="info"></button>
+  <button id="export" class="primary" data-icon="download" title="Xuất dữ liệu" aria-label="Xuất dữ liệu"><span>Xuất dữ liệu</span></button>
+ </div>
+</header>
+<main>
+ <aside id="panel">
+  <section id="browse">
+   <div class="mobileHead"><b>Lớp bản đồ</b><button class="icon" data-icon="close" aria-label="Đóng" id="hidePanel"></button></div>
+   <div class="search">
+    <label class="searchbox"><span data-icon="search"></span><input id="query" type="search" autocomplete="off" placeholder="Tìm địa danh, tên tờ…" aria-label="Tìm địa danh, tên tờ"><kbd>/</kbd></label>
+    <div id="hits" hidden></div>
+   </div>
+   <div class="block intro">
+    <div class="suptitle">BẢN ĐỒ ĐỊA HÌNH</div>
+    <h2>Đông Dương <span>1:100.000</span></h2>
+    <div class="desc"><b id="count">579</b> tờ bản đồ <i></i> 2 ấn bản</div>
+   </div>
+   <div class="block">
+    <div class="sectionTitle"><h3>Hiển thị</h3><button id="reset" class="text" data-icon="reset">Đặt lại</button></div>
+    <div id="mode" class="seg">
+     <button data-val="scan" class="active" data-icon="layers">Bản quét</button>
+     <button data-val="error" data-icon="chart">Sai số</button>
+    </div>
+    <div id="grouping" class="seg" hidden><button data-by="edition">Theo ấn bản</button><button data-by="edge">Theo mép</button></div>
+    <div id="legend"></div>
+    <div class="slider"><label for="opacity">Độ đậm lớp phủ</label><output id="pct">100%</output>
+    <input type="range" id="opacity" min="0" max="100" step="5" value="100"></div>
+    <button id="filters" class="outline wide" data-icon="filter">Bộ lọc chi tiết <span id="applied"></span></button>
+   </div>
+   <div class="block toggles">
+    <label><span data-icon="grid">Khung tờ</span><input class="toggle" type="checkbox" id="grid" checked></label>
+    <label><span data-icon="pin">Địa danh</span><input class="toggle" type="checkbox" id="labels" checked></label>
+    <label><span data-icon="wave">Thủy hệ đối chiếu</span><input class="toggle" type="checkbox" id="water"></label>
+    <div id="waterHelp" hidden>Đường hồng là dữ liệu OSM tại <button class="text" data-case="hp">Hải Phòng</button>, <button class="text" data-case="dn">Đồng Nai</button> và <button class="text" data-case="kt">Kon Tum</button>.</div>
+    <label><span data-icon="target">Hiệu chỉnh tọa độ</span><input class="toggle" type="checkbox" id="shift" checked></label>
+    <div id="shiftStatus">505 m về đông · 13 m về nam</div>
+   </div>
+   <div class="block stories"><h3>Địa điểm tiêu biểu</h3><div id="caseList"></div></div>
+  </section>
+  <section id="detail" hidden></section>
+ </aside>
+ <div id="maps" class="maps" data-layout="both">
+  <div class="pane" id="first">
+   <div class="map" id="map1" aria-label="Ấn bản thứ nhất"></div>
+   <button class="badge" id="badge1" title="Mở rộng ấn bản I"><strong>I</strong><span>1900–1947</span><small id="n1">219 tờ</small><span data-icon="expand"></span></button>
+  </div>
+  <div class="pane" id="second">
+   <div class="map" id="map2" aria-label="Ấn bản thứ hai"></div>
+   <button class="badge" id="badge2" title="Mở rộng ấn bản II"><strong>II</strong><span>1947–1959</span><small id="n2">360 tờ</small><span data-icon="expand"></span></button>
+  </div>
+  <button id="sync" class="float icon" title="Bỏ đồng bộ hai bản đồ" aria-label="Đồng bộ hai bản đồ" aria-pressed="true"></button>
+  <button id="split" class="float" data-icon="split" hidden>So sánh</button>
+  <button id="showPanel" class="float icon" data-icon="filter" aria-label="Mở bộ lọc"></button>
+  <div class="tools float">
+   <button id="plus" aria-label="Phóng to" title="Phóng to" data-icon="plus"></button>
+   <button id="minus" aria-label="Thu nhỏ" title="Thu nhỏ" data-icon="minus"></button>
+   <button id="fit" aria-label="Xem toàn vùng" title="Xem toàn vùng" data-icon="fit"></button>
+   <button id="focus" aria-label="Ẩn hoặc hiện bảng điều khiển" title="Ẩn hoặc hiện bảng điều khiển" data-icon="expand"></button>
+  </div>
+  <div id="status" role="status">Đang mở bản đồ…</div>
+  <div id="pointer" hidden></div>
+  <div id="mobile-switch" class="float"><button data-mode="1">I · 1900–1947</button><button data-mode="2">II · 1947–1959</button></div>
+ </div>
+</main>
+<footer><div class="credit"><span data-icon="layers"></span>Lê Quang Tuệ · Vietnam Map Archive</div><div class="sources">Bản quét IGN / Nakala · Nền Natural Earth<span id="osm"></span></div><span id="coords">WGS 84</span><span class="crs">WGS 84</span></footer>
+<div id="shade" hidden></div>
+<dialog id="dialog"><div class="modalTitle"><h2 id="modalTitle"></h2><button class="icon" aria-label="Đóng cửa sổ" data-icon="close" id="closeModal"></button></div><div class="content" id="content"></div></dialog>
+<dialog id="zoomFig"><button aria-label="Đóng hình" class="float icon" data-icon="close"></button><img alt=""></dialog>
+<noscript>Vui lòng bật JavaScript để xem bản đồ.</noscript>
+</body>
+</html>
