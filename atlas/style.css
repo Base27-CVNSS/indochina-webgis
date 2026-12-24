@@ -124,7 +124,10 @@ input[type=range]::-moz-range-progress{background:var(--pine)}
 footer{flex:none;min-height:33px;padding:5px 18px;border-top:1px solid #bdcac5;font-size:.76rem;color:#536a64;gap:17px}
 .credit{font-weight:550}
 .credit svg{width:15px;height:15px}
-.sources,.crs{padding-left:16px;border-left:1px solid #c9d2cb}
+.sources,.crs,.developer{padding-left:16px;border-left:1px solid #c9d2cb}
+.credit,#coords,.crs,.developer{flex-shrink:0}
+.developer strong{color:var(--ink);font-weight:650}
+.developer a{font-weight:550}
 #coords{margin-left:auto;font-variant-numeric:tabular-nums}
 body.full aside{display:none}
 #detail .row{margin:-3px -4px 14px}
@@ -190,6 +193,8 @@ nav{gap:15px;margin-right:0}
 .badge{top:14px;left:12px;gap:7px;padding:6px 9px 6px 6px}
 .tools{right:12px;top:14px}
 .intro h2{font-size:1.25rem}
+footer{gap:10px;padding-inline:12px}
+.sources,.crs,.developer{padding-left:10px}
 .sources{font-size:.74rem}
 }
 @media(max-height:810px){.block{padding:14px 0}.toggles label{min-height:32px}.intro .suptitle{margin:0}.slider{margin:8px 0}header{height:67px}.stories{padding-top:12px}}
@@ -204,6 +209,8 @@ nav{gap:15px;margin-right:0}
 .badge small{padding-left:6px;font-size:.75rem}
 }
 @media(max-width:860px){
+footer{flex-wrap:wrap;row-gap:2px}
+.developer{flex-basis:100%;border:0;padding:0;text-align:center}
 aside,body.full aside{display:none;position:absolute;top:0;bottom:0;width:min(355px,94%);z-index:8}
 body.panelOpen aside,.mobileHead,#showPanel{display:flex}
 aside section{width:100%}
@@ -229,7 +236,7 @@ nav button svg{width:16px;height:16px}
 #mobile-switch{display:flex;top:15px;left:12px;padding:4px}
 #mobile-switch button{font-size:.81rem;padding:8px 9px}
 #mobile-switch .active{background:var(--pine);color:white}
-footer{font-size:.72rem;gap:5px;padding:5px 10px;min-height:30px}
+footer{font-size:.72rem;gap:2px 5px;padding:5px 10px;min-height:30px}
 .credit{font-size:0;gap:0}
 .credit:before{content:"Vietnam Map Archive";font-size:.72rem}
 .modalTitle{padding:12px 14px}
